@@ -9,15 +9,15 @@ instances:
 navigation:
   - page: About us
     path: docs/pages/about-us.mdx
-  - api: Generative AI APIs API Reference
+  - api: API Reference
     api-name: generative-ai-apis
-    flattened: true
+    flattened: false
     skip-slug: true
     layout:
       - section: "📌 Alibaba Cloud API (Aliyun)"
+        collapsed: true
         slug: alibaba-cloud-api-aliyun
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d677eeaf-c888-49f3-85d3-b67fa5f9051a-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - alibaba-cloud-api-aliyun
         contents:
@@ -50,9 +50,9 @@ navigation:
               - "alibaba-cloud-api-aliyun.responses.qwen38Max"
               - "alibaba-cloud-api-aliyun.responses.qwen4Max"
       - section: "📌 Amazon Bedrock API"
+        collapsed: true
         slug: amazon-bedrock-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f8854f16-5d74-4e89-a3db-839d17337efb-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - amazon-bedrock-api
         contents:
@@ -135,9 +135,9 @@ navigation:
           - "amazon-bedrock-api.xAi":
               - "amazon-bedrock-api.xAi.xaiGrok43"
       - section: "📌 Anthropic API"
+        collapsed: true
         slug: anthropic-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2abea212-3a37-41f4-b008-32f40323fc30-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - anthropic-api
         contents:
@@ -178,9 +178,9 @@ navigation:
               - "anthropic-api.tools.codeExecution"
               - "anthropic-api.tools.webSearch"
       - section: "📌 AssemblyAI API"
+        collapsed: true
         slug: assemblyai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-eaa28658-c8f9-4aeb-97f2-a5b81fdae648-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - assemblyai-api
         contents:
@@ -191,9 +191,9 @@ navigation:
               - "assemblyai-api.speechToText.universal2"
               - "assemblyai-api.speechToText.getTranscript"
       - section: "📌 Black Forest Labs API (FLUX)"
+        collapsed: true
         slug: black-forest-labs-api-flux
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-ea504c9b-ec09-4957-8c9b-3eb457e0080d-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - black-forest-labs-api-flux
         contents:
@@ -206,9 +206,9 @@ navigation:
           - "black-forest-labs-api-flux.video":
               - "black-forest-labs-api-flux.video.flux3Video"
       - section: "📌 Cartesia API"
+        collapsed: true
         slug: cartesia-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-0a2f536c-1899-47a7-9a2b-bc5ea302b1f5-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - cartesia-api
         contents:
@@ -222,9 +222,9 @@ navigation:
           - "cartesia-api.voices":
               - "cartesia-api.voices.voices"
       - section: "📌 Celeris API ⚡"
+        collapsed: true
         slug: celeris-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-284e53dc-d063-49ff-8783-542ff0acf260-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - celeris-api
         contents:
@@ -240,9 +240,9 @@ navigation:
           - "celeris-api.systemOne":
               - "celeris-api.systemOne.celeris1Decision"
       - section: "📌 Cerebras API ⚡"
+        collapsed: true
         slug: cerebras-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-49094fb5-4bae-4692-87f4-c8a0d4fd59ab-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - cerebras-api
         contents:
@@ -255,9 +255,9 @@ navigation:
               - "cerebras-api.models.model"
               - "cerebras-api.models.models"
       - section: "📌 Cohere API"
+        collapsed: true
         slug: cohere-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-bd265571-91dd-46c2-9ae3-b43aa865bd04-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - cohere-api
         contents:
@@ -317,9 +317,9 @@ navigation:
           - "cohere-api.tokenize":
               - "cohere-api.tokenize.tokenize"
       - section: "📌 Deepgram API"
+        collapsed: true
         slug: deepgram-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d89d0edb-3887-488a-be46-45669d347393-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - deepgram-api
         contents:
@@ -356,9 +356,9 @@ navigation:
           - "deepgram-api.textToText":
               - "deepgram-api.textToText.summarization"
       - section: "📌 DeepInfra API"
+        collapsed: true
         slug: deepinfra-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-918ec592-7bc6-4e62-8729-d467fc0b0c2c-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - deepinfra-api
         contents:
@@ -454,9 +454,9 @@ navigation:
           - "deepinfra-api.responses":
               - "deepinfra-api.responses.deepseekAiDeepSeekV41Flash"
       - section: "📌 DeepSeek API"
+        collapsed: true
         slug: deepseek-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-c38f1247-1d41-4001-9945-865affeb20d9-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - deepseek-api
         contents:
@@ -474,9 +474,9 @@ navigation:
               - "deepseek-api.responses.deepseekFlash"
               - "deepseek-api.responses.deepseekV4Pro"
       - section: "📌 Docker Model Runner API (Localhost)"
+        collapsed: true
         slug: docker-model-runner-api-localhost
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-fd65bb3b-f989-4a0f-b5f8-ba0e8edebe8c-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - docker-model-runner-api-localhost
         contents:
@@ -499,9 +499,9 @@ navigation:
           - "docker-model-runner-api-localhost.embeddings":
               - "docker-model-runner-api-localhost.embeddings.aiMxbaiEmbedLarge"
       - section: "📌 Eden AI API"
+        collapsed: true
         slug: eden-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-33bc9009-0d5d-45d4-b3b4-9c2c6e78a266-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - eden-ai-api
         contents:
@@ -510,9 +510,9 @@ navigation:
           - "eden-ai-api.chat":
               - "eden-ai-api.chat.chatMultipleProviders"
       - section: "📌 ElevenLabs API"
+        collapsed: true
         slug: elevenlabs-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-75b1d2e1-4a68-4b35-bf53-81c5034a8a23-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - elevenlabs-api
         contents:
@@ -536,9 +536,9 @@ navigation:
           - "elevenlabs-api.voices":
               - "elevenlabs-api.voices.voices"
       - section: "📌 fal.ai API"
+        collapsed: true
         slug: fal-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-7de52107-238e-487a-af63-a1f90e737bae-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - fal-ai-api
         contents:
@@ -563,9 +563,9 @@ navigation:
               - "fal-ai-api.queue.response"
               - "fal-ai-api.queue.status"
       - section: "📌 Fireworks AI API"
+        collapsed: true
         slug: fireworks-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-814b9777-b195-49ef-ad3f-282d8dece895-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - fireworks-ai-api
         contents:
@@ -599,9 +599,9 @@ navigation:
           - "fireworks-ai-api.systemOne":
               - "fireworks-ai-api.systemOne.accountsFireworksModelsRune"
       - section: "📌 Google Gemini API & Vertex AI API"
+        collapsed: true
         slug: google-gemini-api-vertex-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-6ce9a9ab-bc82-436c-bee8-ff5d32e19ba6-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - google-gemini-api-vertex-ai-api
         contents:
@@ -688,9 +688,9 @@ navigation:
               - "google-gemini-api-vertex-ai-api.vertexAiApi.xAi":
                   - "google-gemini-api-vertex-ai-api.vertexAiApi.xAi.xaiGrok47"
       - section: "📌 Groq API ⚡"
+        collapsed: true
         slug: groq-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-9730cbb3-9f2f-4e8c-b2fc-ed975ea41d36-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - groq-api
         contents:
@@ -711,9 +711,9 @@ navigation:
               - "groq-api.speechToText.whisperLargeV3"
               - "groq-api.speechToText.whisperLargeV3Turbo"
       - section: "📌 Hugging Face API"
+        collapsed: true
         slug: hugging-face-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-24e561e6-da78-4398-b374-d85057a01335-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - hugging-face-api
         contents:
@@ -802,9 +802,9 @@ navigation:
           - "hugging-face-api.textToSpeech":
               - "hugging-face-api.textToSpeech.facebookFastspeech2EnLjspeech"
       - section: "📌 IBM watsonx.ai API"
+        collapsed: true
         slug: ibm-watsonx-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-844c14d1-298b-419a-8db8-10c53d523d32-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - ibm-watsonx-ai-api
         contents:
@@ -911,9 +911,9 @@ navigation:
               - "ibm-watsonx-ai-api.models.mistralLarge2512"
               - "ibm-watsonx-ai-api.models.openAIGptOss120b"
       - section: "📌 InclusionAI API (Ant Ling)"
+        collapsed: true
         slug: inclusionai-api-ant-ling
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-0f90d466-f9da-4776-9324-d1d0622fd4e7-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - inclusionai-api-ant-ling
         contents:
@@ -927,9 +927,9 @@ navigation:
               - "inclusionai-api-ant-ling.chat.ling31Flash"
               - "inclusionai-api-ant-ling.chat.ring261T"
       - section: "📌 Luma AI API"
+        collapsed: true
         slug: luma-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-5e10a499-9690-470f-9a25-bbf24c6e55bb-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - luma-ai-api
         contents:
@@ -943,9 +943,9 @@ navigation:
           - "luma-ai-api.video":
               - "luma-ai-api.video.ray32"
       - section: "📌 Meta Model API"
+        collapsed: true
         slug: meta-model-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-10ea8ac7-0fce-426e-807f-ed7bce74db66-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - meta-model-api
         contents:
@@ -980,9 +980,9 @@ navigation:
           - "meta-model-api.speechToText":
               - "meta-model-api.speechToText.museVoiceTranscribe10"
       - section: "📌 Microsoft Foundry API (Azure OpenAI)"
+        collapsed: true
         slug: microsoft-foundry-api-azure-openai
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-00e332ef-3167-4274-a2fa-4086f53756f2-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - microsoft-foundry-api-azure-openai
         contents:
@@ -1002,9 +1002,9 @@ navigation:
           - "microsoft-foundry-api-azure-openai.responses":
               - "microsoft-foundry-api-azure-openai.responses.textInput"
       - section: "📌 MiniMax API"
+        collapsed: true
         slug: minimax-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-da44cdc0-5e2f-443a-831a-bfc7762b9dbb-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - minimax-api
         contents:
@@ -1030,9 +1030,9 @@ navigation:
               - "minimax-api.video.miniMaxH3Max"
               - "minimax-api.video.queryTask"
       - section: "📌 Mistral AI API"
+        collapsed: true
         slug: mistral-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-a2821cd2-040a-48d7-86e1-42ee05ba1fb3-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - mistral-ai-api
         contents:
@@ -1109,9 +1109,9 @@ navigation:
           - "mistral-ai-api.ocr":
               - "mistral-ai-api.ocr.mistralOcrLatest"
       - section: "📌 Moonshot AI API (Kimi)"
+        collapsed: true
         slug: moonshot-ai-api-kimi
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-4a4fdec6-8ca3-4cf7-b800-6f638592c3c7-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - moonshot-ai-api-kimi
         contents:
@@ -1129,9 +1129,9 @@ navigation:
               - "moonshot-ai-api-kimi.responses.kimiK3"
               - "moonshot-ai-api-kimi.responses.kimiK31Pro"
       - section: "📌 Nebius AI API"
+        collapsed: true
         slug: nebius-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-eb0f663d-6a95-4f28-bc22-52a3a7669590-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - nebius-ai-api
         contents:
@@ -1158,9 +1158,9 @@ navigation:
           - "nebius-ai-api.responses":
               - "nebius-ai-api.responses.deepseekAiDeepSeekV41Flash1017"
       - section: "📌 Novita API"
+        collapsed: true
         slug: novita-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d8d28b27-ae5c-43c5-8594-77f91baa699b-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - novita-api
         contents:
@@ -1203,9 +1203,9 @@ navigation:
               - "novita-api.video.video"
               - "novita-api.video.video2"
       - section: "📌 NVIDIA AI API"
+        collapsed: true
         slug: nvidia-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f88ef52e-e501-4b21-be80-2ded6940fc1f-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - nvidia-ai-api
         contents:
@@ -1236,9 +1236,9 @@ navigation:
           - "nvidia-ai-api.videoGeneration":
               - "nvidia-ai-api.videoGeneration.stabilityaiStableVideoDiffusion"
       - section: "📌 Ollama API (Localhost & Cloud)"
+        collapsed: true
         slug: ollama-api-localhost-cloud
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2ea8088c-43df-440a-b6de-4a84ac3fa60c-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - ollama-api-localhost-cloud
         contents:
@@ -1273,9 +1273,9 @@ navigation:
           - "ollama-api-localhost-cloud.responses":
               - "ollama-api-localhost-cloud.responses.gptOss120b"
       - section: "📌 OpenAI API"
+        collapsed: true
         slug: openai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-b1b59a8b-824a-4af2-8675-661ad26aa745-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - openai-api
         contents:
@@ -1430,9 +1430,9 @@ navigation:
               - "openai-api.vectorStores.getVectorStoreFileBatch"
               - "openai-api.vectorStores.listVectorStoreFileBatchFiles"
       - section: "📌 OpenRouter API"
+        collapsed: true
         slug: openrouter-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-73666145-7728-4a46-b404-be409317f040-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - openrouter-api
         contents:
@@ -1539,9 +1539,9 @@ navigation:
               - "openrouter-api.zAi.zAiGlm46Exacto"
               - "openrouter-api.zAi.zAiGlm53"
       - section: "📌 Perplexity AI API"
+        collapsed: true
         slug: perplexity-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-6da4d34d-dd01-423e-8b1e-588b52cf362a-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - perplexity-ai-api
         contents:
@@ -1555,9 +1555,9 @@ navigation:
           - "perplexity-ai-api.search":
               - "perplexity-ai-api.search.search"
       - section: "📌 Reflection AI API"
+        collapsed: true
         slug: reflection-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d266b82a-2dd5-494b-b93f-bdb5ba55d34d-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - reflection-ai-api
         contents:
@@ -1569,9 +1569,9 @@ navigation:
               - "reflection-ai-api.models.model"
               - "reflection-ai-api.models.models"
       - section: "📌 Reka AI API"
+        collapsed: true
         slug: reka-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-9050ec2e-0f59-4455-991c-32159bc83c54-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - reka-ai-api
         contents:
@@ -1585,9 +1585,9 @@ navigation:
           - "reka-ai-api.models":
               - "reka-ai-api.models.models"
       - section: "📌 Replicate API"
+        collapsed: true
         slug: replicate-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-9667bf7c-7af3-4cb8-bae6-9159d8ba2ce0-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - replicate-api
         contents:
@@ -1618,9 +1618,9 @@ navigation:
               - "replicate-api.images.blackForestLabsFluxSchnell"
               - "replicate-api.images.blackForestLabsFluxSchnellGetPrediction"
       - section: "📌 Runway API"
+        collapsed: true
         slug: runway-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-8de2253c-d8bb-4881-aec4-fb0d61fd38ab-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - runway-api
         contents:
@@ -1634,9 +1634,9 @@ navigation:
               - "runway-api.video.gen45"
               - "runway-api.video.gen45ImageToVideo"
       - section: "📌 SambaNova API ⚡"
+        collapsed: true
         slug: sambanova-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-c4d61bf4-1b95-4d6f-8cbb-b37cbf8cb7c6-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - sambanova-api
         contents:
@@ -1647,9 +1647,9 @@ navigation:
               - "sambanova-api.chat.gptOss120b"
               - "sambanova-api.chat.miniMaxM31Flash"
       - section: "📌 SiliconFlow API"
+        collapsed: true
         slug: siliconflow-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d25bd669-b609-4f45-b74f-f23a044ca23e-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - siliconflow-api
         contents:
@@ -1675,9 +1675,9 @@ navigation:
           - "siliconflow-api.systemOne":
               - "siliconflow-api.systemOne.kev4B"
       - section: "📌 Stability AI API"
+        collapsed: true
         slug: stability-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2b242a8c-7fb3-4168-8fc9-8594abdd26d3-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - stability-ai-api
         contents:
@@ -1714,9 +1714,9 @@ navigation:
                       - "stability-ai-api.v2Beta.stableImage.generate.ultra":
                           - "stability-ai-api.v2Beta.stableImage.generate.ultra.stableImageUltra"
       - section: "📌 StepFun API"
+        collapsed: true
         slug: stepfun-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-e23fb1c9-1cce-490a-b415-ddc2f3c6cfaa-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - stepfun-api
         contents:
@@ -1730,9 +1730,9 @@ navigation:
           - "stepfun-api.models":
               - "stepfun-api.models.models"
       - section: "📌 Tencent Hy API (TokenHub)"
+        collapsed: true
         slug: tencent-hy-api-tokenhub
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-8eef86e2-7d40-45ee-b652-7c2f5840ccb9-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - tencent-hy-api-tokenhub
         contents:
@@ -1767,9 +1767,9 @@ navigation:
           - "tencent-hy-api-tokenhub.responses":
               - "tencent-hy-api-tokenhub.responses.hy4Preview"
       - section: "📌 Together AI API"
+        collapsed: true
         slug: together-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-630d3bca-bea6-445a-bb3c-345433dc6b53-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - together-ai-api
         contents:
@@ -1822,9 +1822,9 @@ navigation:
           - "together-ai-api.models":
               - "together-ai-api.models.getModels"
       - section: "📌 TypeSafe AI API"
+        collapsed: true
         slug: typesafe-ai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f467ab90-936d-4c87-8ef0-77c77bae9050-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - typesafe-ai-api
         contents:
@@ -1837,9 +1837,9 @@ navigation:
               - "typesafe-ai-api.systemOne.systemOneModelJevScore"
               - "typesafe-ai-api.systemOne.systemOneModelJevPreviewNoulChoiceScore"
       - section: "📌 Upstage API (Solar)"
+        collapsed: true
         slug: upstage-api-solar
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-15269a49-78b6-49a0-a477-9097aef4eb51-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - upstage-api-solar
         contents:
@@ -1859,9 +1859,9 @@ navigation:
           - "upstage-api-solar.systemOne":
               - "upstage-api-solar.systemOne.solarDecide"
       - section: "📌 Voyage AI API (MongoDB)"
+        collapsed: true
         slug: voyage-ai-api-mongodb
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-114a9877-cef2-4075-8c9b-547f3368f5cb-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - voyage-ai-api-mongodb
         contents:
@@ -1903,9 +1903,9 @@ navigation:
               - "voyage-ai-api-mongodb.reranker.rerank3"
               - "voyage-ai-api-mongodb.reranker.rerank3Lite"
       - section: "📌 xAI API"
+        collapsed: true
         slug: xai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-43688dec-2308-4c0b-b4b7-0aae9874a2c8-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - xai-api
         contents:
@@ -1944,9 +1944,9 @@ navigation:
               - "xai-api.voice.ttsRex"
               - "xai-api.voice.ttsSal"
       - section: "📌 Xiaomi MiMo API"
+        collapsed: true
         slug: xiaomi-mimo-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d1598745-c36a-4f94-834c-1de43c6705ac-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - xiaomi-mimo-api
         contents:
@@ -1959,9 +1959,9 @@ navigation:
               - "xiaomi-mimo-api.chat.mimoV26Pro"
               - "xiaomi-mimo-api.chat.mimoV26ProUltraspeed"
       - section: "📌 Z.ai API (GLM)"
+        collapsed: true
         slug: z-ai-api-glm
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-396917f6-2d45-4841-978f-3407ba1a0b26-overview.mdx
-        collapsed: open-by-default
         referenced-packages:
           - z-ai-api-glm
         contents:
@@ -2010,7 +2010,3 @@ typography:
 
 css:
   - docs/assets/onboarding-theme.css
-
-js:
-  - path: docs/assets/expand-sidebar.js
-    strategy: afterInteractive
