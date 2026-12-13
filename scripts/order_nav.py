@@ -63,7 +63,7 @@ def proxy_get(path):
 
 
 def postman_tree(uid):
-    """[(folder_name, [children])] or [(None, request_name)] in Postman order."""
+    """[(folder_name, [children])] or [(None, (request name, HTTP method, url))] in Postman order."""
     data = proxy_get(f"/collection/{uid}?populate=true")
     folders = {f["id"]: f for f in data.get("folders") or []}
     requests = {r["id"]: r for r in data.get("requests") or []}
@@ -75,54 +75,77 @@ def postman_tree(uid):
 
     def walk(node, fid):
         out = [(f["name"], walk(f, f["id"])) for f in ordered(node.get("folders_order"), folders, fid)]
-        return out + [(None, r["name"]) for r in ordered(node.get("order"), requests, fid)]
+        return out + [(None, (r["name"], r.get("method"), r.get("url"))) for r in ordered(node.get("order"), requests, fid)]
 
     return walk(data, None)
 
 
 def spec_endpoints():
-    """namespace -> {(folder names...): deque[(request name, method name)]} in spec order."""
+    """namespace -> {(folder names...): deque[(request name, method name, HTTP method, path)]} in spec order."""
     out = defaultdict(lambda: defaultdict(deque))
     spec = None
     for line in GENERATORS.read_text(encoding="utf-8").splitlines():
         if m := re.search(r"openapi:\s*(\S+\.json)", line):
             spec = (GENERATORS.parent / m[1]).resolve()
         elif (m := re.search(r"namespace:\s*(\S+)", line)) and spec:
-            for path_item in json.loads(spec.read_text(encoding="utf-8"))["paths"].values():
-                for op in path_item.values():
+            for path, path_item in json.loads(spec.read_text(encoding="utf-8"))["paths"].items():
+                for verb, op in path_item.items():
                     if isinstance(op, dict) and "x-fern-sdk-method-name" in op:
                         groups = tuple(op.get("x-fern-sdk-group-name") or ())
-                        out[m[1]][groups].append((op.get("summary"), op["x-fern-sdk-method-name"]))
+                        out[m[1]][groups].append((op.get("summary"), op["x-fern-sdk-method-name"], verb.upper(), path))
             spec = None
     return out
 
 
+def url_key(url):
+    """Comparable path: drops a leading {{baseUrl}}-style variable, braces and punctuation."""
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"^\{\{[^}]*\}\}", "", (url or "").lower()))
+
+
+def match(queue, request):
+    """The spec endpoint for a Postman request: same name, then same HTTP method, then same path."""
+    name, verb, url = request
+    hits = [e for e in queue if e[0] == name] or [e for e in queue if squash(e[0]) == squash(name)]
+    for narrow in (lambda e: e[2] == verb, lambda e: url_key(url).endswith(url_key(e[3]))):
+        if len(hits) > 1:
+            hits = [e for e in hits if narrow(e)] or hits
+    return hits[0] if hits else None
+
+
 def contents_for(ns, tree, endpoints, warnings):
+    def locator(groups, method=None):
+        return ".".join([ns, *map(camel, groups), *([method] if method else [])])
+
     def walk(nodes, groups):
         items = []
         for folder, child in nodes:
             if folder is None:
-                queue = endpoints.get(groups, deque())
-                hit = next((e for e in queue if e[0] == child), None) or                     next((e for e in queue if squash(e[0]) == squash(child)), None)
+                hit = match(endpoints.get(groups, ()), child)
                 if hit is None:
-                    warnings.append(f"{ns}: no Fern endpoint for request {'/'.join(groups + (child,))!r}")
+                    warnings.append(f"{ns}: no Fern endpoint for request {'/'.join(groups + (child[0],))!r}")
                     continue
-                queue.remove(hit)
-                items.append(("endpoint", ".".join([ns, *map(camel, groups), hit[1]])))
-            else:
-                sub = walk(child, groups + (folder,))
-                if sub:
-                    items.append(("package", ".".join([ns, *map(camel, groups + (folder,))]), sub))
-        for name, method in endpoints.get(groups, ()):  # endpoints Postman didn't return: keep them, at the end
-            warnings.append(f"{ns}: Fern endpoint {name!r} isn't in the Postman collection; appended")
-            items.append(("endpoint", ".".join([ns, *map(camel, groups), method])))
-        endpoints.pop(groups, None)
+                endpoints[groups].remove(hit)
+                items.append(("endpoint", locator(groups, hit[1])))
+            elif sub := walk(child, groups + (folder,)):
+                items.append(("package", locator(groups + (folder,)), sub))
         return items
 
+    def insert(items, groups, method, depth=0):
+        if depth == len(groups):
+            items.append(("endpoint", locator(groups, method)))
+            return
+        loc = locator(groups[:depth + 1])
+        pkg = next((i for i in items if i[0] == "package" and i[1] == loc), None)
+        if pkg is None:
+            pkg = ("package", loc, [])
+            items.append(pkg)
+        insert(pkg[2], groups, method, depth + 1)
+
     items = walk(tree, ())
-    for groups in list(endpoints):  # folders Postman didn't return
-        warnings.append(f"{ns}: Fern folder {'/'.join(groups)!r} isn't in the Postman collection; appended")
-        items += [("endpoint", ".".join([ns, *map(camel, groups), m])) for _, m in endpoints.pop(groups)]
+    for groups, queue in endpoints.items():  # endpoints Postman didn't return: keep them under their folders, at the end
+        for name, method, *_ in queue:
+            warnings.append(f"{ns}: Fern endpoint {'/'.join(groups + (name,))!r} isn't in the Postman collection; appended")
+            insert(items, groups, method)
     return items
 
 
