@@ -1995,9 +1995,6 @@ theme:
 ai-examples:
   enabled: false
 
-settings:
-  disable-search: true
-
 logo:
   dark: docs/assets/favicon.png
   light: docs/assets/favicon.png
