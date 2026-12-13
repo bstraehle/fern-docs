@@ -1,0 +1,632 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Anthropic API",
+    "version": "1.0.0",
+    "description": "### About Anthropic\n\n\"Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.\"\n\nAnthropic builds the Claude models and serves them through its own Messages API, plus an OpenAI-compatible Chat endpoint. On the workspace overview it is listed under **Model makers**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Anthropic Account: [https://console.anthropic.com/](https://console.anthropic.com/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `anthropic_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:anthropic_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://platform.claude.com/docs/en/api/overview](https://platform.claude.com/docs/en/api/overview)\n    \n- Models: [https://platform.claude.com/docs/en/about-claude/models/overview](https://platform.claude.com/docs/en/about-claude/models/overview)"
+  },
+  "servers": [
+    {
+      "url": "https://iam.cloud.ibm.com"
+    },
+    {
+      "url": "https://us-south.ml.cloud.ibm.com"
+    },
+    {
+      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
+    },
+    {
+      "url": "https://bedrock-mantle.us-west-2.api.aws"
+    },
+    {
+      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
+    },
+    {
+      "url": "https://api.example.com"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1"
+    },
+    {
+      "url": "https://generativelanguage.googleapis.com/v1beta"
+    },
+    {
+      "url": "https://aiplatform.googleapis.com"
+    },
+    {
+      "url": "https://us-central1-aiplatform.googleapis.com/v1"
+    },
+    {
+      "url": "https://api.mistral.ai/v1"
+    },
+    {
+      "url": "https://api.cohere.ai/v2"
+    },
+    {
+      "url": "https://api.cohere.ai/v1"
+    },
+    {
+      "url": "https://api.anthropic.com/v1"
+    },
+    {
+      "url": "https://api.stability.ai"
+    },
+    {
+      "url": "https://api.deepgram.com/v1"
+    },
+    {
+      "url": "https://api.together.xyz/v1"
+    },
+    {
+      "url": "https://api.together.ai"
+    },
+    {
+      "url": "https://integrate.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://ai.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/openai"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/inference"
+    },
+    {
+      "url": "https://api.perplexity.ai"
+    },
+    {
+      "url": "https://api.fireworks.ai/inference/v1"
+    },
+    {
+      "url": "https://api.fireworks.ai/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/cerebras/v1"
+    },
+    {
+      "url": "https://router.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-openai-assistants.hf.space"
+    },
+    {
+      "url": "https://bstraehle-gaia.hf.space"
+    },
+    {
+      "url": "https://api-inference.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-advanced-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/fireworks-ai/v1"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/groq/openai/v1"
+    },
+    {
+      "url": "https://bstraehle-agentic-ai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/nebius/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/novita/v3/openai"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/together/v1"
+    },
+    {
+      "url": "https://api.openai.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com"
+    },
+    {
+      "url": "http://localhost:11434/api"
+    },
+    {
+      "url": "https://ollama.com/api"
+    },
+    {
+      "url": "https://ollama.com"
+    },
+    {
+      "url": "https://api.x.ai/v1"
+    },
+    {
+      "url": "https://api.deepseek.com/v1"
+    },
+    {
+      "url": "https://api.cerebras.ai/v1"
+    },
+    {
+      "url": "https://api.sambanova.ai/v1"
+    },
+    {
+      "url": "https://api.novita.ai/v3/openai"
+    },
+    {
+      "url": "https://api.novita.ai/v3"
+    },
+    {
+      "url": "https://api.novita.ai/v3beta"
+    },
+    {
+      "url": "https://queue.fal.run/fal-ai"
+    },
+    {
+      "url": "https://queue.fal.run"
+    },
+    {
+      "url": "https://openrouter.ai/api/v1"
+    },
+    {
+      "url": "https://openrouter.ai"
+    },
+    {
+      "url": "https://api.studio.nebius.ai/v1"
+    },
+    {
+      "url": "https://api.edenai.run/v2"
+    },
+    {
+      "url": "https://api.reka.ai/v1"
+    },
+    {
+      "url": "http://localhost:12434/engines/llama.cpp/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
+    },
+    {
+      "url": "https://api.voyageai.com/v1"
+    },
+    {
+      "url": "https://api.meta.ai/v1"
+    },
+    {
+      "url": "https://api.typesafe.ai/v1"
+    },
+    {
+      "url": "https://api.z.ai/api/paas/v4"
+    },
+    {
+      "url": "https://api.xiaomimimo.com/v1"
+    },
+    {
+      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
+    },
+    {
+      "url": "https://api.stepfun.ai/v1"
+    },
+    {
+      "url": "https://api.moonshot.ai/v1"
+    },
+    {
+      "url": "https://api.minimax.io"
+    },
+    {
+      "url": "https://api.bfl.ai/v1"
+    },
+    {
+      "url": "https://api.dev.runwayml.com/v1"
+    },
+    {
+      "url": "https://agents.lumalabs.ai/v1"
+    },
+    {
+      "url": "https://api.assemblyai.com/v2"
+    },
+    {
+      "url": "https://api.cartesia.ai"
+    },
+    {
+      "url": "https://api.ant-ling.com/v1"
+    },
+    {
+      "url": "https://api.reflection.ai/openai/v1"
+    },
+    {
+      "url": "https://api.upstage.ai/v1"
+    },
+    {
+      "url": "https://inference.celeris.ai"
+    },
+    {
+      "url": "https://api.siliconflow.com/v1"
+    },
+    {
+      "url": "https://api.elevenlabs.io/v1"
+    }
+  ],
+  "paths": {
+    "/messages": {
+      "post": {
+        "summary": "claude-opus-5",
+        "parameters": [
+          {
+            "name": "anthropic-version",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "2023-06-01"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Thu, 03 Dec 2026 01:39:46 GMT"
+              },
+              "Transfer-Encoding": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chunked"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "anthropic-ratelimit-input-tokens-limit": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 10000000
+              },
+              "anthropic-ratelimit-input-tokens-remaining": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 10000000
+              },
+              "anthropic-ratelimit-input-tokens-reset": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2026-12-03T01:39:42Z"
+              },
+              "anthropic-ratelimit-output-tokens-limit": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2000000
+              },
+              "anthropic-ratelimit-output-tokens-remaining": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2000000
+              },
+              "anthropic-ratelimit-output-tokens-reset": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2026-12-03T01:39:46Z"
+              },
+              "anthropic-ratelimit-requests-limit": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 20000
+              },
+              "anthropic-ratelimit-requests-remaining": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 19999
+              },
+              "anthropic-ratelimit-requests-reset": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2026-12-03T01:39:42Z"
+              },
+              "anthropic-ratelimit-tokens-limit": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 12000000
+              },
+              "anthropic-ratelimit-tokens-remaining": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 12000000
+              },
+              "anthropic-ratelimit-tokens-reset": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2026-12-03T01:39:42Z"
+              },
+              "accept-encoding": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "gzip, identity"
+              },
+              "strict-transport-security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=31536000; includeSubDomains; preload"
+              },
+              "request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "req_011ChdwSnB3D5XbapdJHcCQC"
+              },
+              "traceresponse": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "00-35f3666d744316a1c502f9c3d493781b-d836d57332bef2aa-01"
+              },
+              "vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Accept-Encoding"
+              },
+              "server-timing": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "x-originResponse;dur=4540"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "X-Robots-Tag": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "none"
+              },
+              "Content-Security-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "default-src 'none'; frame-ancestors 'none'"
+              },
+              "cf-cache-status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "CF-RAY": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a63edbebed58b12d-SEA"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "model": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "type": {
+                      "type": "string"
+                    },
+                    "role": {
+                      "type": "string"
+                    },
+                    "content": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "type": {
+                            "type": "string"
+                          },
+                          "thinking": {
+                            "type": "string"
+                          },
+                          "signature": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "container": {
+                      "type": "null"
+                    },
+                    "stop_reason": {
+                      "type": "string"
+                    },
+                    "stop_sequence": {
+                      "type": "null"
+                    },
+                    "stop_details": {
+                      "type": "null"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "input_tokens": {
+                          "type": "integer"
+                        },
+                        "cache_creation_input_tokens": {
+                          "type": "integer"
+                        },
+                        "cache_read_input_tokens": {
+                          "type": "integer"
+                        },
+                        "cache_creation": {
+                          "type": "object",
+                          "properties": {
+                            "ephemeral_5m_input_tokens": {
+                              "type": "integer"
+                            },
+                            "ephemeral_1h_input_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "output_tokens": {
+                          "type": "integer"
+                        },
+                        "output_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "thinking_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "service_tier": {
+                          "type": "string"
+                        },
+                        "inference_geo": {
+                          "type": "string"
+                        },
+                        "speed": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "diagnostics": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "example": {
+                  "model": "claude-opus-5",
+                  "id": "msg_011ChdwSnMi2LYnWq1LywmEi",
+                  "type": "message",
+                  "role": "assistant",
+                  "content": [
+                    {
+                      "type": "thinking",
+                      "thinking": "",
+                      "signature": "CAIS4QYKwAIIFBgCKkCLEKCFyB18fcsmajr3QX8h79knaNtIAWWInwjJ4v8SRJfmQTTGEOuqRuJSQn65x/YadYvJ1EDZ/fgeY6kd3OE9Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRiNTg0OThiMC1mOTk5LTQwMDgtOTZiOS03NzZkYWY1YzA2ZTSaAQ8KDWNsYXVkZS1vcHVzLTWoAeCQw9gGwgE6CAQQABoMAtqKA083BbWbBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgw5Jo2bH9Tsh9QEhUKKhhhE0UuRGBO0e6Yn+EJpUt9qwiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9ICRIMYI0cyC3Ix97CnAezGgxpsO51TZPqh9tSaWMiMBrVJa4fgA0wJAX7o6fVh25pyI3L/QmdT20+Yz9ELgpcUL+iFyo+0ROM1mXa97fYqCrNA6JbaqVXQ1GpjmUCqE/D1KXZDLdVJo9qCEx8CHotDulbR08z5Kf+ZjoWGjhVGI9QQOFCqgHaxe9bubOiGXSEtyC4AssasDdRQIxH6+mDBJXott/MRodQmB336XNpsiDKCfG0A2zBDQlpamax0SAfB6KewAqtapJyrLY/97sjl/sUH/HDSvnpS4jtm+zGbUbeAhfeqJVuPIZ1cu6BKrH3bRIq33UCZmqRX0pjvm459rcRVzflJQXU5QSOkeHDg4prTkQtQEvPk6TULj5Hhv0QBUM5h8zuTrwmdmeUBDgJ3vyCeGwriZAzbGiJ+dnyXH0Rr+YGXPljJ+rtg7KMGcd8hqzB7ZoNaHeHjX8vJ17NQiwP7g0fvf+VFUX62o2hErVB+zrMFqWoCY6lS81ftuXdCATe88qgo1Ws+XbA4xzRM7IsFKLQ3Ik0qQE/7PLLpE5690Fd+wpEGDjm+yyjoKlqOJcZ7q94AZMD6A2CH3KD7lBSCasMw1o+PX8Zl0B47+iB3Z/FNn9XItjoU0BYUytdwSaNCSM13k33VSI1BqEH46J9ZoE8G90A3uQbUARL3y6sO128WGfV7Ua5eLQ9k7w5QxnUjwpL2E3rreyK0hqJGAE="
+                    },
+                    {
+                      "type": "text",
+                      "text": "A large language model is a neural network trained on vast amounts of text to predict likely next tokens, which lets it generate fluent responses more or less directly from a prompt. A reasoning model is a specialized LLM — typically fine-tuned with reinforcement learning — that first produces extended internal chain-of-thought before answering, trading extra time and compute for better performance on math, coding, and multi-step logic problems."
+                    }
+                  ],
+                  "container": null,
+                  "stop_reason": "end_turn",
+                  "stop_sequence": null,
+                  "stop_details": null,
+                  "usage": {
+                    "input_tokens": 30,
+                    "cache_creation_input_tokens": 0,
+                    "cache_read_input_tokens": 0,
+                    "cache_creation": {
+                      "ephemeral_5m_input_tokens": 0,
+                      "ephemeral_1h_input_tokens": 0
+                    },
+                    "output_tokens": 269,
+                    "output_tokens_details": {
+                      "thinking_tokens": 137
+                    },
+                    "service_tier": "standard",
+                    "inference_geo": "global",
+                    "speed": "standard"
+                  },
+                  "diagnostics": null
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "model": "claude-opus-5",
+                "max_tokens": 4096,
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "claudeOpus5",
+        "x-fern-sdk-group-name": [
+          "Messages"
+        ]
+      }
+    }
+  }
+}

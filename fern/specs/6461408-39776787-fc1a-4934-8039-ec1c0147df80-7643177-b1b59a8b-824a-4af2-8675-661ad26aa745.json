@@ -1,0 +1,2386 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 OpenAI API",
+    "version": "1.0.0",
+    "description": "### About\n\n\"OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity.\"\n\nOpenAI builds the GPT models and serves them through its own Responses and Chat APIs, plus images, audio, video and embeddings. On the workspace overview it is listed under **Model makers**.\n\n### Prerequisites\n\n- Postman Account\n    \n- OpenAI Account: [https://platform.openai.com/](https://platform.openai.com/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `openai_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:openai_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://platform.openai.com/docs/api-reference](https://platform.openai.com/docs/api-reference)\n    \n- Models: [https://platform.openai.com/docs/models](https://platform.openai.com/docs/models)"
+  },
+  "servers": [
+    {
+      "url": "https://iam.cloud.ibm.com"
+    },
+    {
+      "url": "https://us-south.ml.cloud.ibm.com"
+    },
+    {
+      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
+    },
+    {
+      "url": "https://bedrock-mantle.us-west-2.api.aws"
+    },
+    {
+      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
+    },
+    {
+      "url": "https://api.example.com"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1"
+    },
+    {
+      "url": "https://generativelanguage.googleapis.com/v1beta"
+    },
+    {
+      "url": "https://aiplatform.googleapis.com"
+    },
+    {
+      "url": "https://us-central1-aiplatform.googleapis.com/v1"
+    },
+    {
+      "url": "https://api.mistral.ai/v1"
+    },
+    {
+      "url": "https://api.cohere.ai/v2"
+    },
+    {
+      "url": "https://api.cohere.ai/v1"
+    },
+    {
+      "url": "https://api.anthropic.com/v1"
+    },
+    {
+      "url": "https://api.stability.ai"
+    },
+    {
+      "url": "https://api.deepgram.com/v1"
+    },
+    {
+      "url": "https://api.together.xyz/v1"
+    },
+    {
+      "url": "https://api.together.ai"
+    },
+    {
+      "url": "https://integrate.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://ai.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/openai"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/inference"
+    },
+    {
+      "url": "https://api.perplexity.ai"
+    },
+    {
+      "url": "https://api.fireworks.ai/inference/v1"
+    },
+    {
+      "url": "https://api.fireworks.ai/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/cerebras/v1"
+    },
+    {
+      "url": "https://router.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-openai-assistants.hf.space"
+    },
+    {
+      "url": "https://bstraehle-gaia.hf.space"
+    },
+    {
+      "url": "https://api-inference.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-advanced-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/fireworks-ai/v1"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/groq/openai/v1"
+    },
+    {
+      "url": "https://bstraehle-agentic-ai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/nebius/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/novita/v3/openai"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/together/v1"
+    },
+    {
+      "url": "https://api.openai.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com"
+    },
+    {
+      "url": "http://localhost:11434/api"
+    },
+    {
+      "url": "https://ollama.com/api"
+    },
+    {
+      "url": "https://ollama.com"
+    },
+    {
+      "url": "https://api.x.ai/v1"
+    },
+    {
+      "url": "https://api.deepseek.com/v1"
+    },
+    {
+      "url": "https://api.cerebras.ai/v1"
+    },
+    {
+      "url": "https://api.sambanova.ai/v1"
+    },
+    {
+      "url": "https://api.novita.ai/v3/openai"
+    },
+    {
+      "url": "https://api.novita.ai/v3"
+    },
+    {
+      "url": "https://api.novita.ai/v3beta"
+    },
+    {
+      "url": "https://queue.fal.run/fal-ai"
+    },
+    {
+      "url": "https://queue.fal.run"
+    },
+    {
+      "url": "https://openrouter.ai/api/v1"
+    },
+    {
+      "url": "https://openrouter.ai"
+    },
+    {
+      "url": "https://api.studio.nebius.ai/v1"
+    },
+    {
+      "url": "https://api.edenai.run/v2"
+    },
+    {
+      "url": "https://api.reka.ai/v1"
+    },
+    {
+      "url": "http://localhost:12434/engines/llama.cpp/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
+    },
+    {
+      "url": "https://api.voyageai.com/v1"
+    },
+    {
+      "url": "https://api.meta.ai/v1"
+    },
+    {
+      "url": "https://api.typesafe.ai/v1"
+    },
+    {
+      "url": "https://api.z.ai/api/paas/v4"
+    },
+    {
+      "url": "https://api.xiaomimimo.com/v1"
+    },
+    {
+      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
+    },
+    {
+      "url": "https://api.stepfun.ai/v1"
+    },
+    {
+      "url": "https://api.moonshot.ai/v1"
+    },
+    {
+      "url": "https://api.minimax.io"
+    },
+    {
+      "url": "https://api.bfl.ai/v1"
+    },
+    {
+      "url": "https://api.dev.runwayml.com/v1"
+    },
+    {
+      "url": "https://agents.lumalabs.ai/v1"
+    },
+    {
+      "url": "https://api.assemblyai.com/v2"
+    },
+    {
+      "url": "https://api.cartesia.ai"
+    },
+    {
+      "url": "https://api.ant-ling.com/v1"
+    },
+    {
+      "url": "https://api.reflection.ai/openai/v1"
+    },
+    {
+      "url": "https://api.upstage.ai/v1"
+    },
+    {
+      "url": "https://inference.celeris.ai"
+    },
+    {
+      "url": "https://api.siliconflow.com/v1"
+    },
+    {
+      "url": "https://api.elevenlabs.io/v1"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "Chat (gpt-6-luna)",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Sat, 17 Oct 2026 18:04:55 GMT"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1094
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "CF-Ray": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a4c13a69396af079-DFW"
+              },
+              "CF-Cache-Status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=31536000; includeSubDomains; preload"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "CF-Ray"
+              },
+              "Access-Control-Expose-Headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "CF-Ray"
+              },
+              "openai-processing-ms": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1971
+              },
+              "openai-project": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "proj_QlCF3PZHF9jwZzhyIbdrNwNj"
+              },
+              "openai-version": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2020-10-01"
+              },
+              "x-openai-proxy-wasm": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "v0.1"
+              },
+              "x-ratelimit-limit-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 30000
+              },
+              "x-ratelimit-limit-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 180000000
+              },
+              "x-ratelimit-remaining-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 29999
+              },
+              "x-ratelimit-remaining-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 179999967
+              },
+              "x-ratelimit-reset-requests": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2ms"
+              },
+              "x-ratelimit-reset-tokens": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0s"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "req_3ec393819c454c7d834ef211c21060e3"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "refusal": {
+                                "type": "null"
+                              },
+                              "annotations": {
+                                "type": "array"
+                              }
+                            }
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            },
+                            "accepted_prediction_tokens": {
+                              "type": "integer"
+                            },
+                            "rejected_prediction_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "service_tier": {
+                      "type": "string"
+                    },
+                    "system_fingerprint": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "example": {
+                  "id": "chatcmpl-Ea341SRRzaixNWlFBqEzvcHxhPnZH",
+                  "object": "chat.completion",
+                  "created": 1792260293,
+                  "model": "gpt-6-luna",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model is a broad type of AI trained to understand and generate text, often by predicting the next token. A reasoning model is an LLM optimized to handle complex, multi-step problems by working through them more deliberately, sometimes using extra computation or specialized training.",
+                        "refusal": null,
+                        "annotations": []
+                      },
+                      "finish_reason": "stop"
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 34,
+                    "completion_tokens": 107,
+                    "total_tokens": 141,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 44,
+                      "audio_tokens": 0,
+                      "accepted_prediction_tokens": 0,
+                      "rejected_prediction_tokens": 0
+                    }
+                  },
+                  "service_tier": "default",
+                  "system_fingerprint": null
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "reasoning_effort": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_completion_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "gpt-6-luna",
+                "reasoning_effort": "medium",
+                "messages": [
+                  {
+                    "role": "developer",
+                    "content": "You are a helpful assistant."
+                  },
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_completion_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "chatGpt6Luna",
+        "x-fern-sdk-group-name": [
+          "🚀 Get Started (Inference)",
+          "Reasoning Models"
+        ]
+      }
+    },
+    "/audio/speech": {
+      "post": {
+        "summary": "gpt-4o-mini-tts",
+        "responses": {},
+        "description": "1. Click send and download\n    \n2. Convert file format if needed",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "voice": {
+                    "type": "string"
+                  },
+                  "response_format": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "model": "gpt-4o-mini-tts",
+                "input": "Generative AI turns a simple prompt into text, images, speech, music and video.",
+                "voice": "alloy",
+                "response_format": "mp3"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "gpt4oMiniTts",
+        "x-fern-sdk-group-name": [
+          "Audio",
+          "Speech"
+        ]
+      }
+    },
+    "/audio/transcriptions": {
+      "post": {
+        "summary": "gpt-4o-mini-transcribe",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "model": {
+                    "type": "string",
+                    "example": "gpt-4o-mini-transcribe"
+                  }
+                }
+              },
+              "example": {
+                "model": "gpt-4o-mini-transcribe"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "gpt4oMiniTranscribe",
+        "x-fern-sdk-group-name": [
+          "Audio",
+          "Transcription"
+        ]
+      }
+    },
+    "/audio/translations": {
+      "post": {
+        "summary": "whisper-1",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "model": {
+                    "type": "string",
+                    "example": "whisper-1"
+                  }
+                }
+              },
+              "example": {
+                "model": "whisper-1"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "whisper1",
+        "x-fern-sdk-group-name": [
+          "Audio",
+          "Translation"
+        ]
+      }
+    },
+    "/batches": {
+      "post": {
+        "summary": "Create batch",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input_file_id": {
+                    "type": "string"
+                  },
+                  "endpoint": {
+                    "type": "string"
+                  },
+                  "completion_window": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "input_file_id": "file-abc123",
+                "endpoint": "/v1/chat/completions",
+                "completion_window": "24h"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "createBatch",
+        "x-fern-sdk-group-name": [
+          "Batch"
+        ]
+      },
+      "get": {
+        "summary": "Get batches",
+        "responses": {},
+        "x-fern-sdk-method-name": "getBatches",
+        "x-fern-sdk-group-name": [
+          "Batch"
+        ]
+      }
+    },
+    "/batches/{batch}": {
+      "get": {
+        "summary": "Get batch",
+        "responses": {},
+        "x-fern-sdk-method-name": "getBatch",
+        "x-fern-sdk-group-name": [
+          "Batch"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "batch",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.id}}"
+        }
+      ]
+    },
+    "/batches/{batch}/cancel": {
+      "post": {
+        "summary": "Cancel batch",
+        "responses": {},
+        "x-fern-sdk-method-name": "cancelBatch",
+        "x-fern-sdk-group-name": [
+          "Batch"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "batch",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.id}}"
+        }
+      ]
+    },
+    "/embeddings": {
+      "post": {
+        "summary": "text-embedding-3-large",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "string"
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "encoding_format": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "input": "Retrieval-augmented generation grounds a model's answer in your own documents.",
+                "model": "text-embedding-3-large",
+                "encoding_format": "float"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "textEmbedding3Large",
+        "x-fern-sdk-group-name": [
+          "Embeddings"
+        ]
+      }
+    },
+    "/evals": {
+      "post": {
+        "summary": "Create eval",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "data_source_config": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string"
+                      },
+                      "item_schema": {
+                        "type": "object",
+                        "properties": {
+                          "type": {
+                            "type": "string"
+                          },
+                          "properties": {
+                            "type": "object",
+                            "properties": {
+                              "ticket_text": {
+                                "type": "object",
+                                "properties": {
+                                  "type": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "correct_label": {
+                                "type": "object",
+                                "properties": {
+                                  "type": {
+                                    "type": "string"
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "required": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      },
+                      "include_sample_schema": {
+                        "type": "boolean"
+                      }
+                    }
+                  },
+                  "testing_criteria": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "input": {
+                          "type": "string"
+                        },
+                        "operation": {
+                          "type": "string"
+                        },
+                        "reference": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "name": "IT Ticket Categorization",
+                "data_source_config": {
+                  "type": "custom",
+                  "item_schema": {
+                    "type": "object",
+                    "properties": {
+                      "ticket_text": {
+                        "type": "string"
+                      },
+                      "correct_label": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "ticket_text",
+                      "correct_label"
+                    ]
+                  },
+                  "include_sample_schema": true
+                },
+                "testing_criteria": [
+                  {
+                    "type": "string_check",
+                    "name": "Match output to human label",
+                    "input": "{{sample.output_text}}",
+                    "operation": "eq",
+                    "reference": "{{item.correct_label}}"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "createEval",
+        "x-fern-sdk-group-name": [
+          "Evals"
+        ]
+      },
+      "get": {
+        "summary": "Get evals",
+        "responses": {},
+        "x-fern-sdk-method-name": "getEvals",
+        "x-fern-sdk-group-name": [
+          "Evals"
+        ]
+      }
+    },
+    "/evals/{eval_id}": {
+      "get": {
+        "summary": "Get eval",
+        "responses": {},
+        "x-fern-sdk-method-name": "getEval",
+        "x-fern-sdk-group-name": [
+          "Evals"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "eval_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.eval_id}}"
+        }
+      ],
+      "post": {
+        "summary": "Update eval",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "metadata": {
+                    "type": "object",
+                    "properties": {
+                      "description": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "name": "Updated Eval",
+                "metadata": {
+                  "description": "Updated description"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "updateEval",
+        "x-fern-sdk-group-name": [
+          "Evals"
+        ]
+      },
+      "delete": {
+        "summary": "Delete eval",
+        "responses": {},
+        "x-fern-sdk-method-name": "deleteEval",
+        "x-fern-sdk-group-name": [
+          "Evals"
+        ]
+      }
+    },
+    "/files": {
+      "post": {
+        "summary": "Create file",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "purpose": {
+                    "type": "string",
+                    "example": "evals"
+                  },
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "example": {
+                "purpose": "evals"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "createFile",
+        "x-fern-sdk-group-name": [
+          "Evals"
+        ]
+      },
+      "get": {
+        "summary": "Get files",
+        "responses": {},
+        "x-fern-sdk-method-name": "getFiles",
+        "x-fern-sdk-group-name": [
+          "Files"
+        ]
+      }
+    },
+    "/evals/{eval_id}/runs": {
+      "post": {
+        "summary": "Create eval run",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "data_source": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string"
+                      },
+                      "model": {
+                        "type": "string"
+                      },
+                      "input": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "role": {
+                              "type": "string"
+                            },
+                            "content": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      },
+                      "source": {
+                        "type": "object",
+                        "properties": {
+                          "type": {
+                            "type": "string"
+                          },
+                          "id": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "name": "Categorization text run",
+                "data_source": {
+                  "type": "completions",
+                  "model": "gpt-4.1",
+                  "input": [
+                    {
+                      "role": "developer",
+                      "content": "You are an expert in categorizing IT support tickets. Given the support ticket below, categorize the request into one of \"Hardware\", \"Software\", or \"Other\". Respond with only one of those words."
+                    },
+                    {
+                      "role": "user",
+                      "content": "{{item.ticket_text}}"
+                    }
+                  ],
+                  "source": {
+                    "type": "file_id",
+                    "id": "{{temp.file_id}}"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "createEvalRun",
+        "x-fern-sdk-group-name": [
+          "Evals"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "eval_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.eval_id}}"
+        }
+      ]
+    },
+    "/evals/{eval_id}/runs/{run_id}": {
+      "post": {
+        "summary": "Cancel eval run",
+        "responses": {},
+        "x-fern-sdk-method-name": "cancelEvalRun",
+        "x-fern-sdk-group-name": [
+          "Evals"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "eval_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.eval_id}}"
+        },
+        {
+          "name": "run_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.evalrun_id}}"
+        }
+      ]
+    },
+    "/files/{file_id}": {
+      "get": {
+        "summary": "Get file",
+        "responses": {},
+        "x-fern-sdk-method-name": "getFile",
+        "x-fern-sdk-group-name": [
+          "Files"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "file_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.id}}"
+        }
+      ],
+      "delete": {
+        "summary": "Delete file",
+        "responses": {},
+        "x-fern-sdk-method-name": "deleteFile",
+        "x-fern-sdk-group-name": [
+          "Files"
+        ]
+      }
+    },
+    "/files/{file_id}/content": {
+      "get": {
+        "summary": "Get file content",
+        "responses": {},
+        "x-fern-sdk-method-name": "getFileContent",
+        "x-fern-sdk-group-name": [
+          "Files"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "file_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.id}}"
+        }
+      ]
+    },
+    "/images/generations": {
+      "post": {
+        "summary": "gpt-image-2",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "prompt": {
+                    "type": "string"
+                  },
+                  "n": {
+                    "type": "integer"
+                  },
+                  "size": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "model": "gpt-image-2",
+                "prompt": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text.",
+                "n": 1,
+                "size": "1024x1024"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "gptImage2",
+        "x-fern-sdk-group-name": [
+          "Images",
+          "Image Generation"
+        ]
+      }
+    },
+    "/models/{model_id}": {
+      "get": {
+        "summary": "Get model",
+        "responses": {},
+        "x-fern-sdk-method-name": "getModel",
+        "x-fern-sdk-group-name": [
+          "Models"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "model_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "gpt-3.5-turbo-16k-0613"
+        }
+      ]
+    },
+    "/models": {
+      "get": {
+        "summary": "Get models",
+        "responses": {},
+        "x-fern-sdk-method-name": "getModels",
+        "x-fern-sdk-group-name": [
+          "Models"
+        ]
+      }
+    },
+    "/moderations": {
+      "post": {
+        "summary": "Moderations",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "input": "I want to kill them."
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "moderations",
+        "x-fern-sdk-group-name": [
+          "Moderations"
+        ]
+      }
+    },
+    "/responses": {
+      "post": {
+        "summary": "gpt-6.2-astra",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Thu, 03 Dec 2026 05:17:13 GMT"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2536
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "CF-Ray": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a6401a73bfbeefc9-PDX"
+              },
+              "CF-Cache-Status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=31536000; includeSubDomains; preload"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "CF-Ray"
+              },
+              "Access-Control-Expose-Headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "CF-Ray"
+              },
+              "openai-processing-ms": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 3195
+              },
+              "openai-project": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "proj_QlCF3PZHF9jwZzhyIbdrNwNj"
+              },
+              "openai-version": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2020-10-01"
+              },
+              "x-ratelimit-limit-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 15000
+              },
+              "x-ratelimit-limit-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 40000000
+              },
+              "x-ratelimit-remaining-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 14999
+              },
+              "x-ratelimit-remaining-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 40000000
+              },
+              "x-ratelimit-reset-requests": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "4ms"
+              },
+              "x-ratelimit-reset-tokens": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0s"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "req_2d5826949e0049868ad1f5377018dd76"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "access_programs": {
+                      "type": "object",
+                      "properties": {
+                        "cyber": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "background": {
+                      "type": "boolean"
+                    },
+                    "billing": {
+                      "type": "object",
+                      "properties": {
+                        "payer": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "completed_at": {
+                      "type": "integer"
+                    },
+                    "created_at": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "frequency_penalty": {
+                      "type": "integer"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "context_compression": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "incomplete_details": {
+                      "type": "null"
+                    },
+                    "input_transformations": {
+                      "type": "array"
+                    },
+                    "instructions": {
+                      "type": "null"
+                    },
+                    "max_output_tokens": {
+                      "type": "integer"
+                    },
+                    "max_tool_calls": {
+                      "type": "null"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "moderation": {
+                      "type": "null"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "output": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "content": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "annotations": {
+                                  "type": "array"
+                                },
+                                "logprobs": {
+                                  "type": "array"
+                                },
+                                "text": {
+                                  "type": "string"
+                                },
+                                "type": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "phase": {
+                            "type": "string"
+                          },
+                          "role": {
+                            "type": "string"
+                          },
+                          "status": {
+                            "type": "string"
+                          },
+                          "type": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "parallel_tool_calls": {
+                      "type": "boolean"
+                    },
+                    "presence_penalty": {
+                      "type": "integer"
+                    },
+                    "previous_response_id": {
+                      "type": "null"
+                    },
+                    "prompt_cache_key": {
+                      "type": "null"
+                    },
+                    "prompt_cache_retention": {
+                      "type": "string"
+                    },
+                    "reasoning": {
+                      "type": "object",
+                      "properties": {
+                        "context": {
+                          "type": "string"
+                        },
+                        "effort": {
+                          "type": "string"
+                        },
+                        "mode": {
+                          "type": "string"
+                        },
+                        "summary": {
+                          "type": "null"
+                        }
+                      }
+                    },
+                    "safety_identifier": {
+                      "type": "null"
+                    },
+                    "service_tier": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "store": {
+                      "type": "boolean"
+                    },
+                    "temperature": {
+                      "type": "integer"
+                    },
+                    "text": {
+                      "type": "object",
+                      "properties": {
+                        "format": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "verbosity": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "tool_choice": {
+                      "type": "string"
+                    },
+                    "tool_usage": {
+                      "type": "object",
+                      "properties": {
+                        "image_gen": {
+                          "type": "object",
+                          "properties": {
+                            "input_tokens": {
+                              "type": "integer"
+                            },
+                            "input_tokens_details": {
+                              "type": "object",
+                              "properties": {
+                                "image_tokens": {
+                                  "type": "integer"
+                                },
+                                "text_tokens": {
+                                  "type": "integer"
+                                }
+                              }
+                            },
+                            "output_tokens": {
+                              "type": "integer"
+                            },
+                            "output_tokens_details": {
+                              "type": "object",
+                              "properties": {
+                                "image_tokens": {
+                                  "type": "integer"
+                                },
+                                "text_tokens": {
+                                  "type": "integer"
+                                }
+                              }
+                            },
+                            "total_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "web_search": {
+                          "type": "object",
+                          "properties": {
+                            "num_requests": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "tools": {
+                      "type": "array"
+                    },
+                    "top_logprobs": {
+                      "type": "integer"
+                    },
+                    "top_p": {
+                      "type": "integer"
+                    },
+                    "truncation": {
+                      "type": "string"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "input_tokens": {
+                          "type": "integer"
+                        },
+                        "input_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cache_write_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens_details": {
+                              "type": "object",
+                              "properties": {
+                                "ttl_12h_tokens": {
+                                  "type": "integer"
+                                },
+                                "ttl_30m_tokens": {
+                                  "type": "integer"
+                                }
+                              }
+                            },
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "output_tokens": {
+                          "type": "integer"
+                        },
+                        "output_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        }
+                      }
+                    },
+                    "user": {
+                      "type": "null"
+                    },
+                    "metadata": {
+                      "type": "object"
+                    }
+                  }
+                },
+                "example": {
+                  "access_programs": {
+                    "cyber": "standard"
+                  },
+                  "background": false,
+                  "billing": {
+                    "payer": "developer"
+                  },
+                  "completed_at": 1796275033,
+                  "created_at": 1796275030,
+                  "error": null,
+                  "frequency_penalty": 0,
+                  "id": "resp_08ab11d3660efb14016b10fb55db7c87d0a8381e9506e79fef",
+                  "image": {
+                    "context_compression": "disabled"
+                  },
+                  "incomplete_details": null,
+                  "input_transformations": [],
+                  "instructions": null,
+                  "max_output_tokens": 4096,
+                  "max_tool_calls": null,
+                  "model": "gpt-6.2-astra",
+                  "moderation": null,
+                  "object": "response",
+                  "output": [
+                    {
+                      "content": [
+                        {
+                          "annotations": [],
+                          "logprobs": [],
+                          "text": "A large language model learns patterns in language and uses them to generate text. A reasoning model is typically a large language model trained to spend more computational effort working through problems before answering, especially on tasks that require multiple steps.",
+                          "type": "output_text"
+                        }
+                      ],
+                      "id": "msg_08ab11d3660efb14016b10fb57f0bc87d08c2f8b4677b10617",
+                      "phase": "final_answer",
+                      "role": "assistant",
+                      "status": "completed",
+                      "type": "message"
+                    }
+                  ],
+                  "parallel_tool_calls": true,
+                  "presence_penalty": 0,
+                  "previous_response_id": null,
+                  "prompt_cache_key": null,
+                  "prompt_cache_retention": "24h",
+                  "reasoning": {
+                    "context": "all_turns",
+                    "effort": "medium",
+                    "mode": "standard",
+                    "summary": null
+                  },
+                  "safety_identifier": null,
+                  "service_tier": "default",
+                  "status": "completed",
+                  "store": false,
+                  "temperature": 1,
+                  "text": {
+                    "format": {
+                      "type": "text"
+                    },
+                    "verbosity": "medium"
+                  },
+                  "tool_choice": "auto",
+                  "tool_usage": {
+                    "image_gen": {
+                      "input_tokens": 0,
+                      "input_tokens_details": {
+                        "image_tokens": 0,
+                        "text_tokens": 0
+                      },
+                      "output_tokens": 0,
+                      "output_tokens_details": {
+                        "image_tokens": 0,
+                        "text_tokens": 0
+                      },
+                      "total_tokens": 0
+                    },
+                    "web_search": {
+                      "num_requests": 0
+                    }
+                  },
+                  "tools": [],
+                  "top_logprobs": 0,
+                  "top_p": 1,
+                  "truncation": "disabled",
+                  "usage": {
+                    "input_tokens": 24,
+                    "input_tokens_details": {
+                      "cache_write_tokens": 0,
+                      "cache_write_tokens_details": {
+                        "ttl_12h_tokens": 0,
+                        "ttl_30m_tokens": 0
+                      },
+                      "cached_tokens": 0
+                    },
+                    "output_tokens": 48,
+                    "output_tokens_details": {
+                      "reasoning_tokens": 0
+                    },
+                    "total_tokens": 72
+                  },
+                  "user": null,
+                  "metadata": {}
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "text": {
+                    "type": "object",
+                    "properties": {
+                      "format": {
+                        "type": "object",
+                        "properties": {
+                          "type": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "reasoning": {
+                    "type": "object",
+                    "properties": {
+                      "effort": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "tools": {
+                    "type": "array"
+                  },
+                  "store": {
+                    "type": "boolean"
+                  },
+                  "max_output_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "gpt-6.2-astra",
+                "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "reasoning": {
+                  "effort": "medium"
+                },
+                "tools": [],
+                "store": false,
+                "max_output_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "gpt62Astra",
+        "x-fern-sdk-group-name": [
+          "Responses"
+        ]
+      }
+    },
+    "/responses/{temp.id}": {
+      "get": {
+        "summary": "Response",
+        "responses": {},
+        "x-fern-sdk-method-name": "response",
+        "x-fern-sdk-group-name": [
+          "Responses"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "temp.id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.id}}"
+        }
+      ],
+      "delete": {
+        "summary": "Response",
+        "responses": {},
+        "x-fern-sdk-method-name": "response2",
+        "x-fern-sdk-group-name": [
+          "Responses"
+        ]
+      }
+    },
+    "/vector_stores": {
+      "post": {
+        "summary": "Create vector store",
+        "parameters": [
+          {
+            "name": "OpenAI-Beta",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "assistants=v2"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "name": "Support FAQ"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "createVectorStore",
+        "x-fern-sdk-group-name": [
+          "Vector Stores"
+        ]
+      },
+      "get": {
+        "summary": "List vector stores",
+        "parameters": [
+          {
+            "name": "OpenAI-Beta",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "assistants=v2"
+          }
+        ],
+        "responses": {},
+        "x-fern-sdk-method-name": "listVectorStores",
+        "x-fern-sdk-group-name": [
+          "Vector Stores"
+        ]
+      }
+    },
+    "/vector_stores/{vector_store_id}": {
+      "get": {
+        "summary": "Get vector store",
+        "parameters": [
+          {
+            "name": "OpenAI-Beta",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "assistants=v2"
+          }
+        ],
+        "responses": {},
+        "x-fern-sdk-method-name": "getVectorStore",
+        "x-fern-sdk-group-name": [
+          "Vector Stores"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "vector_store_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.vs_id}}"
+        }
+      ],
+      "post": {
+        "summary": "Modify vector store",
+        "parameters": [
+          {
+            "name": "OpenAI-Beta",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "assistants=v2"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "name": "Support FAQ"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "modifyVectorStore",
+        "x-fern-sdk-group-name": [
+          "Vector Stores"
+        ]
+      },
+      "delete": {
+        "summary": "Delete vector store",
+        "parameters": [
+          {
+            "name": "OpenAI-Beta",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "assistants=v2"
+          }
+        ],
+        "responses": {},
+        "x-fern-sdk-method-name": "deleteVectorStore",
+        "x-fern-sdk-group-name": [
+          "Vector Stores"
+        ]
+      }
+    },
+    "/vector_stores/{vector_store_id}/files": {
+      "post": {
+        "summary": "Create vector store file",
+        "parameters": [
+          {
+            "name": "OpenAI-Beta",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "assistants=v2"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file_id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "file_id": "file-oc7YnIjScY3K7UW8kZ2ziVNo"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "createVectorStoreFile",
+        "x-fern-sdk-group-name": [
+          "Vector Stores"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "vector_store_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.vs_id}}"
+        }
+      ],
+      "get": {
+        "summary": "List vector store files",
+        "parameters": [
+          {
+            "name": "OpenAI-Beta",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "assistants=v2"
+          }
+        ],
+        "responses": {},
+        "x-fern-sdk-method-name": "listVectorStoreFiles",
+        "x-fern-sdk-group-name": [
+          "Vector Stores"
+        ]
+      }
+    },
+    "/vector_stores/{vector_store_id}/files/{file_id}": {
+      "get": {
+        "summary": "Get vector store file",
+        "parameters": [
+          {
+            "name": "OpenAI-Beta",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "assistants=v2"
+          }
+        ],
+        "responses": {},
+        "x-fern-sdk-method-name": "getVectorStoreFile",
+        "x-fern-sdk-group-name": [
+          "Vector Stores"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "vector_store_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.vs_id}}"
+        },
+        {
+          "name": "file_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.file_id}}"
+        }
+      ],
+      "delete": {
+        "summary": "Delete vector store file",
+        "parameters": [
+          {
+            "name": "OpenAI-Beta",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "assistants=v2"
+          }
+        ],
+        "responses": {},
+        "x-fern-sdk-method-name": "deleteVectorStoreFile",
+        "x-fern-sdk-group-name": [
+          "Vector Stores"
+        ]
+      }
+    },
+    "/vector_stores/{vector_store_id}/file_batches": {
+      "post": {
+        "summary": "Create vector store file batch",
+        "parameters": [
+          {
+            "name": "OpenAI-Beta",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "assistants=v2"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "example": {
+                "file_ids": [
+                  "{{temp.file_id}}"
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "createVectorStoreFileBatch",
+        "x-fern-sdk-group-name": [
+          "Vector Stores"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "vector_store_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.vs_id}}"
+        }
+      ]
+    },
+    "/vector_stores/{vector_store_id}/file_batches/{batch_id}": {
+      "get": {
+        "summary": "Get vector store file batch",
+        "parameters": [
+          {
+            "name": "OpenAI-Beta",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "assistants=v2"
+          }
+        ],
+        "responses": {},
+        "x-fern-sdk-method-name": "getVectorStoreFileBatch",
+        "x-fern-sdk-group-name": [
+          "Vector Stores"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "vector_store_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.vs_id}}"
+        },
+        {
+          "name": "batch_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.vsfb_id}}"
+        }
+      ]
+    },
+    "/vector_stores/{vector_store_id}/file_batches/{batch_id}/files": {
+      "get": {
+        "summary": "List vector store file batch files",
+        "parameters": [
+          {
+            "name": "OpenAI-Beta",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "assistants=v2"
+          }
+        ],
+        "responses": {},
+        "x-fern-sdk-method-name": "listVectorStoreFileBatchFiles",
+        "x-fern-sdk-group-name": [
+          "Vector Stores"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "vector_store_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.vs_id}}"
+        },
+        {
+          "name": "batch_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp._vsfb_id}}"
+        }
+      ]
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "BearerAuth": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+---
+title: "📌 Celeris API ⚡"
+---
+
+### About
+
+"Celeris is an AI research lab building frontier language models with ultra-low latency for voice, agents, and real-time AI applications."
+
+Celeris builds its own diffusion language models, which refine many output tokens in parallel, and serves them through an OpenAI-compatible API with Chat, Responses and System One decisions. On the workspace overview it is listed under **Model makers**.
+
+### Prerequisites
+
+- Postman Account
+    
+- Celeris Account: [https://celeris.ai/](https://celeris.ai/)
+    
+
+### Usage
+
+1. Create a fork
+    
+2. Update collection variables
+    
+3. Send requests
+
+Start with the 🚀 Get Started folder.
+
+Add your key to your **Postman Vault** as `celeris_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:celeris_api_key}}`, so your key never leaves your device.
+
+The model name is part of the URL (`{{baseUrl}}/<model>/v1/...`) and must match the `model` field in the body.
+
+### Documentation
+
+- API: [https://docs.celeris.ai/api-reference](https://docs.celeris.ai/api-reference)
+    
+- Models: [https://docs.celeris.ai/models](https://docs.celeris.ai/models)

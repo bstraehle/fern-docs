@@ -1,0 +1,38 @@
+---
+title: "📌 Luma AI API"
+---
+
+### About Luma AI
+
+"Luma AI is the creative AI platform for video generation and image creation."
+
+Luma AI builds its own Ray video and Uni image models. On the workspace overview it is listed under **Image & video**.
+
+### Prerequisites
+
+- Postman Account
+    
+- Luma AI Account: [https://lumalabs.ai/api](https://lumalabs.ai/api)
+    
+
+### Usage
+
+1. Create a fork
+    
+2. Update collection variables
+    
+3. Send requests
+
+Start with the 🚀 Get Started folder.
+
+Add your key to your **Postman Vault** as `luma_ai_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:luma_ai_api_key}}`, so your key never leaves your device.
+
+### Documentation
+
+- API: [https://docs.agents.lumalabs.ai/](https://docs.agents.lumalabs.ai/)
+    
+- Models: [https://docs.agents.lumalabs.ai/guides/model](https://docs.agents.lumalabs.ai/guides/model)
+
+### Notes
+
+Generation is asynchronous: **Generations / Get generation** polls `temp.generation_id` until `state` is `completed`.

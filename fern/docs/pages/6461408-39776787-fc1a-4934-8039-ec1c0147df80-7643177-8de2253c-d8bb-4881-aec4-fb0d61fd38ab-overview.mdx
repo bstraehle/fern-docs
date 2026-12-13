@@ -1,0 +1,38 @@
+---
+title: "📌 Runway API"
+---
+
+### About Runway
+
+"Runway is building foundational Real-World Intelligence that can understand, simulate and act in the world."
+
+Runway builds its own Gen video and image models and serves them through its own API. On the workspace overview it is listed under **Image & video**.
+
+### Prerequisites
+
+- Postman Account
+    
+- Runway Account: [https://dev.runway.com/](https://dev.runway.com/)
+    
+
+### Usage
+
+1. Create a fork
+    
+2. Update collection variables
+    
+3. Send requests
+
+Start with the 🚀 Get Started folder.
+
+Add your key to your **Postman Vault** as `runway_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:runway_api_key}}`, so your key never leaves your device.
+
+### Documentation
+
+- API: [https://docs.dev.runwayml.com/](https://docs.dev.runwayml.com/)
+    
+- Models: [https://dev.runway.com/models](https://dev.runway.com/models)
+
+### Notes
+
+Generation endpoints are asynchronous: they return a task `id`; **Tasks / Get task** polls `temp.task_id` until `status` is `SUCCEEDED` or `FAILED`.

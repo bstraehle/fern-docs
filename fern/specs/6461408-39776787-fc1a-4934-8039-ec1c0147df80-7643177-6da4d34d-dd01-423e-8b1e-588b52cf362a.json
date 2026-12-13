@@ -1,0 +1,731 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Perplexity AI API",
+    "version": "1.0.0",
+    "description": "### About\n\n\"Perplexity is a free AI-powered answer engine that provides accurate, trusted, and real-time answers to any question.\"\n\nPerplexity's Sonar models answer with live web search results and citations, and its Search API returns ranked web results. On the workspace overview it is listed under **Search & retrieval**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Perplexity AI Account: [https://www.perplexity.ai/](https://www.perplexity.ai/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `perplexity_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:perplexity_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://docs.perplexity.ai/api-reference/chat-completions-post](https://docs.perplexity.ai/api-reference/chat-completions-post)\n    \n- Models: [https://docs.perplexity.ai/getting-started/models](https://docs.perplexity.ai/getting-started/models)"
+  },
+  "servers": [
+    {
+      "url": "https://iam.cloud.ibm.com"
+    },
+    {
+      "url": "https://us-south.ml.cloud.ibm.com"
+    },
+    {
+      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
+    },
+    {
+      "url": "https://bedrock-mantle.us-west-2.api.aws"
+    },
+    {
+      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
+    },
+    {
+      "url": "https://api.example.com"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1"
+    },
+    {
+      "url": "https://generativelanguage.googleapis.com/v1beta"
+    },
+    {
+      "url": "https://aiplatform.googleapis.com"
+    },
+    {
+      "url": "https://us-central1-aiplatform.googleapis.com/v1"
+    },
+    {
+      "url": "https://api.mistral.ai/v1"
+    },
+    {
+      "url": "https://api.cohere.ai/v2"
+    },
+    {
+      "url": "https://api.cohere.ai/v1"
+    },
+    {
+      "url": "https://api.anthropic.com/v1"
+    },
+    {
+      "url": "https://api.stability.ai"
+    },
+    {
+      "url": "https://api.deepgram.com/v1"
+    },
+    {
+      "url": "https://api.together.xyz/v1"
+    },
+    {
+      "url": "https://api.together.ai"
+    },
+    {
+      "url": "https://integrate.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://ai.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/openai"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/inference"
+    },
+    {
+      "url": "https://api.perplexity.ai"
+    },
+    {
+      "url": "https://api.fireworks.ai/inference/v1"
+    },
+    {
+      "url": "https://api.fireworks.ai/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/cerebras/v1"
+    },
+    {
+      "url": "https://router.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-openai-assistants.hf.space"
+    },
+    {
+      "url": "https://bstraehle-gaia.hf.space"
+    },
+    {
+      "url": "https://api-inference.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-advanced-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/fireworks-ai/v1"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/groq/openai/v1"
+    },
+    {
+      "url": "https://bstraehle-agentic-ai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/nebius/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/novita/v3/openai"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/together/v1"
+    },
+    {
+      "url": "https://api.openai.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com"
+    },
+    {
+      "url": "http://localhost:11434/api"
+    },
+    {
+      "url": "https://ollama.com/api"
+    },
+    {
+      "url": "https://ollama.com"
+    },
+    {
+      "url": "https://api.x.ai/v1"
+    },
+    {
+      "url": "https://api.deepseek.com/v1"
+    },
+    {
+      "url": "https://api.cerebras.ai/v1"
+    },
+    {
+      "url": "https://api.sambanova.ai/v1"
+    },
+    {
+      "url": "https://api.novita.ai/v3/openai"
+    },
+    {
+      "url": "https://api.novita.ai/v3"
+    },
+    {
+      "url": "https://api.novita.ai/v3beta"
+    },
+    {
+      "url": "https://queue.fal.run/fal-ai"
+    },
+    {
+      "url": "https://queue.fal.run"
+    },
+    {
+      "url": "https://openrouter.ai/api/v1"
+    },
+    {
+      "url": "https://openrouter.ai"
+    },
+    {
+      "url": "https://api.studio.nebius.ai/v1"
+    },
+    {
+      "url": "https://api.edenai.run/v2"
+    },
+    {
+      "url": "https://api.reka.ai/v1"
+    },
+    {
+      "url": "http://localhost:12434/engines/llama.cpp/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
+    },
+    {
+      "url": "https://api.voyageai.com/v1"
+    },
+    {
+      "url": "https://api.meta.ai/v1"
+    },
+    {
+      "url": "https://api.typesafe.ai/v1"
+    },
+    {
+      "url": "https://api.z.ai/api/paas/v4"
+    },
+    {
+      "url": "https://api.xiaomimimo.com/v1"
+    },
+    {
+      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
+    },
+    {
+      "url": "https://api.stepfun.ai/v1"
+    },
+    {
+      "url": "https://api.moonshot.ai/v1"
+    },
+    {
+      "url": "https://api.minimax.io"
+    },
+    {
+      "url": "https://api.bfl.ai/v1"
+    },
+    {
+      "url": "https://api.dev.runwayml.com/v1"
+    },
+    {
+      "url": "https://agents.lumalabs.ai/v1"
+    },
+    {
+      "url": "https://api.assemblyai.com/v2"
+    },
+    {
+      "url": "https://api.cartesia.ai"
+    },
+    {
+      "url": "https://api.ant-ling.com/v1"
+    },
+    {
+      "url": "https://api.reflection.ai/openai/v1"
+    },
+    {
+      "url": "https://api.upstage.ai/v1"
+    },
+    {
+      "url": "https://inference.celeris.ai"
+    },
+    {
+      "url": "https://api.siliconflow.com/v1"
+    },
+    {
+      "url": "https://api.elevenlabs.io/v1"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "Chat (sonar-pro)",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Sat, 17 Oct 2026 18:05:53 GMT"
+              },
+              "Transfer-Encoding": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chunked"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "x-ratelimit-limit": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1
+              },
+              "x-ratelimit-remaining": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 0
+              },
+              "x-ratelimit-reset": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1792260354
+              },
+              "x-ratelimit-used": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "f16028c7-d7f1-414d-bab7-ae24010f2e30"
+              },
+              "Server-Timing": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cfEdge;dur=39,cfOrigin;dur=2059"
+              },
+              "cf-cache-status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=31536000; includeSubDomains; preload"
+              },
+              "CF-RAY": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a4c13bdaeb333127-DFW"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "delta": {
+                            "type": "object",
+                            "properties": {
+                              "content": {
+                                "type": "string"
+                              },
+                              "role": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "content": {
+                                "type": "string"
+                              },
+                              "role": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "citations": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "format": "uri"
+                      }
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "search_results": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "date": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "last_updated": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "place_metadata": {
+                            "type": "null"
+                          },
+                          "snippet": {
+                            "type": "string"
+                          },
+                          "source": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": "string",
+                            "format": "uri"
+                          }
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "cost": {
+                          "type": "object",
+                          "properties": {
+                            "input_tokens_cost": {
+                              "type": "number"
+                            },
+                            "output_tokens_cost": {
+                              "type": "number"
+                            },
+                            "request_cost": {
+                              "type": "number"
+                            },
+                            "total_cost": {
+                              "type": "number"
+                            }
+                          }
+                        },
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "search_context_size": {
+                          "type": "string"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "choices": [
+                    {
+                      "delta": {
+                        "content": "",
+                        "role": "assistant"
+                      },
+                      "finish_reason": "stop",
+                      "index": 0,
+                      "message": {
+                        "content": "A **large language model (LLM)** primarily generates fluent text by predicting likely sequences, while a **reasoning model** is an LLM specially trained to spend additional computation working through multi-step problems before answering.[1][2] Consequently, reasoning models are generally slower but stronger at complex tasks such as mathematics, coding, logic, and planning.[1][5]",
+                        "role": "assistant"
+                      }
+                    }
+                  ],
+                  "citations": [
+                    "https://www.ibm.com/think/topics/reasoning-model",
+                    "https://vercel.com/i/reasoning-models-vs-standard-llms",
+                    "https://en.wikipedia.org/wiki/Reasoning_model",
+                    "https://zapier.com/blog/ai-reasoning/",
+                    "https://decagon.ai/glossary/what-is-a-reasoning-model",
+                    "https://www.educative.io/blog/reasoning-models-vs-llm",
+                    "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/general-purpose-vs-reasoning-models-in-azure-openai/4403091",
+                    "https://cameronrwolfe.substack.com/p/demystifying-reasoning-models",
+                    "https://link.springer.com/chapter/10.1007/978-3-032-08872-7_2",
+                    "https://magazine.sebastianraschka.com/p/understanding-reasoning-llms"
+                  ],
+                  "created": 1792260353,
+                  "id": "resp_15d8c7c5-3835-4cd2-a7e3-94d3cee80245",
+                  "model": "sonar-pro",
+                  "object": "chat.completion",
+                  "search_results": [
+                    {
+                      "date": "2025-08-07",
+                      "last_updated": "2026-10-14",
+                      "place_metadata": null,
+                      "snippet": "# What is a reasoning model?\n## What is a reasoning model?\nA reasoning model, also called a *thinking model * or *large reasoning mode* l (LRM), is a large language model (LLM) that has been fine-tuned to perform multi-step problem-solving by generating intermediate steps, often called “reasoning tr...",
+                      "source": "web",
+                      "title": "What Is a Reasoning Model? | IBM",
+                      "url": "https://www.ibm.com/think/topics/reasoning-model"
+                    },
+                    {
+                      "date": "2026-08-07",
+                      "last_updated": "2026-10-15",
+                      "place_metadata": null,
+                      "snippet": "# Reasoning models vs standard LLMs: Which one should handle each request?\nReasoning models and standard LLMs answer the same request in different ways, and the difference is where the compute goes.\nA standard model resolves a request in one pass per output token.\nA reasoning model spends extra comp...",
+                      "source": "web",
+                      "title": "Reasoning models vs standard LLMs: which one? - Vercel",
+                      "url": "https://vercel.com/i/reasoning-models-vs-standard-llms"
+                    },
+                    {
+                      "date": "2025-01-27",
+                      "last_updated": "2026-10-12",
+                      "place_metadata": null,
+                      "snippet": "**Reasoning language models** (**RLMs**) or **large reasoning models** (**LRMs**) are large language models that are trained to solve tasks that require several steps of reasoning.\nThey tend to do better on logic, math, and programming tasks than standard LLMs, can revisit and revise earlier steps, ...",
+                      "source": "web",
+                      "title": "Reasoning model - Wikipedia",
+                      "url": "https://en.wikipedia.org/wiki/Reasoning_model"
+                    },
+                    {
+                      "date": null,
+                      "last_updated": "2026-10-16",
+                      "place_metadata": null,
+                      "snippet": "# What are AI reasoning models?\nIf regular AI models are an overeager junior coworker who always runs with their first idea no matter how bad it is, reasoning models (large language models with reasoning abilities) are experienced executive assistants who slow down and consider their options.\nThey t...",
+                      "source": "web",
+                      "title": "What are AI reasoning models? - Zapier",
+                      "url": "https://zapier.com/blog/ai-reasoning/"
+                    },
+                    {
+                      "date": null,
+                      "last_updated": "2026-10-09",
+                      "place_metadata": null,
+                      "snippet": "**A reasoning model** is a large language model trained to spend significant inference-time compute generating an internal chain of thought before producing its final answer.\nRather than committing to a response in a single forward pass, the model works through the problem in a sequence of intermedi...",
+                      "source": "web",
+                      "title": "What is a reasoning model? - Decagon",
+                      "url": "https://decagon.ai/glossary/what-is-a-reasoning-model"
+                    },
+                    {
+                      "date": null,
+                      "last_updated": "2026-10-16",
+                      "place_metadata": null,
+                      "snippet": "## This blog explains how LLMs generate language through pattern prediction, while reasoning models emphasize step-by-step problem solving to handle complex tasks more effectively.\n...\nWhile traditional language models rely heavily on pattern recognition learned from training data, reasoning-focused...",
+                      "source": "web",
+                      "title": "www.educative.io › blog › reasoning-models-vs-llmReasoning models vs LLM in modern AI systems - Educative",
+                      "url": "https://www.educative.io/blog/reasoning-models-vs-llm"
+                    },
+                    {
+                      "date": "2025-04-11",
+                      "last_updated": "2026-10-08",
+                      "place_metadata": null,
+                      "snippet": "- **General-Purpose Models** – Designed for broad tasks like conversation, content generation, and multimodal input processing.\n- **Reasoning Models** – Optimized for tasks requiring logic, problem-solving, and step-by-step breakdowns.\n...\nIn the context of large language models, \"reasoning\" refers ...",
+                      "source": "web",
+                      "title": "General-Purpose vs Reasoning Models in Azure OpenAI",
+                      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/general-purpose-vs-reasoning-models-in-azure-openai/4403091"
+                    },
+                    {
+                      "date": "2025-02-18",
+                      "last_updated": "2026-10-14",
+                      "place_metadata": null,
+                      "snippet": "Reasoning models approach problem solving in a completely different manner compared to standard LLMs.\nIn particular, they spend a variable amount of time “thinking” prior to providing their final answer to a question.\n...\n**Long CoT.** The main difference between a reasoning model and a standard LLM...",
+                      "source": "web",
+                      "title": "Demystifying Reasoning Models - by Cameron R. Wolfe, Ph.D.",
+                      "url": "https://cameronrwolfe.substack.com/p/demystifying-reasoning-models"
+                    },
+                    {
+                      "date": "2026-01-23",
+                      "last_updated": "2026-10-16",
+                      "place_metadata": null,
+                      "snippet": "An LLM is a statistical representation of language obtained from training and fine-tuning a neural network using vast amounts of language data.\n...\nAnother limitation is reasoning, which is the cognitive process of deriving conclusions from premises or evidence.\nLLMs excel at recognizing language pa...",
+                      "source": "web",
+                      "title": "Overview of Artificial Intelligence, Machine Learning, Natural ...",
+                      "url": "https://link.springer.com/chapter/10.1007/978-3-032-08872-7_2"
+                    },
+                    {
+                      "date": "2025-02-05",
+                      "last_updated": "2026-10-16",
+                      "place_metadata": null,
+                      "snippet": "The development of reasoning models is one of these specializations.\nThis means we refine LLMs to excel at complex tasks that are best solved with intermediate steps, such as puzzles, advanced math, and coding challenges.\n...\nIn this article, I define \"reasoning\" as the process of answering question...",
+                      "source": "web",
+                      "title": "Understanding Reasoning LLMs - by Sebastian Raschka, PhD",
+                      "url": "https://magazine.sebastianraschka.com/p/understanding-reasoning-llms"
+                    }
+                  ],
+                  "usage": {
+                    "completion_tokens": 78,
+                    "cost": {
+                      "input_tokens_cost": 0.0022,
+                      "output_tokens_cost": 0.00019,
+                      "request_cost": 0.0025,
+                      "total_cost": 0.00489
+                    },
+                    "prompt_tokens": 18,
+                    "search_context_size": "low",
+                    "total_tokens": 96
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "content": {
+                          "type": "string"
+                        },
+                        "role": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  },
+                  "stream": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "example": {
+                "model": "sonar-pro",
+                "messages": [
+                  {
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                    "role": "user"
+                  }
+                ],
+                "max_tokens": 4096,
+                "stream": false
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "chatSonarPro",
+        "x-fern-sdk-group-name": [
+          "🚀 Get Started"
+        ]
+      }
+    },
+    "/search": {
+      "post": {
+        "summary": "Search",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "query": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "example": {
+                "query": [
+                  "What is Comet Browser?",
+                  "Perplexity AI",
+                  "Perplexity Changelog"
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "search",
+        "x-fern-sdk-group-name": [
+          "Search"
+        ]
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "BearerAuth": []
+    }
+  ]
+}

@@ -1,0 +1,1382 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Replicate API",
+    "version": "1.0.0",
+    "description": "### About Replicate\n\n\"Run open-source machine learning models with a cloud API\"\n\nReplicate hosts thousands of community and official models, from image and video generation to LLMs, behind one prediction API. On the workspace overview it is listed under **Image & video**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Replicate Account: [https://replicate.com/](https://replicate.com/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `replicate_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:replicate_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://replicate.com/docs/reference/http](https://replicate.com/docs/reference/http)\n    \n- Models: [https://replicate.com/explore#collections](https://replicate.com/explore#collections)"
+  },
+  "servers": [
+    {
+      "url": "https://iam.cloud.ibm.com"
+    },
+    {
+      "url": "https://us-south.ml.cloud.ibm.com"
+    },
+    {
+      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
+    },
+    {
+      "url": "https://bedrock-mantle.us-west-2.api.aws"
+    },
+    {
+      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
+    },
+    {
+      "url": "https://api.example.com"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1"
+    },
+    {
+      "url": "https://generativelanguage.googleapis.com/v1beta"
+    },
+    {
+      "url": "https://aiplatform.googleapis.com"
+    },
+    {
+      "url": "https://us-central1-aiplatform.googleapis.com/v1"
+    },
+    {
+      "url": "https://api.mistral.ai/v1"
+    },
+    {
+      "url": "https://api.cohere.ai/v2"
+    },
+    {
+      "url": "https://api.cohere.ai/v1"
+    },
+    {
+      "url": "https://api.anthropic.com/v1"
+    },
+    {
+      "url": "https://api.stability.ai"
+    },
+    {
+      "url": "https://api.deepgram.com/v1"
+    },
+    {
+      "url": "https://api.together.xyz/v1"
+    },
+    {
+      "url": "https://api.together.ai"
+    },
+    {
+      "url": "https://integrate.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://ai.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/openai"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/inference"
+    },
+    {
+      "url": "https://api.perplexity.ai"
+    },
+    {
+      "url": "https://api.fireworks.ai/inference/v1"
+    },
+    {
+      "url": "https://api.fireworks.ai/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/cerebras/v1"
+    },
+    {
+      "url": "https://router.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-openai-assistants.hf.space"
+    },
+    {
+      "url": "https://bstraehle-gaia.hf.space"
+    },
+    {
+      "url": "https://api-inference.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-advanced-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/fireworks-ai/v1"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/groq/openai/v1"
+    },
+    {
+      "url": "https://bstraehle-agentic-ai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/nebius/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/novita/v3/openai"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/together/v1"
+    },
+    {
+      "url": "https://api.openai.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com"
+    },
+    {
+      "url": "http://localhost:11434/api"
+    },
+    {
+      "url": "https://ollama.com/api"
+    },
+    {
+      "url": "https://ollama.com"
+    },
+    {
+      "url": "https://api.x.ai/v1"
+    },
+    {
+      "url": "https://api.deepseek.com/v1"
+    },
+    {
+      "url": "https://api.cerebras.ai/v1"
+    },
+    {
+      "url": "https://api.sambanova.ai/v1"
+    },
+    {
+      "url": "https://api.novita.ai/v3/openai"
+    },
+    {
+      "url": "https://api.novita.ai/v3"
+    },
+    {
+      "url": "https://api.novita.ai/v3beta"
+    },
+    {
+      "url": "https://queue.fal.run/fal-ai"
+    },
+    {
+      "url": "https://queue.fal.run"
+    },
+    {
+      "url": "https://openrouter.ai/api/v1"
+    },
+    {
+      "url": "https://openrouter.ai"
+    },
+    {
+      "url": "https://api.studio.nebius.ai/v1"
+    },
+    {
+      "url": "https://api.edenai.run/v2"
+    },
+    {
+      "url": "https://api.reka.ai/v1"
+    },
+    {
+      "url": "http://localhost:12434/engines/llama.cpp/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
+    },
+    {
+      "url": "https://api.voyageai.com/v1"
+    },
+    {
+      "url": "https://api.meta.ai/v1"
+    },
+    {
+      "url": "https://api.typesafe.ai/v1"
+    },
+    {
+      "url": "https://api.z.ai/api/paas/v4"
+    },
+    {
+      "url": "https://api.xiaomimimo.com/v1"
+    },
+    {
+      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
+    },
+    {
+      "url": "https://api.stepfun.ai/v1"
+    },
+    {
+      "url": "https://api.moonshot.ai/v1"
+    },
+    {
+      "url": "https://api.minimax.io"
+    },
+    {
+      "url": "https://api.bfl.ai/v1"
+    },
+    {
+      "url": "https://api.dev.runwayml.com/v1"
+    },
+    {
+      "url": "https://agents.lumalabs.ai/v1"
+    },
+    {
+      "url": "https://api.assemblyai.com/v2"
+    },
+    {
+      "url": "https://api.cartesia.ai"
+    },
+    {
+      "url": "https://api.ant-ling.com/v1"
+    },
+    {
+      "url": "https://api.reflection.ai/openai/v1"
+    },
+    {
+      "url": "https://api.upstage.ai/v1"
+    },
+    {
+      "url": "https://inference.celeris.ai"
+    },
+    {
+      "url": "https://api.siliconflow.com/v1"
+    },
+    {
+      "url": "https://api.elevenlabs.io/v1"
+    }
+  ],
+  "paths": {
+    "/models/anthropic/claude-opus-4.7/predictions": {
+      "post": {
+        "summary": "Chat (anthropic/claude-opus-4.7)",
+        "responses": {
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Sat, 17 Oct 2026 18:06:05 GMT"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 701
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "CF-Ray": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a4c13c31ae5a68fa-DFW"
+              },
+              "CF-Cache-Status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=15552000"
+              },
+              "Via": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1.1 google"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              },
+              "expect-ct": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=86400, enforce"
+              },
+              "ratelimit-remaining": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 0
+              },
+              "ratelimit-reset": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 10
+              },
+              "referrer-policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "same-origin"
+              },
+              "replicate-prediction-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "pnksx5ewqsrmr0d19c59sxysam"
+              },
+              "x-content-type-options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "x-frame-options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "SAMEORIGIN"
+              },
+              "x-xss-protection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1; mode=block"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "accept-encoding"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "version": {
+                      "type": "string"
+                    },
+                    "input": {
+                      "type": "object",
+                      "properties": {
+                        "prompt": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "logs": {
+                      "type": "string"
+                    },
+                    "output": {
+                      "type": "null"
+                    },
+                    "data_removed": {
+                      "type": "boolean"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "source": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "created_at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "urls": {
+                      "type": "object",
+                      "properties": {
+                        "cancel": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "get": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "stream": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "web": {
+                          "type": "string",
+                          "format": "uri"
+                        }
+                      }
+                    },
+                    "stream": {
+                      "type": "boolean"
+                    }
+                  }
+                },
+                "example": {
+                  "id": "pnksx5ewqsrmr0d19c59sxysam",
+                  "model": "anthropic/claude-opus-4.7",
+                  "version": "hidden",
+                  "input": {
+                    "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  },
+                  "logs": "",
+                  "output": null,
+                  "data_removed": false,
+                  "error": null,
+                  "source": "api",
+                  "status": "starting",
+                  "created_at": "2026-10-17T18:06:05.502Z",
+                  "urls": {
+                    "cancel": "https://api.replicate.com/v1/predictions/pnksx5ewqsrmr0d19c59sxysam/cancel",
+                    "get": "https://api.replicate.com/v1/predictions/pnksx5ewqsrmr0d19c59sxysam",
+                    "stream": "https://stream-b.svc.ric2.c.replicate.net/v1/streams/kmjr522z5djlqjoh3b5hu7doofhqeenp4xnsspgrplidnvhbjy3q",
+                    "web": "https://replicate.com/p/pnksx5ewqsrmr0d19c59sxysam"
+                  },
+                  "stream": true
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "stream": {
+                    "type": "boolean"
+                  },
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "prompt": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "stream": true,
+                "input": {
+                  "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "chatAnthropicClaudeOpus47",
+        "x-fern-sdk-group-name": [
+          "🚀 Get Started"
+        ]
+      }
+    },
+    "/v1/predictions/{prediction_id}": {
+      "get": {
+        "summary": "Chat (anthropic/claude-opus-4.7) - Get prediction",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Sat, 17 Oct 2026 18:09:13 GMT"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1648
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "ratelimit-remaining": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 59999
+              },
+              "ratelimit-reset": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1
+              },
+              "via": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1.1 google"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              },
+              "cf-cache-status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "x-xss-protection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1; mode=block"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=15552000"
+              },
+              "expect-ct": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=86400, enforce"
+              },
+              "referrer-policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "same-origin"
+              },
+              "x-content-type-options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "x-frame-options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "SAMEORIGIN"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "CF-RAY": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a4c140cacd774755-DFW"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "version": {
+                      "type": "string"
+                    },
+                    "input": {
+                      "type": "object",
+                      "properties": {
+                        "prompt": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "logs": {
+                      "type": "string"
+                    },
+                    "output": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "data_removed": {
+                      "type": "boolean"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "source": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "created_at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "started_at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "completed_at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "urls": {
+                      "type": "object",
+                      "properties": {
+                        "cancel": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "get": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "stream": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "web": {
+                          "type": "string",
+                          "format": "uri"
+                        }
+                      }
+                    },
+                    "metrics": {
+                      "type": "object",
+                      "properties": {
+                        "input_token_count": {
+                          "type": "integer"
+                        },
+                        "output_token_count": {
+                          "type": "integer"
+                        },
+                        "predict_time": {
+                          "type": "number"
+                        },
+                        "time_to_first_token": {
+                          "type": "number"
+                        },
+                        "token_input_count": {
+                          "type": "integer"
+                        },
+                        "token_output_count": {
+                          "type": "integer"
+                        },
+                        "tokens_per_second": {
+                          "type": "number"
+                        },
+                        "total_time": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "stream": {
+                      "type": "boolean"
+                    }
+                  }
+                },
+                "example": {
+                  "id": "pnksx5ewqsrmr0d19c59sxysam",
+                  "model": "anthropic/claude-opus-4.7",
+                  "version": "hidden",
+                  "input": {
+                    "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  },
+                  "logs": "Running prediction... \n\nUsing model: claude-opus-4-7\n",
+                  "output": [
+                    "A",
+                    " large language model (LLM)",
+                    " generates respon",
+                    "ses by predicting lik",
+                    "ely next t",
+                    "okens based",
+                    " on patterns lear",
+                    "ned from",
+                    " training data, typ",
+                    "ically producing answers in",
+                    " a single for",
+                    "ward pass. A reaso",
+                    "ning model is",
+                    " a",
+                    " type",
+                    " of LLM spec",
+                    "ifically trained or",
+                    " pr",
+                    "ompted to per",
+                    "form expl",
+                    "icit step-by-step th",
+                    "inking (often",
+                    " through ext",
+                    "ended intern",
+                    "al \"",
+                    "chain-",
+                    "of-thought\" process",
+                    "es) before producing a final answ",
+                    "er, making",
+                    " it better",
+                    " su",
+                    "ited for complex probl",
+                    "ems in",
+                    " math, log",
+                    "ic, and coding."
+                  ],
+                  "data_removed": false,
+                  "error": null,
+                  "source": "api",
+                  "status": "succeeded",
+                  "created_at": "2026-10-17T18:06:05.502Z",
+                  "started_at": "2026-10-17T18:06:05.544388928Z",
+                  "completed_at": "2026-10-17T18:06:08.045161662Z",
+                  "urls": {
+                    "cancel": "https://api.replicate.com/v1/predictions/pnksx5ewqsrmr0d19c59sxysam/cancel",
+                    "get": "https://api.replicate.com/v1/predictions/pnksx5ewqsrmr0d19c59sxysam",
+                    "stream": "https://stream-b.svc.ric2.c.replicate.net/v1/streams/kmjr522z5djlqjoh3b5hu7doofhqeenp4xnsspgrplidnvhbjy3q",
+                    "web": "https://replicate.com/p/pnksx5ewqsrmr0d19c59sxysam"
+                  },
+                  "metrics": {
+                    "input_token_count": 35,
+                    "output_token_count": 135,
+                    "predict_time": 2.500772734,
+                    "time_to_first_token": 0.000722979,
+                    "token_input_count": 35,
+                    "token_output_count": 135,
+                    "tokens_per_second": 53.99892531338841,
+                    "total_time": 2.543161662
+                  },
+                  "stream": true
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "chatAnthropicClaudeOpus47GetPrediction",
+        "x-fern-sdk-group-name": [
+          "🚀 Get Started"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "prediction_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.id}}"
+        }
+      ]
+    },
+    "/models/deepseek-ai/deepseek-v3.1/predictions": {
+      "post": {
+        "summary": "deepseek-ai/deepseek-v3.1",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "stream": {
+                    "type": "boolean"
+                  },
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "prompt": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "stream": true,
+                "input": {
+                  "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "deepseekAiDeepseekV31",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    },
+    "/models/deepseek-ai/deepseek-r1/predictions": {
+      "post": {
+        "summary": "deepseek-ai/deepseek-r1",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "stream": {
+                    "type": "boolean"
+                  },
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "prompt": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "stream": true,
+                "input": {
+                  "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "deepseekAiDeepseekR1",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    },
+    "/models/ibm-granite/granite-3.2-8b-instruct/predictions": {
+      "post": {
+        "summary": "ibm-granite/granite-3.2-8b-instruct",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "stream": {
+                    "type": "boolean"
+                  },
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "prompt": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "stream": true,
+                "input": {
+                  "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "ibmGraniteGranite328bInstruct",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    },
+    "/models/ibm-granite/granite-vision-3.2-2b/predictions": {
+      "post": {
+        "summary": "ibm-granite/granite-vision-3.2-2b",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "stream": {
+                    "type": "boolean"
+                  },
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "image": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "prompt": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "stream": true,
+                "input": {
+                  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg",
+                  "prompt": "Describe this image in one sentence."
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "ibmGraniteGraniteVision322b",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    },
+    "/models/meta/meta-llama-3.1-405b-instruct/predictions": {
+      "post": {
+        "summary": "meta/meta-llama-3.1-405b-instruct",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "top_p": {
+                        "type": "number"
+                      },
+                      "prompt": {
+                        "type": "string"
+                      },
+                      "max_tokens": {
+                        "type": "integer"
+                      },
+                      "min_tokens": {
+                        "type": "integer"
+                      },
+                      "temperature": {
+                        "type": "number"
+                      },
+                      "prompt_template": {
+                        "type": "string"
+                      },
+                      "presence_penalty": {
+                        "type": "number"
+                      },
+                      "frequency_penalty": {
+                        "type": "number"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "input": {
+                  "top_p": 0.9,
+                  "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                  "max_tokens": 512,
+                  "min_tokens": 0,
+                  "temperature": 0.6,
+                  "prompt_template": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nYou are a helpful assistant<|eot_id|><|start_header_id|>user<|end_header_id|>\n\n{prompt}<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+                  "presence_penalty": 1.15,
+                  "frequency_penalty": 0.2
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "metaMetaLlama31405bInstruct",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    },
+    "/models/meta/meta-llama-3-70b-instruct/predictions": {
+      "post": {
+        "summary": "meta/meta-llama-3-70b-instruct",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "top_p": {
+                        "type": "number"
+                      },
+                      "prompt": {
+                        "type": "string"
+                      },
+                      "max_tokens": {
+                        "type": "integer"
+                      },
+                      "min_tokens": {
+                        "type": "integer"
+                      },
+                      "temperature": {
+                        "type": "number"
+                      },
+                      "prompt_template": {
+                        "type": "string"
+                      },
+                      "presence_penalty": {
+                        "type": "number"
+                      },
+                      "frequency_penalty": {
+                        "type": "number"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "input": {
+                  "top_p": 0.9,
+                  "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                  "max_tokens": 512,
+                  "min_tokens": 0,
+                  "temperature": 0.6,
+                  "prompt_template": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nYou are a helpful assistant<|eot_id|><|start_header_id|>user<|end_header_id|>\n\n{prompt}<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+                  "presence_penalty": 1.15,
+                  "frequency_penalty": 0.2
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "metaMetaLlama370bInstruct",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    },
+    "/models/meta/meta-llama-3-8b-instruct/predictions": {
+      "post": {
+        "summary": "meta/meta-llama-3-8b-instruct",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "top_p": {
+                        "type": "number"
+                      },
+                      "prompt": {
+                        "type": "string"
+                      },
+                      "max_tokens": {
+                        "type": "integer"
+                      },
+                      "min_tokens": {
+                        "type": "integer"
+                      },
+                      "temperature": {
+                        "type": "number"
+                      },
+                      "prompt_template": {
+                        "type": "string"
+                      },
+                      "presence_penalty": {
+                        "type": "number"
+                      },
+                      "frequency_penalty": {
+                        "type": "number"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "input": {
+                  "top_p": 0.9,
+                  "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                  "max_tokens": 512,
+                  "min_tokens": 0,
+                  "temperature": 0.6,
+                  "prompt_template": "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nYou are a helpful assistant<|eot_id|><|start_header_id|>user<|end_header_id|>\n\n{prompt}<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+                  "presence_penalty": 1.15,
+                  "frequency_penalty": 0.2
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "metaMetaLlama38bInstruct",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    },
+    "/models/mistralai/mistral-7b-v0.1/predictions": {
+      "post": {
+        "summary": "mistralai/mistral-7b-v0.1",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "top_p": {
+                        "type": "number"
+                      },
+                      "prompt": {
+                        "type": "string"
+                      },
+                      "max_tokens": {
+                        "type": "integer"
+                      },
+                      "min_tokens": {
+                        "type": "integer"
+                      },
+                      "temperature": {
+                        "type": "number"
+                      },
+                      "prompt_template": {
+                        "type": "string"
+                      },
+                      "presence_penalty": {
+                        "type": "number"
+                      },
+                      "frequency_penalty": {
+                        "type": "number"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "input": {
+                  "top_p": 0.9,
+                  "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                  "max_tokens": 512,
+                  "min_tokens": 0,
+                  "temperature": 0.6,
+                  "prompt_template": "{prompt}",
+                  "presence_penalty": 1.15,
+                  "frequency_penalty": 0.2
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "mistralaiMistral7bV01",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    },
+    "/models/openai/gpt-oss-120b/predictions": {
+      "post": {
+        "summary": "openai/gpt-oss-120b",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "stream": {
+                    "type": "boolean"
+                  },
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "prompt": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "stream": true,
+                "input": {
+                  "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "openaiGptOss120b",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    },
+    "/models/black-forest-labs/flux-3-image/predictions": {
+      "post": {
+        "summary": "black-forest-labs/flux-3-image",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "prompt": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "input": {
+                  "prompt": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text."
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "blackForestLabsFlux3Image",
+        "x-fern-sdk-group-name": [
+          "Images"
+        ]
+      }
+    },
+    "/models/google/nano-banana-2.1/predictions": {
+      "post": {
+        "summary": "google/nano-banana-2.1",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "prompt": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "input": {
+                  "prompt": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text."
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "googleNanoBanana21",
+        "x-fern-sdk-group-name": [
+          "Images"
+        ]
+      }
+    },
+    "/models/black-forest-labs/flux-schnell/predictions": {
+      "post": {
+        "summary": "black-forest-labs/flux-schnell",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "prompt": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "input": {
+                  "prompt": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text."
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "blackForestLabsFluxSchnell",
+        "x-fern-sdk-group-name": [
+          "Images"
+        ]
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "BearerAuth": []
+    }
+  ]
+}

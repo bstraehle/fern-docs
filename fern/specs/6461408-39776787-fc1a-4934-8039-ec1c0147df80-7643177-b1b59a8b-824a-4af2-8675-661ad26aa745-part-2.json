@@ -1,0 +1,1430 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 OpenAI API",
+    "version": "1.0.0",
+    "description": "### About\n\n\"OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity.\"\n\nOpenAI builds the GPT models and serves them through its own Responses and Chat APIs, plus images, audio, video and embeddings. On the workspace overview it is listed under **Model makers**.\n\n### Prerequisites\n\n- Postman Account\n    \n- OpenAI Account: [https://platform.openai.com/](https://platform.openai.com/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `openai_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:openai_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://platform.openai.com/docs/api-reference](https://platform.openai.com/docs/api-reference)\n    \n- Models: [https://platform.openai.com/docs/models](https://platform.openai.com/docs/models)"
+  },
+  "servers": [
+    {
+      "url": "https://iam.cloud.ibm.com"
+    },
+    {
+      "url": "https://us-south.ml.cloud.ibm.com"
+    },
+    {
+      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
+    },
+    {
+      "url": "https://bedrock-mantle.us-west-2.api.aws"
+    },
+    {
+      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
+    },
+    {
+      "url": "https://api.example.com"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1"
+    },
+    {
+      "url": "https://generativelanguage.googleapis.com/v1beta"
+    },
+    {
+      "url": "https://aiplatform.googleapis.com"
+    },
+    {
+      "url": "https://us-central1-aiplatform.googleapis.com/v1"
+    },
+    {
+      "url": "https://api.mistral.ai/v1"
+    },
+    {
+      "url": "https://api.cohere.ai/v2"
+    },
+    {
+      "url": "https://api.cohere.ai/v1"
+    },
+    {
+      "url": "https://api.anthropic.com/v1"
+    },
+    {
+      "url": "https://api.stability.ai"
+    },
+    {
+      "url": "https://api.deepgram.com/v1"
+    },
+    {
+      "url": "https://api.together.xyz/v1"
+    },
+    {
+      "url": "https://api.together.ai"
+    },
+    {
+      "url": "https://integrate.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://ai.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/openai"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/inference"
+    },
+    {
+      "url": "https://api.perplexity.ai"
+    },
+    {
+      "url": "https://api.fireworks.ai/inference/v1"
+    },
+    {
+      "url": "https://api.fireworks.ai/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/cerebras/v1"
+    },
+    {
+      "url": "https://router.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-openai-assistants.hf.space"
+    },
+    {
+      "url": "https://bstraehle-gaia.hf.space"
+    },
+    {
+      "url": "https://api-inference.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-advanced-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/fireworks-ai/v1"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/groq/openai/v1"
+    },
+    {
+      "url": "https://bstraehle-agentic-ai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/nebius/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/novita/v3/openai"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/together/v1"
+    },
+    {
+      "url": "https://api.openai.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com"
+    },
+    {
+      "url": "http://localhost:11434/api"
+    },
+    {
+      "url": "https://ollama.com/api"
+    },
+    {
+      "url": "https://ollama.com"
+    },
+    {
+      "url": "https://api.x.ai/v1"
+    },
+    {
+      "url": "https://api.deepseek.com/v1"
+    },
+    {
+      "url": "https://api.cerebras.ai/v1"
+    },
+    {
+      "url": "https://api.sambanova.ai/v1"
+    },
+    {
+      "url": "https://api.novita.ai/v3/openai"
+    },
+    {
+      "url": "https://api.novita.ai/v3"
+    },
+    {
+      "url": "https://api.novita.ai/v3beta"
+    },
+    {
+      "url": "https://queue.fal.run/fal-ai"
+    },
+    {
+      "url": "https://queue.fal.run"
+    },
+    {
+      "url": "https://openrouter.ai/api/v1"
+    },
+    {
+      "url": "https://openrouter.ai"
+    },
+    {
+      "url": "https://api.studio.nebius.ai/v1"
+    },
+    {
+      "url": "https://api.edenai.run/v2"
+    },
+    {
+      "url": "https://api.reka.ai/v1"
+    },
+    {
+      "url": "http://localhost:12434/engines/llama.cpp/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
+    },
+    {
+      "url": "https://api.voyageai.com/v1"
+    },
+    {
+      "url": "https://api.meta.ai/v1"
+    },
+    {
+      "url": "https://api.typesafe.ai/v1"
+    },
+    {
+      "url": "https://api.z.ai/api/paas/v4"
+    },
+    {
+      "url": "https://api.xiaomimimo.com/v1"
+    },
+    {
+      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
+    },
+    {
+      "url": "https://api.stepfun.ai/v1"
+    },
+    {
+      "url": "https://api.moonshot.ai/v1"
+    },
+    {
+      "url": "https://api.minimax.io"
+    },
+    {
+      "url": "https://api.bfl.ai/v1"
+    },
+    {
+      "url": "https://api.dev.runwayml.com/v1"
+    },
+    {
+      "url": "https://agents.lumalabs.ai/v1"
+    },
+    {
+      "url": "https://api.assemblyai.com/v2"
+    },
+    {
+      "url": "https://api.cartesia.ai"
+    },
+    {
+      "url": "https://api.ant-ling.com/v1"
+    },
+    {
+      "url": "https://api.reflection.ai/openai/v1"
+    },
+    {
+      "url": "https://api.upstage.ai/v1"
+    },
+    {
+      "url": "https://inference.celeris.ai"
+    },
+    {
+      "url": "https://api.siliconflow.com/v1"
+    },
+    {
+      "url": "https://api.elevenlabs.io/v1"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "Chat (gpt-6.1-sol)",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Sat, 17 Oct 2026 18:05:05 GMT"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1142
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "CF-Ray": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a4c13aa598efa670-DFW"
+              },
+              "CF-Cache-Status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=31536000; includeSubDomains; preload"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "CF-Ray"
+              },
+              "Access-Control-Expose-Headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "CF-Ray"
+              },
+              "openai-processing-ms": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 3635
+              },
+              "openai-project": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "proj_QlCF3PZHF9jwZzhyIbdrNwNj"
+              },
+              "openai-version": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2020-10-01"
+              },
+              "x-openai-proxy-wasm": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "v0.1"
+              },
+              "x-ratelimit-limit-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 15000
+              },
+              "x-ratelimit-limit-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 40000000
+              },
+              "x-ratelimit-remaining-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 14999
+              },
+              "x-ratelimit-remaining-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 39999974
+              },
+              "x-ratelimit-reset-requests": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "4ms"
+              },
+              "x-ratelimit-reset-tokens": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0s"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "req_7787868f099a4b0c82b7bd8a0cac4324"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "refusal": {
+                                "type": "null"
+                              },
+                              "annotations": {
+                                "type": "array"
+                              }
+                            }
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            },
+                            "accepted_prediction_tokens": {
+                              "type": "integer"
+                            },
+                            "rejected_prediction_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "service_tier": {
+                      "type": "string"
+                    },
+                    "system_fingerprint": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "example": {
+                  "id": "chatcmpl-Ea34A2GIM0PsvOcXhEoLm449vgHua",
+                  "object": "chat.completion",
+                  "created": 1792260302,
+                  "model": "gpt-6.1-sol",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model (LLM) learns patterns in language to understand and generate text; a reasoning model is typically an LLM trained to work through complex problems using additional intermediate computation. Reasoning models often perform better on tasks like math, coding, and planning, but can take longer to respond and still make mistakes.",
+                        "refusal": null,
+                        "annotations": []
+                      },
+                      "finish_reason": "stop"
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 24,
+                    "completion_tokens": 111,
+                    "total_tokens": 135,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 38,
+                      "audio_tokens": 0,
+                      "accepted_prediction_tokens": 0,
+                      "rejected_prediction_tokens": 0
+                    }
+                  },
+                  "service_tier": "default",
+                  "system_fingerprint": null
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_completion_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "gpt-6.1-sol",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_completion_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "chatGpt61Sol",
+        "x-fern-sdk-group-name": [
+          "🚀 Get Started (Inference)",
+          "GPT Models"
+        ]
+      }
+    },
+    "/audio/speech": {
+      "post": {
+        "summary": "gpt-4o-mini-tts-2025-12-15",
+        "responses": {},
+        "description": "1. Click send and download\n    \n2. Convert file format if needed",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "voice": {
+                    "type": "string"
+                  },
+                  "response_format": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "model": "gpt-4o-mini-tts-2025-12-15",
+                "input": "Generative AI turns a simple prompt into text, images, speech, music and video.",
+                "voice": "alloy",
+                "response_format": "mp3"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "gpt4oMiniTts20251215",
+        "x-fern-sdk-group-name": [
+          "Audio",
+          "Speech"
+        ]
+      }
+    },
+    "/audio/transcriptions": {
+      "post": {
+        "summary": "gpt-4o-mini-transcribe-2025-12-15",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "model": {
+                    "type": "string",
+                    "example": "gpt-4o-mini-transcribe-2025-12-15"
+                  }
+                }
+              },
+              "example": {
+                "model": "gpt-4o-mini-transcribe-2025-12-15"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "gpt4oMiniTranscribe20251215",
+        "x-fern-sdk-group-name": [
+          "Audio",
+          "Transcription"
+        ]
+      }
+    },
+    "/embeddings": {
+      "post": {
+        "summary": "text-embedding-3-small",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "string"
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "encoding_format": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "input": "Retrieval-augmented generation grounds a model's answer in your own documents.",
+                "model": "text-embedding-3-small",
+                "encoding_format": "float"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "textEmbedding3Small",
+        "x-fern-sdk-group-name": [
+          "Embeddings"
+        ]
+      }
+    },
+    "/evals/{eval_id}/runs/{run_id}": {
+      "post": {
+        "summary": "Delete eval run",
+        "responses": {},
+        "x-fern-sdk-method-name": "deleteEvalRun",
+        "x-fern-sdk-group-name": [
+          "Evals"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "eval_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.eval_id}}"
+        },
+        {
+          "name": "run_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.evalrun_id}}"
+        }
+      ]
+    },
+    "/files": {
+      "post": {
+        "summary": "Upload file",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "purpose": {
+                    "type": "string",
+                    "example": "fine-tune"
+                  }
+                }
+              },
+              "example": {
+                "purpose": "fine-tune"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "uploadFile",
+        "x-fern-sdk-group-name": [
+          "Files"
+        ]
+      }
+    },
+    "/images/generations": {
+      "post": {
+        "summary": "gpt-image-2.5-flare-2026-09-08",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "prompt": {
+                    "type": "string"
+                  },
+                  "n": {
+                    "type": "integer"
+                  },
+                  "size": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "model": "gpt-image-2.5-flare-2026-09-08",
+                "prompt": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text.",
+                "n": 1,
+                "size": "1024x1024"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "gptImage25Flare20260908",
+        "x-fern-sdk-group-name": [
+          "Images",
+          "Image Generation"
+        ]
+      }
+    },
+    "/responses": {
+      "post": {
+        "summary": "gpt-6.2-sol",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Thu, 03 Dec 2026 05:17:11 GMT"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2467
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "CF-Ray": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a6401a71ff735332-PDX"
+              },
+              "CF-Cache-Status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=31536000; includeSubDomains; preload"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "CF-Ray"
+              },
+              "Access-Control-Expose-Headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "CF-Ray"
+              },
+              "openai-processing-ms": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1896
+              },
+              "openai-project": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "proj_QlCF3PZHF9jwZzhyIbdrNwNj"
+              },
+              "openai-version": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2020-10-01"
+              },
+              "x-ratelimit-limit-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 15000
+              },
+              "x-ratelimit-limit-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 40000000
+              },
+              "x-ratelimit-remaining-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 14999
+              },
+              "x-ratelimit-remaining-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 40000000
+              },
+              "x-ratelimit-reset-requests": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "4ms"
+              },
+              "x-ratelimit-reset-tokens": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0s"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "req_ebbe7faa83ef4079b919988ae599acc6"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "access_programs": {
+                      "type": "object",
+                      "properties": {
+                        "cyber": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "background": {
+                      "type": "boolean"
+                    },
+                    "billing": {
+                      "type": "object",
+                      "properties": {
+                        "payer": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "completed_at": {
+                      "type": "integer"
+                    },
+                    "created_at": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "frequency_penalty": {
+                      "type": "integer"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "context_compression": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "incomplete_details": {
+                      "type": "null"
+                    },
+                    "input_transformations": {
+                      "type": "array"
+                    },
+                    "instructions": {
+                      "type": "null"
+                    },
+                    "max_output_tokens": {
+                      "type": "integer"
+                    },
+                    "max_tool_calls": {
+                      "type": "null"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "moderation": {
+                      "type": "null"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "output": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "content": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "annotations": {
+                                  "type": "array"
+                                },
+                                "logprobs": {
+                                  "type": "array"
+                                },
+                                "text": {
+                                  "type": "string"
+                                },
+                                "type": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "phase": {
+                            "type": "string"
+                          },
+                          "role": {
+                            "type": "string"
+                          },
+                          "status": {
+                            "type": "string"
+                          },
+                          "type": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "parallel_tool_calls": {
+                      "type": "boolean"
+                    },
+                    "presence_penalty": {
+                      "type": "integer"
+                    },
+                    "previous_response_id": {
+                      "type": "null"
+                    },
+                    "prompt_cache_key": {
+                      "type": "null"
+                    },
+                    "prompt_cache_retention": {
+                      "type": "string"
+                    },
+                    "reasoning": {
+                      "type": "object",
+                      "properties": {
+                        "context": {
+                          "type": "string"
+                        },
+                        "effort": {
+                          "type": "string"
+                        },
+                        "mode": {
+                          "type": "string"
+                        },
+                        "summary": {
+                          "type": "null"
+                        }
+                      }
+                    },
+                    "safety_identifier": {
+                      "type": "null"
+                    },
+                    "service_tier": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "store": {
+                      "type": "boolean"
+                    },
+                    "temperature": {
+                      "type": "integer"
+                    },
+                    "text": {
+                      "type": "object",
+                      "properties": {
+                        "format": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "verbosity": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "tool_choice": {
+                      "type": "string"
+                    },
+                    "tool_usage": {
+                      "type": "object",
+                      "properties": {
+                        "image_gen": {
+                          "type": "object",
+                          "properties": {
+                            "input_tokens": {
+                              "type": "integer"
+                            },
+                            "input_tokens_details": {
+                              "type": "object",
+                              "properties": {
+                                "image_tokens": {
+                                  "type": "integer"
+                                },
+                                "text_tokens": {
+                                  "type": "integer"
+                                }
+                              }
+                            },
+                            "output_tokens": {
+                              "type": "integer"
+                            },
+                            "output_tokens_details": {
+                              "type": "object",
+                              "properties": {
+                                "image_tokens": {
+                                  "type": "integer"
+                                },
+                                "text_tokens": {
+                                  "type": "integer"
+                                }
+                              }
+                            },
+                            "total_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "web_search": {
+                          "type": "object",
+                          "properties": {
+                            "num_requests": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "tools": {
+                      "type": "array"
+                    },
+                    "top_logprobs": {
+                      "type": "integer"
+                    },
+                    "top_p": {
+                      "type": "integer"
+                    },
+                    "truncation": {
+                      "type": "string"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "input_tokens": {
+                          "type": "integer"
+                        },
+                        "input_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cache_write_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens_details": {
+                              "type": "object",
+                              "properties": {
+                                "ttl_12h_tokens": {
+                                  "type": "integer"
+                                },
+                                "ttl_30m_tokens": {
+                                  "type": "integer"
+                                }
+                              }
+                            },
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "output_tokens": {
+                          "type": "integer"
+                        },
+                        "output_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        }
+                      }
+                    },
+                    "user": {
+                      "type": "null"
+                    },
+                    "metadata": {
+                      "type": "object"
+                    }
+                  }
+                },
+                "example": {
+                  "access_programs": {
+                    "cyber": "standard"
+                  },
+                  "background": false,
+                  "billing": {
+                    "payer": "developer"
+                  },
+                  "completed_at": 1796275031,
+                  "created_at": 1796275030,
+                  "error": null,
+                  "frequency_penalty": 0,
+                  "id": "resp_04c5806375c0637d016b10fb55b40c87d09ec7da0a9225f3c5",
+                  "image": {
+                    "context_compression": "disabled"
+                  },
+                  "incomplete_details": null,
+                  "input_transformations": [],
+                  "instructions": null,
+                  "max_output_tokens": 4096,
+                  "max_tool_calls": null,
+                  "model": "gpt-6.2-sol",
+                  "moderation": null,
+                  "object": "response",
+                  "output": [
+                    {
+                      "content": [
+                        {
+                          "annotations": [],
+                          "logprobs": [],
+                          "text": "A large language model (LLM) is a model trained to process and generate language. A reasoning model is typically an LLM trained to spend more computation working through complex problems before answering.",
+                          "type": "output_text"
+                        }
+                      ],
+                      "id": "msg_04c5806375c0637d016b10fb56e1f087d0b634cef9939395a5",
+                      "phase": "final_answer",
+                      "role": "assistant",
+                      "status": "completed",
+                      "type": "message"
+                    }
+                  ],
+                  "parallel_tool_calls": true,
+                  "presence_penalty": 0,
+                  "previous_response_id": null,
+                  "prompt_cache_key": null,
+                  "prompt_cache_retention": "24h",
+                  "reasoning": {
+                    "context": "all_turns",
+                    "effort": "medium",
+                    "mode": "standard",
+                    "summary": null
+                  },
+                  "safety_identifier": null,
+                  "service_tier": "default",
+                  "status": "completed",
+                  "store": false,
+                  "temperature": 1,
+                  "text": {
+                    "format": {
+                      "type": "text"
+                    },
+                    "verbosity": "medium"
+                  },
+                  "tool_choice": "auto",
+                  "tool_usage": {
+                    "image_gen": {
+                      "input_tokens": 0,
+                      "input_tokens_details": {
+                        "image_tokens": 0,
+                        "text_tokens": 0
+                      },
+                      "output_tokens": 0,
+                      "output_tokens_details": {
+                        "image_tokens": 0,
+                        "text_tokens": 0
+                      },
+                      "total_tokens": 0
+                    },
+                    "web_search": {
+                      "num_requests": 0
+                    }
+                  },
+                  "tools": [],
+                  "top_logprobs": 0,
+                  "top_p": 1,
+                  "truncation": "disabled",
+                  "usage": {
+                    "input_tokens": 24,
+                    "input_tokens_details": {
+                      "cache_write_tokens": 0,
+                      "cache_write_tokens_details": {
+                        "ttl_12h_tokens": 0,
+                        "ttl_30m_tokens": 0
+                      },
+                      "cached_tokens": 0
+                    },
+                    "output_tokens": 42,
+                    "output_tokens_details": {
+                      "reasoning_tokens": 0
+                    },
+                    "total_tokens": 66
+                  },
+                  "user": null,
+                  "metadata": {}
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "text": {
+                    "type": "object",
+                    "properties": {
+                      "format": {
+                        "type": "object",
+                        "properties": {
+                          "type": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "reasoning": {
+                    "type": "object",
+                    "properties": {
+                      "effort": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "tools": {
+                    "type": "array"
+                  },
+                  "store": {
+                    "type": "boolean"
+                  },
+                  "max_output_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "gpt-6.2-sol",
+                "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "reasoning": {
+                  "effort": "medium"
+                },
+                "tools": [],
+                "store": false,
+                "max_output_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "gpt62Sol",
+        "x-fern-sdk-group-name": [
+          "Responses"
+        ]
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "BearerAuth": []
+    }
+  ]
+}

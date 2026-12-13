@@ -1,0 +1,9 @@
+:root {
+  --font-heading: "Inter", sans-serif !important;
+  --font-body: "Inter", sans-serif !important;
+  --radius: .40rem !important;
+}
+
+.fern-header-tabs {
+  display: none !important;
+}

@@ -1,0 +1,38 @@
+---
+title: "📌 Black Forest Labs API (FLUX)"
+---
+
+### About Black Forest Labs
+
+"Black Forest Labs is building visual intelligence: models that understand, reason, and act in the world."
+
+Black Forest Labs builds the FLUX image and video models and serves them through its own API. On the workspace overview it is listed under **Image & video**.
+
+### Prerequisites
+
+- Postman Account
+    
+- Black Forest Labs Account: [https://bfl.ai/](https://bfl.ai/)
+    
+
+### Usage
+
+1. Create a fork
+    
+2. Update collection variables
+    
+3. Send requests
+
+Start with the 🚀 Get Started folder.
+
+Add your key to your **Postman Vault** as `black_forest_labs_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:black_forest_labs_api_key}}`, so your key never leaves your device.
+
+### Documentation
+
+- API: [https://docs.bfl.ml/flux_3/flux3_image_overview](https://docs.bfl.ml/flux_3/flux3_image_overview)
+    
+- Models: [https://docs.bfl.ml/flux_3/flux3_overview](https://docs.bfl.ml/flux_3/flux3_overview)
+
+### Notes
+
+Generation is asynchronous: send a request, then **Results / Get result** polls `temp.polling_url` until `status` is `Ready`.

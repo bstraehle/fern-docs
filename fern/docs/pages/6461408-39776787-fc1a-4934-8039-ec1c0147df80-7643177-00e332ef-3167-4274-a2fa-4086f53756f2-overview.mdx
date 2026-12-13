@@ -1,0 +1,44 @@
+---
+title: "📌 Microsoft Foundry API (Azure OpenAI)"
+---
+
+### About Microsoft Foundry
+
+"Microsoft Foundry is an interoperable AI platform designed to amplify business impact while enabling organization-wide observability and control."
+
+Microsoft builds its own models, such as Microsoft-Decision-1, and Foundry on Azure hosts models from other labs, such as OpenAI's GPT and Anthropic's Claude. On the workspace overview it is listed under **Cloud platforms**.
+
+### Prerequisites
+
+- Postman Account
+    
+- Microsoft Foundry Account: [https://ai.azure.com/](https://ai.azure.com/)
+    
+
+### Usage
+
+1. Create a fork
+    
+2. Update collection variables
+    
+3. Send requests
+
+Start with the 🚀 Get Started folder.
+
+Add your key to your **Postman Vault** as `microsoft_foundry_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:microsoft_foundry_api_key}}`, so your key never leaves your device.
+
+### Documentation
+
+- API: [https://learn.microsoft.com/en-us/azure/foundry/openai/latest](https://learn.microsoft.com/en-us/azure/foundry/openai/latest)
+    
+- Models: [https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/endpoints](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/endpoints)
+    
+- Decision API (Microsoft-Decision-1): [https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-microsoft-decision](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-microsoft-decision)
+
+### Notes
+
+Set `resource` to your Azure OpenAI / Foundry resource name and `deployment` to a model deployment name. The `/openai/v1/` route needs no `api-version`.
+
+The **Decision** folder calls `Microsoft-Decision-1`, which returns typed decisions instead of text: `noul` (yes/no probability), `choice` (one option from a list) and `score` (a value on an ordered scale). Set `decisionDeployment` to its deployment name.
+
+The **Messages (Anthropic)** folder calls Claude models deployed in Foundry through the Anthropic Messages API (`https://{resource}.services.ai.azure.com/anthropic/v1/messages`), which uses an `x-api-key` header and `anthropic-version`. Claude deployments don't support the Chat Completions or Responses routes.

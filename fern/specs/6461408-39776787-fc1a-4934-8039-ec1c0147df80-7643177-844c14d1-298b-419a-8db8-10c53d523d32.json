@@ -1,0 +1,1436 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 IBM watsonx.ai API",
+    "version": "1.0.0",
+    "description": "### About IBM WatsonX AI\n\n\"A next generation enterprise studio for AI builders to train, validate, tune and deploy AI models\"\n\nIBM builds its own Granite models and hosts models from other labs, such as Llama and Mistral, with a Model Gateway to further providers. On the workspace overview it is listed under **Cloud platforms**.\n\n### Prerequisites\n\n- Postman Account\n    \n- IBM Cloud Account: [https://dataplatform.cloud.ibm.com/login](https://dataplatform.cloud.ibm.com/login)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd these keys to your **Postman Vault** as `ibm_watsonx_api_key`, `openai_api_key`, `google_gemini_api_key`, `groq_api_key`, `xai_api_key`, `anthropic_api_key`, `cerebras_api_key`, `nvidia_api_key`, `amazon_bedrock_access_key_id`, `amazon_bedrock_secret_access_key` (Vault icon in the footer, then **Add secret**, using these exact names). Requests read them as `{{vault:ibm_watsonx_api_key}}` and so on, so your key never leaves your device. Also set your watsonx project in the `projectId` collection variable, and send **identity/token** first to get the `access_token`.\n\n### Documentation\n\n- API: [https://cloud.ibm.com/apidocs/machine-learning](https://cloud.ibm.com/apidocs/machine-learning)\n    \n- Models: [https://www.ibm.com/products/watsonx-ai/foundation-models](https://www.ibm.com/products/watsonx-ai/foundation-models)"
+  },
+  "servers": [
+    {
+      "url": "https://iam.cloud.ibm.com"
+    },
+    {
+      "url": "https://us-south.ml.cloud.ibm.com"
+    },
+    {
+      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
+    },
+    {
+      "url": "https://bedrock-mantle.us-west-2.api.aws"
+    },
+    {
+      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
+    },
+    {
+      "url": "https://api.example.com"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1"
+    },
+    {
+      "url": "https://generativelanguage.googleapis.com/v1beta"
+    },
+    {
+      "url": "https://aiplatform.googleapis.com"
+    },
+    {
+      "url": "https://us-central1-aiplatform.googleapis.com/v1"
+    },
+    {
+      "url": "https://api.mistral.ai/v1"
+    },
+    {
+      "url": "https://api.cohere.ai/v2"
+    },
+    {
+      "url": "https://api.cohere.ai/v1"
+    },
+    {
+      "url": "https://api.anthropic.com/v1"
+    },
+    {
+      "url": "https://api.stability.ai"
+    },
+    {
+      "url": "https://api.deepgram.com/v1"
+    },
+    {
+      "url": "https://api.together.xyz/v1"
+    },
+    {
+      "url": "https://api.together.ai"
+    },
+    {
+      "url": "https://integrate.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://ai.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/openai"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/inference"
+    },
+    {
+      "url": "https://api.perplexity.ai"
+    },
+    {
+      "url": "https://api.fireworks.ai/inference/v1"
+    },
+    {
+      "url": "https://api.fireworks.ai/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/cerebras/v1"
+    },
+    {
+      "url": "https://router.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-openai-assistants.hf.space"
+    },
+    {
+      "url": "https://bstraehle-gaia.hf.space"
+    },
+    {
+      "url": "https://api-inference.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-advanced-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/fireworks-ai/v1"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/groq/openai/v1"
+    },
+    {
+      "url": "https://bstraehle-agentic-ai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/nebius/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/novita/v3/openai"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/together/v1"
+    },
+    {
+      "url": "https://api.openai.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com"
+    },
+    {
+      "url": "http://localhost:11434/api"
+    },
+    {
+      "url": "https://ollama.com/api"
+    },
+    {
+      "url": "https://ollama.com"
+    },
+    {
+      "url": "https://api.x.ai/v1"
+    },
+    {
+      "url": "https://api.deepseek.com/v1"
+    },
+    {
+      "url": "https://api.cerebras.ai/v1"
+    },
+    {
+      "url": "https://api.sambanova.ai/v1"
+    },
+    {
+      "url": "https://api.novita.ai/v3/openai"
+    },
+    {
+      "url": "https://api.novita.ai/v3"
+    },
+    {
+      "url": "https://api.novita.ai/v3beta"
+    },
+    {
+      "url": "https://queue.fal.run/fal-ai"
+    },
+    {
+      "url": "https://queue.fal.run"
+    },
+    {
+      "url": "https://openrouter.ai/api/v1"
+    },
+    {
+      "url": "https://openrouter.ai"
+    },
+    {
+      "url": "https://api.studio.nebius.ai/v1"
+    },
+    {
+      "url": "https://api.edenai.run/v2"
+    },
+    {
+      "url": "https://api.reka.ai/v1"
+    },
+    {
+      "url": "http://localhost:12434/engines/llama.cpp/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
+    },
+    {
+      "url": "https://api.voyageai.com/v1"
+    },
+    {
+      "url": "https://api.meta.ai/v1"
+    },
+    {
+      "url": "https://api.typesafe.ai/v1"
+    },
+    {
+      "url": "https://api.z.ai/api/paas/v4"
+    },
+    {
+      "url": "https://api.xiaomimimo.com/v1"
+    },
+    {
+      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
+    },
+    {
+      "url": "https://api.stepfun.ai/v1"
+    },
+    {
+      "url": "https://api.moonshot.ai/v1"
+    },
+    {
+      "url": "https://api.minimax.io"
+    },
+    {
+      "url": "https://api.bfl.ai/v1"
+    },
+    {
+      "url": "https://api.dev.runwayml.com/v1"
+    },
+    {
+      "url": "https://agents.lumalabs.ai/v1"
+    },
+    {
+      "url": "https://api.assemblyai.com/v2"
+    },
+    {
+      "url": "https://api.cartesia.ai"
+    },
+    {
+      "url": "https://api.ant-ling.com/v1"
+    },
+    {
+      "url": "https://api.reflection.ai/openai/v1"
+    },
+    {
+      "url": "https://api.upstage.ai/v1"
+    },
+    {
+      "url": "https://inference.celeris.ai"
+    },
+    {
+      "url": "https://api.siliconflow.com/v1"
+    },
+    {
+      "url": "https://api.elevenlabs.io/v1"
+    }
+  ],
+  "paths": {
+    "/identity/token": {
+      "post": {
+        "summary": "identity/token",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "grant_type": {
+                    "type": "string",
+                    "example": "urn:ibm:params:oauth:grant-type:apikey"
+                  },
+                  "apikey": {
+                    "type": "string",
+                    "example": "{{vault:ibm_watsonx_api_key}}"
+                  }
+                }
+              },
+              "example": {
+                "grant_type": "urn:ibm:params:oauth:grant-type:apikey",
+                "apikey": "{{vault:ibm_watsonx_api_key}}"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "identityToken",
+        "x-fern-sdk-group-name": [
+          "🚀 Get Started"
+        ]
+      }
+    },
+    "/ml/v1/text/generation": {
+      "post": {
+        "summary": "Question Answering (ibm/granite-4-h-small)",
+        "parameters": [
+          {
+            "name": "version",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "2023-05-29"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Sat, 17 Oct 2026 18:08:35 GMT"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 779
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "Server-Timing": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "intid;desc=a94be54200a44694"
+              },
+              "Pragma": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-cache"
+              },
+              "X-Requests-Limit-Reset-After": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 500
+              },
+              "X-Tokens-Monthly-Used": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 82
+              },
+              "X-Requests-Limit-Remaining": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1
+              },
+              "X-Global-Transaction-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "110123e697854d812ed973066f522703"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "X-Frame-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DENY"
+              },
+              "X-Requests-Limit-Rate": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2
+              },
+              "X-Requests-Limit-Period": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1000
+              },
+              "X-Xss-Protection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1; mode=block"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=31536000; includeSubDomains"
+              },
+              "Content-Security-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "default-src 'none'; script-src 'self'; connect-src 'self'; img-src 'self'; style-src 'self'; frame-ancestors 'none'; form-action 'self';"
+              },
+              "Referrer-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "strict-origin"
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-cache, no-store, must-revalidate"
+              },
+              "cf-cache-status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "CF-RAY": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a4c13fd8285f2c52-DFW"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "model_id": {
+                      "type": "string"
+                    },
+                    "model_version": {
+                      "type": "string"
+                    },
+                    "created_at": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "results": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "generated_text": {
+                            "type": "string"
+                          },
+                          "generated_token_count": {
+                            "type": "integer"
+                          },
+                          "input_token_count": {
+                            "type": "integer"
+                          },
+                          "stop_reason": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "system": {
+                      "type": "object",
+                      "properties": {
+                        "warnings": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "message": {
+                                "type": "string"
+                              },
+                              "id": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "model_id": "ibm/granite-4-h-small",
+                  "model_version": "4.0.0",
+                  "created_at": "2026-10-17T18:08:35.874Z",
+                  "results": [
+                    {
+                      "generated_text": "*\n\nA large language model (LLM) is a sophisticated AI system that can generate complex, human-like text based on the information it was trained on. A reasoning model is an AI system specifically designed to think through problems and draw logical conclusions, often outperforming LLMs in logic puzzles and math tasks.",
+                      "generated_token_count": 64,
+                      "input_token_count": 18,
+                      "stop_reason": "eos_token"
+                    }
+                  ],
+                  "system": {
+                    "warnings": [
+                      {
+                        "message": "Threshold is not supported for PII",
+                        "id": "threshold_parameter_warning"
+                      },
+                      {
+                        "message": "The API '/ml/v1/text/generation' is deprecated and will be removed soon. Instead use '/ml/v1/text/chat'.",
+                        "id": "api_deprecation"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "string"
+                  },
+                  "parameters": {
+                    "type": "object",
+                    "properties": {
+                      "max_new_tokens": {
+                        "type": "integer"
+                      },
+                      "min_new_tokens": {
+                        "type": "integer"
+                      }
+                    }
+                  },
+                  "model_id": {
+                    "type": "string"
+                  },
+                  "project_id": {
+                    "type": "string"
+                  },
+                  "moderations": {
+                    "type": "object",
+                    "properties": {
+                      "hap": {
+                        "type": "object",
+                        "properties": {
+                          "input": {
+                            "type": "object",
+                            "properties": {
+                              "enabled": {
+                                "type": "boolean"
+                              },
+                              "threshold": {
+                                "type": "number"
+                              },
+                              "mask": {
+                                "type": "object",
+                                "properties": {
+                                  "remove_entity_value": {
+                                    "type": "boolean"
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "output": {
+                            "type": "object",
+                            "properties": {
+                              "enabled": {
+                                "type": "boolean"
+                              },
+                              "threshold": {
+                                "type": "number"
+                              },
+                              "mask": {
+                                "type": "object",
+                                "properties": {
+                                  "remove_entity_value": {
+                                    "type": "boolean"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "pii": {
+                        "type": "object",
+                        "properties": {
+                          "input": {
+                            "type": "object",
+                            "properties": {
+                              "enabled": {
+                                "type": "boolean"
+                              },
+                              "threshold": {
+                                "type": "number"
+                              },
+                              "mask": {
+                                "type": "object",
+                                "properties": {
+                                  "remove_entity_value": {
+                                    "type": "boolean"
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "output": {
+                            "type": "object",
+                            "properties": {
+                              "enabled": {
+                                "type": "boolean"
+                              },
+                              "threshold": {
+                                "type": "number"
+                              },
+                              "mask": {
+                                "type": "object",
+                                "properties": {
+                                  "remove_entity_value": {
+                                    "type": "boolean"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                "parameters": {
+                  "max_new_tokens": 4096,
+                  "min_new_tokens": 0
+                },
+                "model_id": "ibm/granite-4-h-small",
+                "project_id": "",
+                "moderations": {
+                  "hap": {
+                    "input": {
+                      "enabled": true,
+                      "threshold": 0.5,
+                      "mask": {
+                        "remove_entity_value": true
+                      }
+                    },
+                    "output": {
+                      "enabled": true,
+                      "threshold": 0.5,
+                      "mask": {
+                        "remove_entity_value": true
+                      }
+                    }
+                  },
+                  "pii": {
+                    "input": {
+                      "enabled": false,
+                      "threshold": 0.5,
+                      "mask": {
+                        "remove_entity_value": true
+                      }
+                    },
+                    "output": {
+                      "enabled": false,
+                      "threshold": 0.5,
+                      "mask": {
+                        "remove_entity_value": true
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "questionAnsweringIbmGranite4HSmall",
+        "x-fern-sdk-group-name": [
+          "🚀 Get Started"
+        ]
+      }
+    },
+    "/ml/v1/text/embeddings": {
+      "post": {
+        "summary": "ibm/granite-embedding-278m-multilingual",
+        "parameters": [
+          {
+            "name": "version",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "2023-05-29"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "inputs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "model_id": {
+                    "type": "string"
+                  },
+                  "project_id": {
+                    "type": "string"
+                  },
+                  "moderations": {
+                    "type": "object",
+                    "properties": {
+                      "hap": {
+                        "type": "object",
+                        "properties": {
+                          "input": {
+                            "type": "object",
+                            "properties": {
+                              "enabled": {
+                                "type": "boolean"
+                              },
+                              "threshold": {
+                                "type": "number"
+                              },
+                              "mask": {
+                                "type": "object",
+                                "properties": {
+                                  "remove_entity_value": {
+                                    "type": "boolean"
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "output": {
+                            "type": "object",
+                            "properties": {
+                              "enabled": {
+                                "type": "boolean"
+                              },
+                              "threshold": {
+                                "type": "number"
+                              },
+                              "mask": {
+                                "type": "object",
+                                "properties": {
+                                  "remove_entity_value": {
+                                    "type": "boolean"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "inputs": [
+                  "Retrieval-augmented generation grounds a model's answer in your own documents.",
+                  "A diffusion model generates an image by gradually removing noise."
+                ],
+                "model_id": "ibm/granite-embedding-278m-multilingual",
+                "project_id": "",
+                "moderations": {
+                  "hap": {
+                    "input": {
+                      "enabled": true,
+                      "threshold": 0.5,
+                      "mask": {
+                        "remove_entity_value": true
+                      }
+                    },
+                    "output": {
+                      "enabled": true,
+                      "threshold": 0.5,
+                      "mask": {
+                        "remove_entity_value": true
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "ibmGraniteEmbedding278mMultilingual",
+        "x-fern-sdk-group-name": [
+          "Embeddings"
+        ]
+      }
+    },
+    "/tenant": {
+      "post": {
+        "summary": "Tenant",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "secrets_manager": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "name": "test",
+                "secrets_manager": ""
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "tenant",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Tenant"
+        ]
+      }
+    },
+    "/providers/watsonxai": {
+      "post": {
+        "summary": "IBM watsonx.ai",
+        "responses": {},
+        "description": "## Add WatsonxAI Provider\n\nThis endpoint allows you to add a new WatsonxAI provider by sending a POST request to the specified URL.\n\n### Endpoint\n\n`POST {{modelGatewayUrl}}/providers/watsonxai`\n\n### Request Body\n\nThe request should include a JSON payload with the following parameters:\n\n- **name** (string): The name of the provider. For example, `\"watsonxai-provider\"`.\n    \n- **data** (object): An object containing the necessary configuration for the provider:\n    \n    - **apikey** (string): Your API key for authentication.\n        \n    - **project_id** (string): The ID of the project associated with the provider.\n        \n    - **base_url** (string): The base URL for the WatsonxAI service.\n        \n\n### Example Request\n\n``` json\n{\n  \"name\": \"watsonxai-provider\",\n  \"data\": {\n    \"apikey\": \"{{vault:ibm_watsonx_api_key}}\",\n    \"project_id\": \"{{projectId}}\",\n    \"base_url\": \"{{baseUrl}}\"\n  }\n}\n\n ```\n\n### Expected Response\n\nUpon a successful request, the response will return a JSON object with the following fields:\n\n- **uuid** (string): A unique identifier for the provider.\n    \n- **name** (string): The name of the provider that was added.\n    \n- **type** (string): The type of the provider.\n    \n\n### Example Response\n\n``` json\n{\n  \"uuid\": \"\",\n  \"name\": \"\",\n  \"type\": \"\"\n}\n\n ```\n\nEnsure that all required parameters are included in the request body to successfully add the WatsonxAI provider.",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "data": {
+                    "type": "object",
+                    "properties": {
+                      "apikey": {
+                        "type": "string"
+                      },
+                      "project_id": {
+                        "type": "string"
+                      },
+                      "base_url": {
+                        "type": "string",
+                        "format": "uri"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "name": "watsonxai-provider",
+                "data": {
+                  "apikey": "{{vault:ibm_watsonx_api_key}}",
+                  "project_id": "",
+                  "base_url": "https://us-south.ml.cloud.ibm.com"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "iBMWatsonxAi",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Providers"
+        ]
+      }
+    },
+    "/providers/openai": {
+      "post": {
+        "summary": "OpenAI",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "data": {
+                    "type": "object",
+                    "properties": {
+                      "apikey": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "name": "openai-provider",
+                "data": {
+                  "apikey": "{{vault:openai_api_key}}"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "openAI",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Providers"
+        ]
+      }
+    },
+    "/providers/anthropic": {
+      "post": {
+        "summary": "Anthropic",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "data": {
+                    "type": "object",
+                    "properties": {
+                      "apikey": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "name": "anthropic-provider",
+                "data": {
+                  "apikey": "{{vault:anthropic_api_key}}"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "anthropic",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Providers"
+        ]
+      }
+    },
+    "/providers/bedrock": {
+      "post": {
+        "summary": "Amazon Bedrock",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "data": {
+                    "type": "object",
+                    "properties": {
+                      "access_key_id": {
+                        "type": "string"
+                      },
+                      "secret_access_key": {
+                        "type": "string"
+                      },
+                      "region": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "name": "bedrock-provider",
+                "data": {
+                  "access_key_id": "{{vault:amazon_bedrock_access_key_id}}",
+                  "secret_access_key": "{{vault:amazon_bedrock_secret_access_key}}",
+                  "region": "us-west-2"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "amazonBedrock",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Providers"
+        ]
+      }
+    },
+    "/providers/cerebras": {
+      "post": {
+        "summary": "Cerebras ⚡",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "data": {
+                    "type": "object",
+                    "properties": {
+                      "apikey": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "name": "cerebras-provider",
+                "data": {
+                  "apikey": "{{vault:cerebras_api_key}}"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "cerebras",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Providers"
+        ]
+      }
+    },
+    "/providers/nim": {
+      "post": {
+        "summary": "NVIDIA AI",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "data": {
+                    "type": "object",
+                    "properties": {
+                      "apikey": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "name": "nvidia-provider",
+                "data": {
+                  "apikey": "{{vault:nvidia_api_key}}"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "nVIDIAAI",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Providers"
+        ]
+      }
+    },
+    "/providers": {
+      "get": {
+        "summary": "Providers",
+        "responses": {},
+        "x-fern-sdk-method-name": "providers",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Providers"
+        ]
+      }
+    },
+    "/providers/{provider_id}": {
+      "delete": {
+        "summary": "Provider",
+        "responses": {},
+        "x-fern-sdk-method-name": "provider",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Providers"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "provider_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.watsonxai_provider_id}}"
+        }
+      ]
+    },
+    "/providers/{temp.watsonxai_provider_id}/models": {
+      "post": {
+        "summary": "llama-3-3-70b-instruct",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "alias": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "alias": "meta-llama/llama-3-3-70b-instruct",
+                "id": "meta-llama/llama-3-3-70b-instruct"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "llama3370bInstruct",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Models",
+          "IBM watsonx.ai"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "temp.watsonxai_provider_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "be32d48a-b2ad-4642-b7b9-c8bc528c2b81"
+        }
+      ],
+      "get": {
+        "summary": "Provider Models",
+        "responses": {},
+        "x-fern-sdk-method-name": "providerModels",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Models"
+        ]
+      }
+    },
+    "/models": {
+      "get": {
+        "summary": "Models",
+        "responses": {},
+        "x-fern-sdk-method-name": "models",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Models"
+        ]
+      }
+    },
+    "/models/{model_id}": {
+      "delete": {
+        "summary": "Model",
+        "responses": {},
+        "x-fern-sdk-method-name": "model",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Models"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "model_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.model_id}}"
+        }
+      ]
+    },
+    "/chat/completions": {
+      "post": {
+        "summary": "llama-3-3-70b-instruct",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "meta-llama/llama-3-3-70b-instruct",
+                "messages": [
+                  {
+                    "role": "system",
+                    "content": "You are a helpful assistant."
+                  },
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "llama3370bInstruct",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Inference",
+          "Chat",
+          "IBM watsonx.ai"
+        ]
+      }
+    },
+    "/completions": {
+      "post": {
+        "summary": "llama-3-3-70b-instruct",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "prompt": {
+                    "type": "string"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "meta-llama/llama-3-3-70b-instruct",
+                "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "llama3370bInstruct",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Inference",
+          "Completions"
+        ]
+      }
+    },
+    "/embeddings": {
+      "post": {
+        "summary": "text-embedding-3-large",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "string"
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "encoding_format": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "input": "Retrieval-augmented generation grounds a model's answer in your own documents.",
+                "model": "openai/text-embedding-3-large",
+                "encoding_format": "float"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "textEmbedding3Large",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Inference",
+          "Embeddings"
+        ]
+      }
+    },
+    "/ml/v1/text/chat": {
+      "post": {
+        "summary": "Mistral AI - mistral-small-3-1-24b-instruct-2503",
+        "parameters": [
+          {
+            "name": "version",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "2023-05-29"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "project_id": {
+                    "type": "string"
+                  },
+                  "model_id": {
+                    "type": "string"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "project_id": "",
+                "model_id": "mistralai/mistral-small-3-1-24b-instruct-2503",
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "mistralAIMistralSmall3124bInstruct2503",
+        "x-fern-sdk-group-name": [
+          "Models"
+        ]
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "BearerAuth": []
+    }
+  ]
+}

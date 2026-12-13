@@ -1,0 +1,38 @@
+---
+title: "📌 AssemblyAI API"
+---
+
+### About AssemblyAI
+
+"AI models to transcribe and understand speech"
+
+AssemblyAI builds its own speech-to-text models, such as Universal. On the workspace overview it is listed under **Speech & audio**.
+
+### Prerequisites
+
+- Postman Account
+    
+- AssemblyAI Account: [https://www.assemblyai.com/](https://www.assemblyai.com/)
+    
+
+### Usage
+
+1. Create a fork
+    
+2. Update collection variables
+    
+3. Send requests
+
+Start with the 🚀 Get Started folder.
+
+Add your key to your **Postman Vault** as `assemblyai_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:assemblyai_api_key}}`, so your key never leaves your device.
+
+### Documentation
+
+- API: [https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit](https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit)
+    
+- Models: [https://www.assemblyai.com/docs/pre-recorded-audio/select-the-speech-model](https://www.assemblyai.com/docs/pre-recorded-audio/select-the-speech-model)
+
+### Notes
+
+Transcription is asynchronous: **Speech-to-Text / Get transcript** polls `temp.transcript_id` until `status` is `completed`.

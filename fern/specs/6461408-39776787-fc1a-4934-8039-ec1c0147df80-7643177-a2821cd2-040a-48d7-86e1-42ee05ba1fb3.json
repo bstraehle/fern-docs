@@ -1,0 +1,1350 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Mistral AI API",
+    "version": "1.0.0",
+    "description": "### About Mistral AI\n\n\"Frontier open-weight models you own and control.\"\n\nMistral AI builds its own open-weight Mistral models and serves them through its own API. On the workspace overview it is listed under **Model makers**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Mistral AI Account: [https://console.mistral.ai/](https://console.mistral.ai/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `mistral_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:mistral_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://docs.mistral.ai/api](https://docs.mistral.ai/api)\n    \n- Models: [https://docs.mistral.ai/models](https://docs.mistral.ai/models)"
+  },
+  "servers": [
+    {
+      "url": "https://iam.cloud.ibm.com"
+    },
+    {
+      "url": "https://us-south.ml.cloud.ibm.com"
+    },
+    {
+      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
+    },
+    {
+      "url": "https://bedrock-mantle.us-west-2.api.aws"
+    },
+    {
+      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
+    },
+    {
+      "url": "https://api.example.com"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1"
+    },
+    {
+      "url": "https://generativelanguage.googleapis.com/v1beta"
+    },
+    {
+      "url": "https://aiplatform.googleapis.com"
+    },
+    {
+      "url": "https://us-central1-aiplatform.googleapis.com/v1"
+    },
+    {
+      "url": "https://api.mistral.ai/v1"
+    },
+    {
+      "url": "https://api.cohere.ai/v2"
+    },
+    {
+      "url": "https://api.cohere.ai/v1"
+    },
+    {
+      "url": "https://api.anthropic.com/v1"
+    },
+    {
+      "url": "https://api.stability.ai"
+    },
+    {
+      "url": "https://api.deepgram.com/v1"
+    },
+    {
+      "url": "https://api.together.xyz/v1"
+    },
+    {
+      "url": "https://api.together.ai"
+    },
+    {
+      "url": "https://integrate.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://ai.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/openai"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/inference"
+    },
+    {
+      "url": "https://api.perplexity.ai"
+    },
+    {
+      "url": "https://api.fireworks.ai/inference/v1"
+    },
+    {
+      "url": "https://api.fireworks.ai/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/cerebras/v1"
+    },
+    {
+      "url": "https://router.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-openai-assistants.hf.space"
+    },
+    {
+      "url": "https://bstraehle-gaia.hf.space"
+    },
+    {
+      "url": "https://api-inference.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-advanced-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/fireworks-ai/v1"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/groq/openai/v1"
+    },
+    {
+      "url": "https://bstraehle-agentic-ai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/nebius/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/novita/v3/openai"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/together/v1"
+    },
+    {
+      "url": "https://api.openai.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com"
+    },
+    {
+      "url": "http://localhost:11434/api"
+    },
+    {
+      "url": "https://ollama.com/api"
+    },
+    {
+      "url": "https://ollama.com"
+    },
+    {
+      "url": "https://api.x.ai/v1"
+    },
+    {
+      "url": "https://api.deepseek.com/v1"
+    },
+    {
+      "url": "https://api.cerebras.ai/v1"
+    },
+    {
+      "url": "https://api.sambanova.ai/v1"
+    },
+    {
+      "url": "https://api.novita.ai/v3/openai"
+    },
+    {
+      "url": "https://api.novita.ai/v3"
+    },
+    {
+      "url": "https://api.novita.ai/v3beta"
+    },
+    {
+      "url": "https://queue.fal.run/fal-ai"
+    },
+    {
+      "url": "https://queue.fal.run"
+    },
+    {
+      "url": "https://openrouter.ai/api/v1"
+    },
+    {
+      "url": "https://openrouter.ai"
+    },
+    {
+      "url": "https://api.studio.nebius.ai/v1"
+    },
+    {
+      "url": "https://api.edenai.run/v2"
+    },
+    {
+      "url": "https://api.reka.ai/v1"
+    },
+    {
+      "url": "http://localhost:12434/engines/llama.cpp/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
+    },
+    {
+      "url": "https://api.voyageai.com/v1"
+    },
+    {
+      "url": "https://api.meta.ai/v1"
+    },
+    {
+      "url": "https://api.typesafe.ai/v1"
+    },
+    {
+      "url": "https://api.z.ai/api/paas/v4"
+    },
+    {
+      "url": "https://api.xiaomimimo.com/v1"
+    },
+    {
+      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
+    },
+    {
+      "url": "https://api.stepfun.ai/v1"
+    },
+    {
+      "url": "https://api.moonshot.ai/v1"
+    },
+    {
+      "url": "https://api.minimax.io"
+    },
+    {
+      "url": "https://api.bfl.ai/v1"
+    },
+    {
+      "url": "https://api.dev.runwayml.com/v1"
+    },
+    {
+      "url": "https://agents.lumalabs.ai/v1"
+    },
+    {
+      "url": "https://api.assemblyai.com/v2"
+    },
+    {
+      "url": "https://api.cartesia.ai"
+    },
+    {
+      "url": "https://api.ant-ling.com/v1"
+    },
+    {
+      "url": "https://api.reflection.ai/openai/v1"
+    },
+    {
+      "url": "https://api.upstage.ai/v1"
+    },
+    {
+      "url": "https://inference.celeris.ai"
+    },
+    {
+      "url": "https://api.siliconflow.com/v1"
+    },
+    {
+      "url": "https://api.elevenlabs.io/v1"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "Chat (mistral-large-4)",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Sat, 17 Oct 2026 18:03:41 GMT"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2256
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "mistral-correlation-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "01a14b08-99fd-77bf-bd35-8cd8019c707f"
+              },
+              "x-kong-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "01a14b08-99fd-77bf-bd35-8cd8019c707f"
+              },
+              "x-max-retry-attempts-reached": {
+                "schema": {
+                  "type": "boolean"
+                },
+                "example": false
+              },
+              "x-ratelimit-limit-tokens-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 10000000
+              },
+              "x-ratelimit-remaining-tokens-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 9999638
+              },
+              "x-ratelimit-tokens-query-cost": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 362
+              },
+              "x-ratelimit-limit-req-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 500
+              },
+              "x-ratelimit-remaining-req-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 499
+              },
+              "x-envoy-upstream-service-time": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 4289
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "access-control-allow-origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "x-kong-upstream-latency": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 4290
+              },
+              "x-kong-proxy-latency": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 18
+              },
+              "cf-cache-status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=15552000; includeSubDomains; preload"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "CF-RAY": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a4c13895cf79476c-DFW"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "service_tier": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "tool_calls": {
+                                "type": "null"
+                              },
+                              "content": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "type": {
+                                      "type": "string"
+                                    },
+                                    "thinking": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "properties": {
+                                          "type": {
+                                            "type": "string"
+                                          },
+                                          "text": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "closed": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "logprobs": {
+                            "type": "null"
+                          },
+                          "prompt_logprobs": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "b749d9607efe443fa7620a54a93af336",
+                  "created": 1792260217,
+                  "model": "mistral-large-4",
+                  "usage": {
+                    "prompt_tokens": 21,
+                    "total_tokens": 362,
+                    "completion_tokens": 341,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 278
+                    },
+                    "service_tier": "standard"
+                  },
+                  "object": "chat.completion",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "finish_reason": "stop",
+                      "message": {
+                        "role": "assistant",
+                        "tool_calls": null,
+                        "content": [
+                          {
+                            "type": "thinking",
+                            "thinking": [
+                              {
+                                "type": "text",
+                                "text": "The user wants a concise, two-sentence explanation of the difference between a large language model (LLM) and a reasoning model.\n\nKey points to cover:\n- LLMs (like GPT-4 base or Claude) are primarily about predicting the next token based on patterns learned from training data - they're \"fast thinking\" or pattern matching\n- Reasoning models (like OpenAI's o1, DeepSeek-R1, etc.) are designed to think step-by-step, break down problems, use chain-of-thought, and deliberate before answering - they're \"slow thinking\" or analytical\n\nNeed to keep it to exactly two sentences.\n\nDraft:\nLarge language models predict the next token by pattern-matching on training data to generate fluent text, operating as fast, intuitive systems. Reasoning models, by contrast, are trained or prompted to work through problems step-by-step using chain-of-thought processes, allowing them to tackle complex logic and math by \"thinking\" before answering.\n\nOr shorter:\nA large language model predicts the next word based on statistical patterns to generate fluent text quickly. A reasoning model takes a step-by-step, chain-of-thought approach to break down complex problems, trading speed for deliberate analysis and accuracy.\n\nThat looks good. It captures the core distinction: pattern matching/fluency vs. step-by-step reasoning/deliberation. And it's exactly two sentences."
+                              }
+                            ],
+                            "closed": true
+                          },
+                          {
+                            "type": "text",
+                            "text": "A large language model predicts the next token by pattern-matching on training data to generate fluent text quickly and intuitively. A reasoning model, by contrast, uses step-by-step chain-of-thought processes to break down complex problems, trading speed for deliberate analysis and improved accuracy on logic and math tasks."
+                          }
+                        ]
+                      },
+                      "logprobs": null,
+                      "prompt_logprobs": null
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "mistral-large-4",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "chatMistralLarge4",
+        "x-fern-sdk-group-name": [
+          "🚀 Get Started"
+        ]
+      }
+    },
+    "/agents": {
+      "post": {
+        "summary": "Create Agent (Simple)",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "model": "mistral-medium-latest",
+                "name": "Simple Agent",
+                "description": "A simple Agent with persistent state."
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "createAgentSimple",
+        "x-fern-sdk-group-name": [
+          "Agents"
+        ]
+      }
+    },
+    "/agents/{temp.agent_id}": {
+      "patch": {
+        "summary": "Handoffs",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "handoffs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "example": {
+                "handoffs": [
+                  "<agent_id_1>",
+                  "<agent_id_2>"
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "handoffs",
+        "x-fern-sdk-group-name": [
+          "Agents"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "temp.agent_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.agent_id}}"
+        }
+      ]
+    },
+    "/conversations": {
+      "post": {
+        "summary": "Conversation",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "inputs": {
+                    "type": "string"
+                  },
+                  "stream": {
+                    "type": "boolean"
+                  },
+                  "agent_id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "inputs": "Who is Albert Einstein?",
+                "stream": false,
+                "agent_id": "ag_0683a851aac9767b8000137df14fafae"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "conversation",
+        "x-fern-sdk-group-name": [
+          "Agents"
+        ]
+      }
+    },
+    "/batch/jobs": {
+      "get": {
+        "summary": "Get Batch Jobs",
+        "responses": {},
+        "x-fern-sdk-method-name": "getBatchJobs",
+        "x-fern-sdk-group-name": [
+          "Batch"
+        ]
+      },
+      "post": {
+        "summary": "Create Batch Job",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input_files": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "endpoint": {
+                    "type": "string"
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "metadata": {
+                    "type": "object",
+                    "properties": {
+                      "property1": {
+                        "type": "string"
+                      },
+                      "property2": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "timeout_hours": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "input_files": [
+                  "{{temp.file_id}}"
+                ],
+                "endpoint": "/v1/chat/completions",
+                "model": "string",
+                "metadata": {
+                  "property1": "string",
+                  "property2": "string"
+                },
+                "timeout_hours": 24
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "createBatchJob",
+        "x-fern-sdk-group-name": [
+          "Batch"
+        ]
+      }
+    },
+    "/batch/jobs/{job_id}": {
+      "get": {
+        "summary": "Get Batch Job",
+        "responses": {},
+        "x-fern-sdk-method-name": "getBatchJob",
+        "x-fern-sdk-group-name": [
+          "Batch"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "job_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.id}}"
+        }
+      ]
+    },
+    "/batch/jobs/{job_id}/cancel": {
+      "post": {
+        "summary": "Cancel Batch Job",
+        "responses": {},
+        "x-fern-sdk-method-name": "cancelBatchJob",
+        "x-fern-sdk-group-name": [
+          "Batch"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "job_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.id}}"
+        }
+      ]
+    },
+    "/ocr": {
+      "post": {
+        "summary": "mistral-ocr-latest",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "document": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string"
+                      },
+                      "document_url": {
+                        "type": "string",
+                        "format": "uri"
+                      }
+                    }
+                  },
+                  "include_image_base64": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "example": {
+                "model": "mistral-ocr-latest",
+                "document": {
+                  "type": "document_url",
+                  "document_url": "https://arxiv.org/pdf/2201.04234"
+                },
+                "include_image_base64": true
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "mistralOcrLatest",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    },
+    "/moderations": {
+      "post": {
+        "summary": "Moderations",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "model": "mistral-moderation-latest",
+                "input": "What is the best French cheese?"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "moderations",
+        "x-fern-sdk-group-name": [
+          "Classifiers"
+        ]
+      }
+    },
+    "/chat/moderations": {
+      "post": {
+        "summary": "Moderations Chat",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "model": "mistral-moderation-latest",
+                "input": [
+                  {
+                    "role": "user",
+                    "content": "What is the best French cheese?"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "moderationsChat",
+        "x-fern-sdk-group-name": [
+          "Classifiers"
+        ]
+      }
+    },
+    "/embeddings": {
+      "post": {
+        "summary": "codestral-embed",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "encoding_format": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "model": "codestral-embed",
+                "input": [
+                  "Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target. You may assume that each input would have exactly one solution, and you may not use the same element twice. You can return the answer in any order. Example 1: Input: nums = [2,7,11,15], target = 9 Output: [0,1] Explanation: Because nums[0] + nums[1] == 9, we return [0, 1]. Example 2: Input: nums = [3,2,4], target = 6 Output: [1,2] Example 3: Input: nums = [3,3], target = 6 Output: [0,1] Constraints: 2 <= nums.length <= 104 -109 <= nums[i] <= 109 -109 <= target <= 109 Only one valid answer exists.",
+                  "class Solution: def twoSum(self, nums: List[int], target: int) -> List[int]: d = {} for i, x in enumerate(nums): if (y := target - x) in d: return [d[y], i] d[x] = i"
+                ],
+                "encoding_format": "float"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "codestralEmbed",
+        "x-fern-sdk-group-name": [
+          "Embeddings"
+        ]
+      }
+    },
+    "/files": {
+      "post": {
+        "summary": "Upload File",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "uploadFile",
+        "x-fern-sdk-group-name": [
+          "Files"
+        ]
+      },
+      "get": {
+        "summary": "List Files",
+        "responses": {},
+        "x-fern-sdk-method-name": "listFiles",
+        "x-fern-sdk-group-name": [
+          "Files"
+        ]
+      }
+    },
+    "/files/{file_id}": {
+      "get": {
+        "summary": "Retrieve File",
+        "responses": {},
+        "x-fern-sdk-method-name": "retrieveFile",
+        "x-fern-sdk-group-name": [
+          "Files"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "file_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.file_id}}"
+        }
+      ],
+      "delete": {
+        "summary": "Delete File",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "max_tokens": {
+                    "type": "integer"
+                  },
+                  "stream": {
+                    "type": "boolean"
+                  },
+                  "stop": {
+                    "type": "string"
+                  },
+                  "random_seed": {
+                    "type": "integer"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "response_format": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "tools": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "function": {
+                          "type": "object",
+                          "properties": {
+                            "name": {
+                              "type": "string"
+                            },
+                            "description": {
+                              "type": "string"
+                            },
+                            "parameters": {
+                              "type": "object"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "tool_choice": {
+                    "type": "string"
+                  },
+                  "presence_penalty": {
+                    "type": "integer"
+                  },
+                  "frequency_penalty": {
+                    "type": "integer"
+                  },
+                  "n": {
+                    "type": "integer"
+                  },
+                  "agent_id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "max_tokens": 0,
+                "stream": false,
+                "stop": "string",
+                "random_seed": 0,
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "Who is the best French painter? Answer in one short sentence."
+                  }
+                ],
+                "response_format": {
+                  "type": "text"
+                },
+                "tools": [
+                  {
+                    "type": "function",
+                    "function": {
+                      "name": "string",
+                      "description": "",
+                      "parameters": {}
+                    }
+                  }
+                ],
+                "tool_choice": "auto",
+                "presence_penalty": 0,
+                "frequency_penalty": 0,
+                "n": 1,
+                "agent_id": "string"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "deleteFile",
+        "x-fern-sdk-group-name": [
+          "Files"
+        ]
+      }
+    },
+    "/files/{file_id}/content": {
+      "get": {
+        "summary": "Download File",
+        "responses": {},
+        "x-fern-sdk-method-name": "downloadFile",
+        "x-fern-sdk-group-name": [
+          "Files"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "file_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "{{temp.file_id}}"
+        }
+      ]
+    },
+    "/models": {
+      "get": {
+        "summary": "List Models",
+        "responses": {},
+        "x-fern-sdk-method-name": "listModels",
+        "x-fern-sdk-group-name": [
+          "Models"
+        ]
+      }
+    },
+    "/models/{model_id}": {
+      "get": {
+        "summary": "Retrieve Model",
+        "responses": {},
+        "x-fern-sdk-method-name": "retrieveModel",
+        "x-fern-sdk-group-name": [
+          "Models"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "model_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "TODO"
+        }
+      ],
+      "delete": {
+        "summary": "Delete Model",
+        "responses": {},
+        "x-fern-sdk-method-name": "deleteModel",
+        "x-fern-sdk-group-name": [
+          "Models"
+        ]
+      }
+    },
+    "/fine_tuning/models/{model_id}": {
+      "patch": {
+        "summary": "Update Fine Tuned Model",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "name": "string",
+                "description": "string"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "updateFineTunedModel",
+        "x-fern-sdk-group-name": [
+          "Models"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "model_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "TODO"
+        }
+      ]
+    },
+    "/fine_tuning/models/{model_id}/archive": {
+      "post": {
+        "summary": "Archive Fine Tuned Model",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "object": {
+                    "type": "string"
+                  },
+                  "archived": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "example": {
+                "id": "string",
+                "object": "model",
+                "archived": true
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "archiveFineTunedModel",
+        "x-fern-sdk-group-name": [
+          "Models"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "model_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "TODO"
+        }
+      ],
+      "delete": {
+        "summary": "Unarchive Fine Tuned Model",
+        "responses": {},
+        "x-fern-sdk-method-name": "unarchiveFineTunedModel",
+        "x-fern-sdk-group-name": [
+          "Models"
+        ]
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "BearerAuth": []
+    }
+  ]
+}

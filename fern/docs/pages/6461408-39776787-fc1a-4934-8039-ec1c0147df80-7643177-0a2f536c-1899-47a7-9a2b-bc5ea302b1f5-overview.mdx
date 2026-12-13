@@ -1,0 +1,38 @@
+---
+title: "📌 Cartesia API"
+---
+
+### About Cartesia
+
+"AI that learns and interacts like humans"
+
+Cartesia builds its own Sonic text-to-speech and Ink speech-to-text models. On the workspace overview it is listed under **Speech & audio**.
+
+### Prerequisites
+
+- Postman Account
+    
+- Cartesia Account: [https://cartesia.ai/](https://cartesia.ai/)
+    
+
+### Usage
+
+1. Create a fork
+    
+2. Update collection variables
+    
+3. Send requests
+
+Start with the 🚀 Get Started folder.
+
+Add your key to your **Postman Vault** as `cartesia_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:cartesia_api_key}}`, so your key never leaves your device.
+
+### Documentation
+
+- API: [https://docs.cartesia.ai/api-reference/tts/bytes](https://docs.cartesia.ai/api-reference/tts/bytes)
+    
+- Models: [https://docs.cartesia.ai/api-reference/stt/transcribe](https://docs.cartesia.ai/api-reference/stt/transcribe)
+
+### Notes
+
+Text-to-Speech returns raw audio (WAV). Speech-to-Text needs an audio file selected in the `file` form field.

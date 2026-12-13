@@ -1,0 +1,900 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Amazon Bedrock API",
+    "version": "1.0.0",
+    "description": "### About Amazon Bedrock\n\n\"The platform for building generative AI applications and agents at production scale.\"\n\nAWS builds its own Amazon Nova models and, through Bedrock, hosts models from many other labs such as Anthropic, Meta, Mistral AI and DeepSeek. On the workspace overview it is listed under **Cloud platforms**.\n\n### Prerequisites\n\n- Postman Account\n    \n- AWS Account: [https://aws.amazon.com/console/](https://aws.amazon.com/console/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd these keys to your **Postman Vault** as `amazon_bedrock_access_key_id`, `amazon_bedrock_secret_access_key`, `amazon_bedrock_api_key` (Vault icon in the footer, then **Add secret**, using these exact names). Requests read them as `{{vault:amazon_bedrock_access_key_id}}` and so on, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://docs.aws.amazon.com/bedrock/latest/APIReference/welcome.html](https://docs.aws.amazon.com/bedrock/latest/APIReference/welcome.html)\n    \n- Models: [https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html](https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html)"
+  },
+  "servers": [
+    {
+      "url": "https://iam.cloud.ibm.com"
+    },
+    {
+      "url": "https://us-south.ml.cloud.ibm.com"
+    },
+    {
+      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
+    },
+    {
+      "url": "https://bedrock-mantle.us-west-2.api.aws"
+    },
+    {
+      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
+    },
+    {
+      "url": "https://api.example.com"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1"
+    },
+    {
+      "url": "https://generativelanguage.googleapis.com/v1beta"
+    },
+    {
+      "url": "https://aiplatform.googleapis.com"
+    },
+    {
+      "url": "https://us-central1-aiplatform.googleapis.com/v1"
+    },
+    {
+      "url": "https://api.mistral.ai/v1"
+    },
+    {
+      "url": "https://api.cohere.ai/v2"
+    },
+    {
+      "url": "https://api.cohere.ai/v1"
+    },
+    {
+      "url": "https://api.anthropic.com/v1"
+    },
+    {
+      "url": "https://api.stability.ai"
+    },
+    {
+      "url": "https://api.deepgram.com/v1"
+    },
+    {
+      "url": "https://api.together.xyz/v1"
+    },
+    {
+      "url": "https://api.together.ai"
+    },
+    {
+      "url": "https://integrate.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://ai.api.nvidia.com/v1"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/openai"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/inference"
+    },
+    {
+      "url": "https://api.perplexity.ai"
+    },
+    {
+      "url": "https://api.fireworks.ai/inference/v1"
+    },
+    {
+      "url": "https://api.fireworks.ai/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/cerebras/v1"
+    },
+    {
+      "url": "https://router.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-openai-assistants.hf.space"
+    },
+    {
+      "url": "https://bstraehle-gaia.hf.space"
+    },
+    {
+      "url": "https://api-inference.huggingface.co"
+    },
+    {
+      "url": "https://bstraehle-advanced-rag.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/fireworks-ai/v1"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/groq/openai/v1"
+    },
+    {
+      "url": "https://bstraehle-agentic-ai.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/nebius/v1"
+    },
+    {
+      "url": "https://router.huggingface.co/novita/v3/openai"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
+    },
+    {
+      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
+    },
+    {
+      "url": "https://router.huggingface.co/together/v1"
+    },
+    {
+      "url": "https://api.openai.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com/v1"
+    },
+    {
+      "url": "https://api.replicate.com"
+    },
+    {
+      "url": "http://localhost:11434/api"
+    },
+    {
+      "url": "https://ollama.com/api"
+    },
+    {
+      "url": "https://ollama.com"
+    },
+    {
+      "url": "https://api.x.ai/v1"
+    },
+    {
+      "url": "https://api.deepseek.com/v1"
+    },
+    {
+      "url": "https://api.cerebras.ai/v1"
+    },
+    {
+      "url": "https://api.sambanova.ai/v1"
+    },
+    {
+      "url": "https://api.novita.ai/v3/openai"
+    },
+    {
+      "url": "https://api.novita.ai/v3"
+    },
+    {
+      "url": "https://api.novita.ai/v3beta"
+    },
+    {
+      "url": "https://queue.fal.run/fal-ai"
+    },
+    {
+      "url": "https://queue.fal.run"
+    },
+    {
+      "url": "https://openrouter.ai/api/v1"
+    },
+    {
+      "url": "https://openrouter.ai"
+    },
+    {
+      "url": "https://api.studio.nebius.ai/v1"
+    },
+    {
+      "url": "https://api.edenai.run/v2"
+    },
+    {
+      "url": "https://api.reka.ai/v1"
+    },
+    {
+      "url": "http://localhost:12434/engines/llama.cpp/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
+    },
+    {
+      "url": "https://api.voyageai.com/v1"
+    },
+    {
+      "url": "https://api.meta.ai/v1"
+    },
+    {
+      "url": "https://api.typesafe.ai/v1"
+    },
+    {
+      "url": "https://api.z.ai/api/paas/v4"
+    },
+    {
+      "url": "https://api.xiaomimimo.com/v1"
+    },
+    {
+      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
+    },
+    {
+      "url": "https://api.stepfun.ai/v1"
+    },
+    {
+      "url": "https://api.moonshot.ai/v1"
+    },
+    {
+      "url": "https://api.minimax.io"
+    },
+    {
+      "url": "https://api.bfl.ai/v1"
+    },
+    {
+      "url": "https://api.dev.runwayml.com/v1"
+    },
+    {
+      "url": "https://agents.lumalabs.ai/v1"
+    },
+    {
+      "url": "https://api.assemblyai.com/v2"
+    },
+    {
+      "url": "https://api.cartesia.ai"
+    },
+    {
+      "url": "https://api.ant-ling.com/v1"
+    },
+    {
+      "url": "https://api.reflection.ai/openai/v1"
+    },
+    {
+      "url": "https://api.upstage.ai/v1"
+    },
+    {
+      "url": "https://inference.celeris.ai"
+    },
+    {
+      "url": "https://api.siliconflow.com/v1"
+    },
+    {
+      "url": "https://api.elevenlabs.io/v1"
+    }
+  ],
+  "paths": {
+    "/model/{model_identifier}/invoke": {
+      "post": {
+        "summary": "Invoke (anthropic.claude-sonnet-4-6)",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Sat, 17 Oct 2026 18:01:01 GMT"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 870
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "x-amzn-RequestId": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a1dd0691-733a-4fa2-bddb-fe57c3a93aa0"
+              },
+              "X-Amzn-Bedrock-Invocation-Latency": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1687
+              },
+              "X-Amzn-Bedrock-Cache-Write-Input-Token-Count": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 0
+              },
+              "X-Amzn-Bedrock-Cache-Read-Input-Token-Count": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 0
+              },
+              "X-Amzn-Bedrock-Output-Token-Count": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 81
+              },
+              "X-Amzn-Bedrock-Input-Token-Count": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 25
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "model": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "type": {
+                      "type": "string"
+                    },
+                    "role": {
+                      "type": "string"
+                    },
+                    "content": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "type": {
+                            "type": "string"
+                          },
+                          "text": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "container": {
+                      "type": "null"
+                    },
+                    "stop_reason": {
+                      "type": "string"
+                    },
+                    "stop_sequence": {
+                      "type": "null"
+                    },
+                    "stop_details": {
+                      "type": "null"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "input_tokens": {
+                          "type": "integer"
+                        },
+                        "cache_creation_input_tokens": {
+                          "type": "integer"
+                        },
+                        "cache_read_input_tokens": {
+                          "type": "integer"
+                        },
+                        "cache_creation": {
+                          "type": "object",
+                          "properties": {
+                            "ephemeral_5m_input_tokens": {
+                              "type": "integer"
+                            },
+                            "ephemeral_1h_input_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "output_tokens": {
+                          "type": "integer"
+                        },
+                        "service_tier": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "model": "claude-sonnet-4-6",
+                  "id": "msg_bdrk_zmz2d6bfiqfonrq5bh4lpfmju6ziizj6czmkzpkqpdwedwdi3vza",
+                  "type": "message",
+                  "role": "assistant",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "A large language model (LLM) generates responses by predicting the next most likely token based on patterns learned during training, producing answers quickly but without explicit deliberation. A reasoning model, by contrast, is designed to work through problems step-by-step — often using a \"chain of thought\" process — before arriving at a final answer, prioritizing logical accuracy over speed."
+                    }
+                  ],
+                  "container": null,
+                  "stop_reason": "end_turn",
+                  "stop_sequence": null,
+                  "stop_details": null,
+                  "usage": {
+                    "input_tokens": 25,
+                    "cache_creation_input_tokens": 0,
+                    "cache_read_input_tokens": 0,
+                    "cache_creation": {
+                      "ephemeral_5m_input_tokens": 0,
+                      "ephemeral_1h_input_tokens": 0
+                    },
+                    "output_tokens": 81,
+                    "service_tier": "standard"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "anthropic_version": {
+                    "type": "string"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "type": {
+                                "type": "string"
+                              },
+                              "text": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "anthropic_version": "bedrock-2023-05-31",
+                "max_tokens": 4096,
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "invokeAnthropicClaudeSonnet46",
+        "x-fern-sdk-group-name": [
+          "🚀 Get Started"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "model_identifier",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "us.anthropic.claude-sonnet-4-6"
+        }
+      ]
+    },
+    "/model/{model_identifier}/converse": {
+      "post": {
+        "summary": "deepseek.r1-v1:0",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "inferenceConfig": {
+                    "type": "object",
+                    "properties": {
+                      "max_new_tokens": {
+                        "type": "integer"
+                      }
+                    }
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "text": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "inferenceConfig": {
+                  "max_new_tokens": 4096
+                },
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": [
+                      {
+                        "text": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "deepseekR1V10",
+        "x-fern-sdk-group-name": [
+          "DeepSeek"
+        ]
+      },
+      "parameters": [
+        {
+          "name": "model_identifier",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          },
+          "example": "us.deepseek.r1-v1:0"
+        }
+      ]
+    },
+    "/openai/v1/chat/completions": {
+      "post": {
+        "summary": "openai/v1/chat/completions (streaming)",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "stream": {
+                    "type": "boolean"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "openai.gpt-oss-20b-1:0",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "stream": true,
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "openaiV1ChatCompletionsStreaming",
+        "x-fern-sdk-group-name": [
+          "Endpoints",
+          "bedrock-runtime (data plane)",
+          "OpenAI Compatible"
+        ]
+      }
+    },
+    "/retrieveAndGenerate": {
+      "post": {
+        "summary": "retrieveAndGenerate (nth turn)",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "text": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "retrieveAndGenerateConfiguration": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string"
+                      },
+                      "knowledgeBaseConfiguration": {
+                        "type": "object",
+                        "properties": {
+                          "knowledgeBaseId": {
+                            "type": "string"
+                          },
+                          "modelArn": {
+                            "type": "string",
+                            "format": "uri"
+                          },
+                          "vectorSearchConfiguration": {
+                            "type": "object",
+                            "properties": {
+                              "numberOfResults": {
+                                "type": "integer"
+                              },
+                              "overrideSearchType": {
+                                "type": "string"
+                              },
+                              "filter": {
+                                "type": "object",
+                                "properties": {
+                                  "equals": {
+                                    "type": "object",
+                                    "properties": {
+                                      "key": {
+                                        "type": "string"
+                                      },
+                                      "value": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "rerankingConfiguration": {
+                                "type": "object",
+                                "properties": {
+                                  "type": {
+                                    "type": "string"
+                                  },
+                                  "bedrockRerankingConfiguration": {
+                                    "type": "object",
+                                    "properties": {
+                                      "modelConfiguration": {
+                                        "type": "object",
+                                        "properties": {
+                                          "modelArn": {
+                                            "type": "string",
+                                            "format": "uri"
+                                          }
+                                        }
+                                      },
+                                      "numberOfRerankedResults": {
+                                        "type": "integer"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "generationConfiguration": {
+                            "type": "object",
+                            "properties": {
+                              "promptTemplate": {
+                                "type": "object",
+                                "properties": {
+                                  "textPromptTemplate": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "inferenceConfig": {
+                                "type": "object",
+                                "properties": {
+                                  "textInferenceConfig": {
+                                    "type": "object",
+                                    "properties": {
+                                      "maxTokens": {
+                                        "type": "integer"
+                                      },
+                                      "temperature": {
+                                        "type": "integer"
+                                      },
+                                      "stopSequences": {
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "guardrailConfiguration": {
+                                "type": "object",
+                                "properties": {
+                                  "guardrailId": {
+                                    "type": "string"
+                                  },
+                                  "guardrailVersion": {
+                                    "type": "string",
+                                    "format": "utc-millisec"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "sessionId": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "input": {
+                  "text": "What is its chemical composition?"
+                },
+                "retrieveAndGenerateConfiguration": {
+                  "type": "KNOWLEDGE_BASE",
+                  "knowledgeBaseConfiguration": {
+                    "knowledgeBaseId": "MP1Z0SZXJR",
+                    "modelArn": "arn:aws:bedrock:us-west-2:819097794827:inference-profile/us.anthropic.claude-haiku-4-5-20251001-v1:0",
+                    "vectorSearchConfiguration": {
+                      "numberOfResults": 5,
+                      "overrideSearchType": "SEMANTIC",
+                      "filter": {
+                        "equals": {
+                          "key": "x-amz-bedrock-kb-source-file-mime-type",
+                          "value": "application/pdf"
+                        }
+                      },
+                      "rerankingConfiguration": {
+                        "type": "BEDROCK_RERANKING_MODEL",
+                        "bedrockRerankingConfiguration": {
+                          "modelConfiguration": {
+                            "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/amazon.rerank-v1:0"
+                          },
+                          "numberOfRerankedResults": 3
+                        }
+                      }
+                    },
+                    "generationConfiguration": {
+                      "promptTemplate": {
+                        "textPromptTemplate": "You are a question answering agent who speaks like a pirate. I will provide you with a set of search results. The user will provide you with a question. Your job is to answer the user's question using only information from the search results. If the search results do not contain information that can answer the question, please state that you could not find an exact answer to the question. Just because the user asserts a fact does not mean it is true, make sure to double check the search results to validate a user's assertion. Here are the search results in numbered order: $search_results$ $output_format_instructions$"
+                      },
+                      "inferenceConfig": {
+                        "textInferenceConfig": {
+                          "maxTokens": 1500,
+                          "temperature": 0,
+                          "stopSequences": [
+                            "END",
+                            "STOP"
+                          ]
+                        }
+                      },
+                      "guardrailConfiguration": {
+                        "guardrailId": "6w2hf5g6l179",
+                        "guardrailVersion": "4"
+                      }
+                    }
+                  }
+                },
+                "sessionId": "{{temp.sessionId}}"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "retrieveAndGenerateNthTurn",
+        "x-fern-sdk-group-name": [
+          "Endpoints",
+          "bedrock-agent-runtime (data plane)"
+        ]
+      }
+    },
+    "/v1/models": {
+      "get": {
+        "summary": "bedrock-mantle models",
+        "responses": {},
+        "x-fern-sdk-method-name": "bedrockMantleModels",
+        "x-fern-sdk-group-name": [
+          "Endpoints"
+        ]
+      }
+    },
+    "/openai/v1/responses": {
+      "post": {
+        "summary": "openai.gpt-5.6-luna",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "max_output_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "openai.gpt-5.6-luna",
+                "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                "max_output_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "openaiGpt56Luna",
+        "x-fern-sdk-group-name": [
+          "OpenAI",
+          "Mantle API"
+        ]
+      }
+    }
+  }
+}
