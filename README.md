@@ -19,6 +19,10 @@ Create beautiful documentation in under 5 minutes using your OpenAPI specificati
 
 </div>
 
+## Navigation order
+
+The site is generated from the public [Generative AI APIs](https://www.postman.com/ai-engineer/generative-ai-apis/) Postman workspace. `scripts/order_nav.py` orders the API Reference like Postman: collections A-Z, then folders and requests in their collection order. The publish workflow runs it before `fern generate --docs`; run `python scripts/order_nav.py` locally after Fern updates `fern/docs.yml`, and `--check` to verify.
+
 ## Customer showcase
 
 Get inspired by API documentation built with Fern: [Webflow](https://developers.webflow.com) | [You.com](https://you.com/docs) | [Cohere](https://docs.cohere.com) | [ElevenLabs](https://elevenlabs.io/docs)

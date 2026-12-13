@@ -16,6 +16,9 @@ jobs:
       - name: Setup Fern CLI
         uses: fern-api/setup-fern-cli@v1
 
+      - name: Order navigation like Postman
+        run: python3 scripts/order_nav.py
+
       - name: Publish Docs
         env:
           FERN_TOKEN: ${{ secrets.FERN_TOKEN }}

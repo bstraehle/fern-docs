@@ -14,363 +14,1968 @@ navigation:
     flattened: true
     skip-slug: true
     layout:
-      - section: "📌 IBM watsonx.ai API"
-        slug: ibm-watsonx-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-844c14d1-298b-419a-8db8-10c53d523d32-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - ibm-watsonx-ai-api
-        contents: []
-      - section: "📌 Amazon Bedrock API"
-        slug: amazon-bedrock-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f8854f16-5d74-4e89-a3db-839d17337efb-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - amazon-bedrock-api
-        contents: []
-      - section: "📌 Groq API ⚡"
-        slug: groq-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-9730cbb3-9f2f-4e8c-b2fc-ed975ea41d36-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - groq-api
-        contents: []
-      - section: "📌 Google Gemini API & Vertex AI API"
-        slug: google-gemini-api-vertex-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-6ce9a9ab-bc82-436c-bee8-ff5d32e19ba6-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - google-gemini-api-vertex-ai-api
-        contents: []
-      - section: "📌 Mistral AI API"
-        slug: mistral-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-a2821cd2-040a-48d7-86e1-42ee05ba1fb3-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - mistral-ai-api
-        contents: []
-      - section: "📌 Cohere API"
-        slug: cohere-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-bd265571-91dd-46c2-9ae3-b43aa865bd04-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - cohere-api
-        contents: []
-      - section: "📌 Anthropic API"
-        slug: anthropic-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2abea212-3a37-41f4-b008-32f40323fc30-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - anthropic-api
-        contents: []
-      - section: "📌 Stability AI API"
-        slug: stability-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2b242a8c-7fb3-4168-8fc9-8594abdd26d3-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - stability-ai-api
-        contents: []
-      - section: "📌 Deepgram API"
-        slug: deepgram-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d89d0edb-3887-488a-be46-45669d347393-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - deepgram-api
-        contents: []
-      - section: "📌 Together AI API"
-        slug: together-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-630d3bca-bea6-445a-bb3c-345433dc6b53-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - together-ai-api
-        contents: []
-      - section: "📌 NVIDIA AI API"
-        slug: nvidia-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f88ef52e-e501-4b21-be80-2ded6940fc1f-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - nvidia-ai-api
-        contents: []
-      - section: "📌 DeepInfra API"
-        slug: deepinfra-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-918ec592-7bc6-4e62-8729-d467fc0b0c2c-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - deepinfra-api
-        contents: []
-      - section: "📌 Perplexity AI API"
-        slug: perplexity-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-6da4d34d-dd01-423e-8b1e-588b52cf362a-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - perplexity-ai-api
-        contents: []
-      - section: "📌 Fireworks AI API"
-        slug: fireworks-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-814b9777-b195-49ef-ad3f-282d8dece895-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - fireworks-ai-api
-        contents: []
-      - section: "📌 Hugging Face API"
-        slug: hugging-face-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-24e561e6-da78-4398-b374-d85057a01335-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - hugging-face-api
-        contents: []
-      - section: "📌 OpenAI API"
-        slug: openai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-b1b59a8b-824a-4af2-8675-661ad26aa745-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - openai-api
-        contents: []
-      - section: "📌 Replicate API"
-        slug: replicate-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-9667bf7c-7af3-4cb8-bae6-9159d8ba2ce0-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - replicate-api
-        contents: []
-      - section: "📌 Ollama API (Localhost & Cloud)"
-        slug: ollama-api-localhost-cloud
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2ea8088c-43df-440a-b6de-4a84ac3fa60c-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - ollama-api-localhost-cloud
-        contents: []
-      - section: "📌 xAI API"
-        slug: xai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-43688dec-2308-4c0b-b4b7-0aae9874a2c8-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - xai-api
-        contents: []
-      - section: "📌 DeepSeek API"
-        slug: deepseek-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-c38f1247-1d41-4001-9945-865affeb20d9-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - deepseek-api
-        contents: []
-      - section: "📌 Cerebras API ⚡"
-        slug: cerebras-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-49094fb5-4bae-4692-87f4-c8a0d4fd59ab-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - cerebras-api
-        contents: []
-      - section: "📌 SambaNova API ⚡"
-        slug: sambanova-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-c4d61bf4-1b95-4d6f-8cbb-b37cbf8cb7c6-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - sambanova-api
-        contents: []
-      - section: "📌 Novita API"
-        slug: novita-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d8d28b27-ae5c-43c5-8594-77f91baa699b-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - novita-api
-        contents: []
-      - section: "📌 fal.ai API"
-        slug: fal-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-7de52107-238e-487a-af63-a1f90e737bae-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - fal-ai-api
-        contents: []
-      - section: "📌 OpenRouter API"
-        slug: openrouter-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-73666145-7728-4a46-b404-be409317f040-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - openrouter-api
-        contents: []
-      - section: "📌 Nebius AI API"
-        slug: nebius-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-eb0f663d-6a95-4f28-bc22-52a3a7669590-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - nebius-ai-api
-        contents: []
-      - section: "📌 Eden AI API"
-        slug: eden-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-33bc9009-0d5d-45d4-b3b4-9c2c6e78a266-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - eden-ai-api
-        contents: []
-      - section: "📌 Reka AI API"
-        slug: reka-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-9050ec2e-0f59-4455-991c-32159bc83c54-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - reka-ai-api
-        contents: []
-      - section: "📌 Docker Model Runner API (Localhost)"
-        slug: docker-model-runner-api-localhost
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-fd65bb3b-f989-4a0f-b5f8-ba0e8edebe8c-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - docker-model-runner-api-localhost
-        contents: []
       - section: "📌 Alibaba Cloud API (Aliyun)"
         slug: alibaba-cloud-api-aliyun
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d677eeaf-c888-49f3-85d3-b67fa5f9051a-overview.mdx
         collapsed: open-by-default
         referenced-packages:
           - alibaba-cloud-api-aliyun
-        contents: []
-      - section: "📌 Voyage AI API (MongoDB)"
-        slug: voyage-ai-api-mongodb
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-114a9877-cef2-4075-8c9b-547f3368f5cb-overview.mdx
+        contents:
+          - "alibaba-cloud-api-aliyun.🚀GetStarted":
+              - "alibaba-cloud-api-aliyun.🚀GetStarted.chatQwen38Max"
+          - "alibaba-cloud-api-aliyun.chat":
+              - "alibaba-cloud-api-aliyun.chat.deepseekV41Flash"
+              - "alibaba-cloud-api-aliyun.chat.deepseekV41Flash1017"
+              - "alibaba-cloud-api-aliyun.chat.glm53"
+              - "alibaba-cloud-api-aliyun.chat.qwen306b"
+              - "alibaba-cloud-api-aliyun.chat.qwen317b"
+              - "alibaba-cloud-api-aliyun.chat.qwen34b"
+              - "alibaba-cloud-api-aliyun.chat.qwen3OmniFlash"
+              - "alibaba-cloud-api-aliyun.chat.qwen3TtsFlash"
+              - "alibaba-cloud-api-aliyun.chat.qwen3VlPlus"
+              - "alibaba-cloud-api-aliyun.chat.qwen35397bA17b"
+              - "alibaba-cloud-api-aliyun.chat.qwen35OmniPlus"
+              - "alibaba-cloud-api-aliyun.chat.qwen35Plus"
+              - "alibaba-cloud-api-aliyun.chat.qwen36Plus"
+              - "alibaba-cloud-api-aliyun.chat.qwen38OmniFlash"
+              - "alibaba-cloud-api-aliyun.chat.qwen435bA3b"
+              - "alibaba-cloud-api-aliyun.chat.kimiK31Pro"
+              - "alibaba-cloud-api-aliyun.chat.qwenMax"
+              - "alibaba-cloud-api-aliyun.chat.qwenMtPlus"
+              - "alibaba-cloud-api-aliyun.chat.qwenPlus"
+              - "alibaba-cloud-api-aliyun.chat.qwenVlOcr"
+          - "alibaba-cloud-api-aliyun.responses":
+              - "alibaba-cloud-api-aliyun.responses.qwen35Plus"
+              - "alibaba-cloud-api-aliyun.responses.qwen37Max"
+              - "alibaba-cloud-api-aliyun.responses.qwen38Max"
+              - "alibaba-cloud-api-aliyun.responses.qwen4Max"
+      - section: "📌 Amazon Bedrock API"
+        slug: amazon-bedrock-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f8854f16-5d74-4e89-a3db-839d17337efb-overview.mdx
         collapsed: open-by-default
         referenced-packages:
-          - voyage-ai-api-mongodb
-        contents: []
-      - section: "📌 Meta Model API"
-        slug: meta-model-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-10ea8ac7-0fce-426e-807f-ed7bce74db66-overview.mdx
+          - amazon-bedrock-api
+        contents:
+          - "amazon-bedrock-api.🚀GetStarted":
+              - "amazon-bedrock-api.🚀GetStarted.invokeAmazonNova2LiteV10"
+              - "amazon-bedrock-api.🚀GetStarted.invokeAnthropicClaudeSonnet46"
+              - "amazon-bedrock-api.🚀GetStarted.invokeMetaLlama4Maverick17bInstructV10"
+              - "amazon-bedrock-api.🚀GetStarted.converseMistralMistralLarge3675bInstruct"
+          - "amazon-bedrock-api.amazon":
+              - "amazon-bedrock-api.amazon.amazonNova2LiteV10"
+              - "amazon-bedrock-api.amazon.amazonNovaLiteV10"
+              - "amazon-bedrock-api.amazon.amazonNovaMicroV10"
+              - "amazon-bedrock-api.amazon.amazonNovaProV10"
+              - "amazon-bedrock-api.amazon.amazonTitanEmbedImageV1"
+              - "amazon-bedrock-api.amazon.amazonTitanEmbedTextV1"
+          - "amazon-bedrock-api.anthropic":
+              - "amazon-bedrock-api.anthropic.anthropicClaudeFable5"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeHaiku4520251001V10"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeHaiku55"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeOpus4520251101V10"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeOpus46V1"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeOpus47"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeOpus48"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeOpus5"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeOpus55"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeSonnet4520250929V10"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeSonnet46"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeSonnet5"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeSonnet55"
+          - "amazon-bedrock-api.cohere":
+              - "amazon-bedrock-api.cohere.cohereEmbedEnglishV3"
+              - "amazon-bedrock-api.cohere.cohereEmbedMultilingualV3"
+          - "amazon-bedrock-api.deepSeek":
+              - "amazon-bedrock-api.deepSeek.deepseekR1V10"
+              - "amazon-bedrock-api.deepSeek.deepseekV3V10"
+              - "amazon-bedrock-api.deepSeek.deepseekV32"
+          - "amazon-bedrock-api.endpoints":
+              - "amazon-bedrock-api.endpoints.bedrockRuntimeDataPlane":
+                  - "amazon-bedrock-api.endpoints.bedrockRuntimeDataPlane.openAiCompatible":
+                      - "amazon-bedrock-api.endpoints.bedrockRuntimeDataPlane.openAiCompatible.openaiV1ChatCompletions"
+                      - "amazon-bedrock-api.endpoints.bedrockRuntimeDataPlane.openAiCompatible.openaiV1ChatCompletionsStreaming"
+                      - "amazon-bedrock-api.endpoints.bedrockRuntimeDataPlane.openAiCompatible.openaiV1Models"
+                  - "amazon-bedrock-api.endpoints.bedrockRuntimeDataPlane.applyGuardrail"
+                  - "amazon-bedrock-api.endpoints.bedrockRuntimeDataPlane.asyncInvoke"
+                  - "amazon-bedrock-api.endpoints.bedrockRuntimeDataPlane.modelIdConverse"
+                  - "amazon-bedrock-api.endpoints.bedrockRuntimeDataPlane.modelIdConverseStream"
+                  - "amazon-bedrock-api.endpoints.bedrockRuntimeDataPlane.modelIdInvoke"
+                  - "amazon-bedrock-api.endpoints.bedrockRuntimeDataPlane.modelIdInvokeWithResponseStream"
+              - "amazon-bedrock-api.endpoints.bedrockAgentRuntimeDataPlane":
+                  - "amazon-bedrock-api.endpoints.bedrockAgentRuntimeDataPlane.knowledgebasesIdRetrieve"
+                  - "amazon-bedrock-api.endpoints.bedrockAgentRuntimeDataPlane.rerank"
+                  - "amazon-bedrock-api.endpoints.bedrockAgentRuntimeDataPlane.retrieveAndGenerateFirstTurn"
+                  - "amazon-bedrock-api.endpoints.bedrockAgentRuntimeDataPlane.retrieveAndGenerateNthTurn"
+              - "amazon-bedrock-api.endpoints.bedrockMantleModels"
+          - "amazon-bedrock-api.meta":
+              - "amazon-bedrock-api.meta.metaLlama318bInstructV10"
+              - "amazon-bedrock-api.meta.metaLlama3170bInstructV10"
+              - "amazon-bedrock-api.meta.metaLlama3370bInstructV10"
+              - "amazon-bedrock-api.meta.metaLlama38bInstructV10"
+              - "amazon-bedrock-api.meta.metaLlama370bInstructV10"
+              - "amazon-bedrock-api.meta.metaLlama4Maverick17bInstructV10"
+              - "amazon-bedrock-api.meta.metaLlama4Scout17bInstructV10"
+          - "amazon-bedrock-api.mistralAi":
+              - "amazon-bedrock-api.mistralAi.mistralMistral7bInstructV02"
+              - "amazon-bedrock-api.mistralAi.mistralMistralLarge3675bInstruct"
+              - "amazon-bedrock-api.mistralAi.mistralMistralLarge2402V10"
+              - "amazon-bedrock-api.mistralAi.mistralMistralLarge2407V10"
+              - "amazon-bedrock-api.mistralAi.mistralMixtral8x7bInstructV01"
+          - "amazon-bedrock-api.moonshotAi":
+              - "amazon-bedrock-api.moonshotAi.moonshotaiKimiK3"
+          - "amazon-bedrock-api.openAi":
+              - "amazon-bedrock-api.openAi.mantleApi":
+                  - "amazon-bedrock-api.openAi.mantleApi.bedrockMantleModels"
+                  - "amazon-bedrock-api.openAi.mantleApi.openaiGpt6Astra"
+                  - "amazon-bedrock-api.openAi.mantleApi.openaiGpt56Luna"
+                  - "amazon-bedrock-api.openAi.mantleApi.googleGemma431b"
+                  - "amazon-bedrock-api.openAi.mantleApi.xaiGrok43"
+              - "amazon-bedrock-api.openAi.openaiGptOss20b10"
+              - "amazon-bedrock-api.openAi.openaiGptOss120b10"
+          - "amazon-bedrock-api.xAi":
+              - "amazon-bedrock-api.xAi.xaiGrok43"
+      - section: "📌 Anthropic API"
+        slug: anthropic-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2abea212-3a37-41f4-b008-32f40323fc30-overview.mdx
         collapsed: open-by-default
         referenced-packages:
-          - meta-model-api
-        contents: []
-      - section: "📌 TypeSafe AI API"
-        slug: typesafe-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f467ab90-936d-4c87-8ef0-77c77bae9050-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - typesafe-ai-api
-        contents: []
-      - section: "📌 Z.ai API (GLM)"
-        slug: z-ai-api-glm
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-396917f6-2d45-4841-978f-3407ba1a0b26-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - z-ai-api-glm
-        contents: []
-      - section: "📌 Xiaomi MiMo API"
-        slug: xiaomi-mimo-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d1598745-c36a-4f94-834c-1de43c6705ac-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - xiaomi-mimo-api
-        contents: []
-      - section: "📌 Tencent Hy API (TokenHub)"
-        slug: tencent-hy-api-tokenhub
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-8eef86e2-7d40-45ee-b652-7c2f5840ccb9-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - tencent-hy-api-tokenhub
-        contents: []
-      - section: "📌 StepFun API"
-        slug: stepfun-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-e23fb1c9-1cce-490a-b415-ddc2f3c6cfaa-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - stepfun-api
-        contents: []
-      - section: "📌 Moonshot AI API (Kimi)"
-        slug: moonshot-ai-api-kimi
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-4a4fdec6-8ca3-4cf7-b800-6f638592c3c7-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - moonshot-ai-api-kimi
-        contents: []
-      - section: "📌 MiniMax API"
-        slug: minimax-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-da44cdc0-5e2f-443a-831a-bfc7762b9dbb-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - minimax-api
-        contents: []
-      - section: "📌 Microsoft Foundry API (Azure OpenAI)"
-        slug: microsoft-foundry-api-azure-openai
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-00e332ef-3167-4274-a2fa-4086f53756f2-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - microsoft-foundry-api-azure-openai
-        contents: []
-      - section: "📌 Black Forest Labs API (FLUX)"
-        slug: black-forest-labs-api-flux
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-ea504c9b-ec09-4957-8c9b-3eb457e0080d-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - black-forest-labs-api-flux
-        contents: []
-      - section: "📌 Runway API"
-        slug: runway-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-8de2253c-d8bb-4881-aec4-fb0d61fd38ab-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - runway-api
-        contents: []
-      - section: "📌 Luma AI API"
-        slug: luma-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-5e10a499-9690-470f-9a25-bbf24c6e55bb-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - luma-ai-api
-        contents: []
+          - anthropic-api
+        contents:
+          - "anthropic-api.🚀GetStarted":
+              - "anthropic-api.🚀GetStarted.messagesClaudeOpus55"
+          - "anthropic-api.chat":
+              - "anthropic-api.chat.claudeHaiku55"
+              - "anthropic-api.chat.claudeOpus55"
+          - "anthropic-api.features":
+              - "anthropic-api.features.claudeOpus55Vision"
+              - "anthropic-api.features.claudeOpus55Citations"
+              - "anthropic-api.features.claudeOpus55ToolUse"
+              - "anthropic-api.features.claudeOpus55Determinism"
+          - "anthropic-api.messages":
+              - "anthropic-api.messages.claudeFable5"
+              - "anthropic-api.messages.claudeFable51"
+              - "anthropic-api.messages.claudeFable52"
+              - "anthropic-api.messages.claudeHaiku45"
+              - "anthropic-api.messages.claudeHaiku55"
+              - "anthropic-api.messages.claudeOpus45"
+              - "anthropic-api.messages.claudeOpus46"
+              - "anthropic-api.messages.claudeOpus47"
+              - "anthropic-api.messages.claudeOpus48"
+              - "anthropic-api.messages.claudeOpus5"
+              - "anthropic-api.messages.claudeOpus55"
+              - "anthropic-api.messages.claudeSonnet46"
+              - "anthropic-api.messages.claudeSonnet5"
+              - "anthropic-api.messages.claudeSonnet55"
+          - "anthropic-api.messagesBatches":
+              - "anthropic-api.messagesBatches.messagesBatches"
+              - "anthropic-api.messagesBatches.messagesBatches2"
+              - "anthropic-api.messagesBatches.messagesBatchesResults"
+          - "anthropic-api.models":
+              - "anthropic-api.models.models"
+          - "anthropic-api.skills":
+              - "anthropic-api.skills.skills"
+          - "anthropic-api.tools":
+              - "anthropic-api.tools.codeExecution"
+              - "anthropic-api.tools.webSearch"
       - section: "📌 AssemblyAI API"
         slug: assemblyai-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-eaa28658-c8f9-4aeb-97f2-a5b81fdae648-overview.mdx
         collapsed: open-by-default
         referenced-packages:
           - assemblyai-api
-        contents: []
+        contents:
+          - "assemblyai-api.🚀GetStarted":
+              - "assemblyai-api.🚀GetStarted.speechToTextUniversal35Pro"
+          - "assemblyai-api.speechToText":
+              - "assemblyai-api.speechToText.universal35Pro"
+              - "assemblyai-api.speechToText.universal2"
+              - "assemblyai-api.speechToText.getTranscript"
+      - section: "📌 Black Forest Labs API (FLUX)"
+        slug: black-forest-labs-api-flux
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-ea504c9b-ec09-4957-8c9b-3eb457e0080d-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - black-forest-labs-api-flux
+        contents:
+          - "black-forest-labs-api-flux.🚀GetStarted":
+              - "black-forest-labs-api-flux.🚀GetStarted.imageGenerationFlux3Image"
+          - "black-forest-labs-api-flux.image":
+              - "black-forest-labs-api-flux.image.flux3Image"
+          - "black-forest-labs-api-flux.results":
+              - "black-forest-labs-api-flux.results.getResult"
+          - "black-forest-labs-api-flux.video":
+              - "black-forest-labs-api-flux.video.flux3Video"
       - section: "📌 Cartesia API"
         slug: cartesia-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-0a2f536c-1899-47a7-9a2b-bc5ea302b1f5-overview.mdx
         collapsed: open-by-default
         referenced-packages:
           - cartesia-api
-        contents: []
-      - section: "📌 InclusionAI API (Ant Ling)"
-        slug: inclusionai-api-ant-ling
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-0f90d466-f9da-4776-9324-d1d0622fd4e7-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - inclusionai-api-ant-ling
-        contents: []
-      - section: "📌 Reflection AI API"
-        slug: reflection-ai-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d266b82a-2dd5-494b-b93f-bdb5ba55d34d-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - reflection-ai-api
-        contents: []
-      - section: "📌 Upstage API (Solar)"
-        slug: upstage-api-solar
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-15269a49-78b6-49a0-a477-9097aef4eb51-overview.mdx
-        collapsed: open-by-default
-        referenced-packages:
-          - upstage-api-solar
-        contents: []
+        contents:
+          - "cartesia-api.🚀GetStarted":
+              - "cartesia-api.🚀GetStarted.textToSpeechSonic36"
+          - "cartesia-api.speechToText":
+              - "cartesia-api.speechToText.inkWhisper"
+          - "cartesia-api.textToSpeech":
+              - "cartesia-api.textToSpeech.sonic35"
+              - "cartesia-api.textToSpeech.sonic36"
+          - "cartesia-api.voices":
+              - "cartesia-api.voices.voices"
       - section: "📌 Celeris API ⚡"
         slug: celeris-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-284e53dc-d063-49ff-8783-542ff0acf260-overview.mdx
         collapsed: open-by-default
         referenced-packages:
           - celeris-api
-        contents: []
-      - section: "📌 SiliconFlow API"
-        slug: siliconflow-api
-        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d25bd669-b609-4f45-b74f-f23a044ca23e-overview.mdx
+        contents:
+          - "celeris-api.🚀GetStarted":
+              - "celeris-api.🚀GetStarted.chatCeleris1"
+          - "celeris-api.chat":
+              - "celeris-api.chat.celeris1"
+              - "celeris-api.chat.celeris1Magnus"
+          - "celeris-api.models":
+              - "celeris-api.models.models"
+          - "celeris-api.responses":
+              - "celeris-api.responses.celeris1"
+          - "celeris-api.systemOne":
+              - "celeris-api.systemOne.celeris1Decision"
+      - section: "📌 Cerebras API ⚡"
+        slug: cerebras-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-49094fb5-4bae-4692-87f4-c8a0d4fd59ab-overview.mdx
         collapsed: open-by-default
         referenced-packages:
-          - siliconflow-api
-        contents: []
+          - cerebras-api
+        contents:
+          - "cerebras-api.🚀GetStarted":
+              - "cerebras-api.🚀GetStarted.chatGptOss120b"
+          - "cerebras-api.chat":
+              - "cerebras-api.chat.gptOss120b"
+              - "cerebras-api.chat.qwen3827b"
+          - "cerebras-api.models":
+              - "cerebras-api.models.model"
+              - "cerebras-api.models.models"
+      - section: "📌 Cohere API"
+        slug: cohere-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-bd265571-91dd-46c2-9ae3-b43aa865bd04-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - cohere-api
+        contents:
+          - "cohere-api.🚀GetStarted":
+              - "cohere-api.🚀GetStarted.chatCommandAPlus052026"
+              - "cohere-api.🚀GetStarted.embedEmbedV50Pro"
+              - "cohere-api.🚀GetStarted.rerankRerankV50Pro"
+          - "cohere-api.chat":
+              - "cohere-api.chat.commandA"
+              - "cohere-api.chat.commandAPlus052026"
+              - "cohere-api.chat.commandAReasoning"
+              - "cohere-api.chat.commandATranslate082025"
+              - "cohere-api.chat.commandAVision072025"
+              - "cohere-api.chat.commandNightly"
+              - "cohere-api.chat.commandR7b122024"
+              - "cohere-api.chat.northMiniCode10"
+              - "cohere-api.chat.northSmallTranslate10"
+          - "cohere-api.dataset":
+              - "cohere-api.dataset.createDataset"
+              - "cohere-api.dataset.getDatasets"
+              - "cohere-api.dataset.getDatasetsUsage"
+              - "cohere-api.dataset.getDataset"
+              - "cohere-api.dataset.deleteDataset"
+          - "cohere-api.detokenize":
+              - "cohere-api.detokenize.detokenize"
+          - "cohere-api.embedEmbed":
+              - "cohere-api.embedEmbed.embedEnglishLightV30"
+              - "cohere-api.embedEmbed.embedEnglishV30"
+              - "cohere-api.embedEmbed.embedMultilingualLightV30"
+              - "cohere-api.embedEmbed.embedMultilingualV30"
+              - "cohere-api.embedEmbed.embedV40"
+              - "cohere-api.embedEmbed.embedV50Fast"
+              - "cohere-api.embedEmbed.embedV50Pro"
+          - "cohere-api.embedJob":
+              - "cohere-api.embedJob.createEmbedJob"
+              - "cohere-api.embedJob.getEmbedJobs"
+              - "cohere-api.embedJob.getEmbedJob"
+              - "cohere-api.embedJob.cancelEmbedJob"
+          - "cohere-api.fineTuning":
+              - "cohere-api.fineTuning.createFineTunedModel"
+              - "cohere-api.fineTuning.getFineTunedModels"
+              - "cohere-api.fineTuning.getFineTunedModel"
+              - "cohere-api.fineTuning.updateFineTunedModel"
+              - "cohere-api.fineTuning.deleteFineTunedModel"
+              - "cohere-api.fineTuning.retrievesTheChronologyOfStatusesTheFineTunedModelHasBeenThrough"
+              - "cohere-api.fineTuning.retrievesMetricsMeasuredDuringTheTrainingOfAFineTunedModel"
+          - "cohere-api.models":
+              - "cohere-api.models.models"
+          - "cohere-api.rerankRerank":
+              - "cohere-api.rerankRerank.rerankEnglishV30"
+              - "cohere-api.rerankRerank.rerankMultilingualV30"
+              - "cohere-api.rerankRerank.rerankV35"
+              - "cohere-api.rerankRerank.rerankV40Fast"
+              - "cohere-api.rerankRerank.rerankV40Pro"
+              - "cohere-api.rerankRerank.rerankV50Pro"
+              - "cohere-api.rerankRerank.rerankV50Fast"
+          - "cohere-api.tokenize":
+              - "cohere-api.tokenize.tokenize"
+      - section: "📌 Deepgram API"
+        slug: deepgram-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d89d0edb-3887-488a-be46-45669d347393-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - deepgram-api
+        contents:
+          - "deepgram-api.🚀GetStarted":
+              - "deepgram-api.🚀GetStarted.speechToTextRemoteFileNova3"
+              - "deepgram-api.🚀GetStarted.textToSpeechAuraAsteriaEn"
+          - "deepgram-api.speechToText":
+              - "deepgram-api.speechToText.speechToTextLocalFile"
+              - "deepgram-api.speechToText.speechToTextRemoteFile"
+              - "deepgram-api.speechToText.speechToTextRemoteFileBase"
+              - "deepgram-api.speechToText.speechToTextRemoteFileBasePhonecall"
+              - "deepgram-api.speechToText.speechToTextRemoteFileEnhanced"
+              - "deepgram-api.speechToText.speechToTextRemoteFileEnhancedPhonecall"
+              - "deepgram-api.speechToText.speechToTextRemoteFileNova"
+              - "deepgram-api.speechToText.speechToTextRemoteFileNova2"
+              - "deepgram-api.speechToText.speechToTextRemoteFileNova2Phonecall"
+              - "deepgram-api.speechToText.speechToTextRemoteFileNova3"
+              - "deepgram-api.speechToText.speechToTextRemoteFileNova3Medical"
+              - "deepgram-api.speechToText.speechToTextRemoteFileNovaPhonecall"
+              - "deepgram-api.speechToText.speechToTextRemoteFileWhisper"
+          - "deepgram-api.textToSpeech":
+              - "deepgram-api.textToSpeech.textToSpeechAuraAngusEn"
+              - "deepgram-api.textToSpeech.textToSpeechAuraArcasEn"
+              - "deepgram-api.textToSpeech.textToSpeechAuraAsteriaEn"
+              - "deepgram-api.textToSpeech.textToSpeechAuraAthenaEn"
+              - "deepgram-api.textToSpeech.textToSpeechAuraHeliosEn"
+              - "deepgram-api.textToSpeech.textToSpeechAuraHeraEn"
+              - "deepgram-api.textToSpeech.textToSpeechAuraLunaEn"
+              - "deepgram-api.textToSpeech.textToSpeechAuraOrionEn"
+              - "deepgram-api.textToSpeech.textToSpeechAuraOrpheusEn"
+              - "deepgram-api.textToSpeech.textToSpeechAuraPerseusEn"
+              - "deepgram-api.textToSpeech.textToSpeechAuraStellaEn"
+              - "deepgram-api.textToSpeech.textToSpeechAuraZeusEn"
+          - "deepgram-api.textToText":
+              - "deepgram-api.textToText.summarization"
+      - section: "📌 DeepInfra API"
+        slug: deepinfra-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-918ec592-7bc6-4e62-8729-d467fc0b0c2c-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - deepinfra-api
+        contents:
+          - "deepinfra-api.🚀GetStarted":
+              - "deepinfra-api.🚀GetStarted.chatDeepseekAiDeepSeekV41Flash"
+          - "deepinfra-api.chat":
+              - "deepinfra-api.chat.austismChronosHermes13bV2"
+              - "deepinfra-api.chat.cognitivecomputationsDolphin26Mixtral8x7b"
+              - "deepinfra-api.chat.deepinfraAiroboros70b"
+              - "deepinfra-api.chat.deepseekAiDeepSeekProverV2671B"
+              - "deepinfra-api.chat.deepseekAiDeepSeekR1"
+              - "deepinfra-api.chat.deepseekAiDeepSeekR10528"
+              - "deepinfra-api.chat.deepseekAiDeepSeekR1DistillLlama70B"
+              - "deepinfra-api.chat.deepseekAiDeepSeekR1Turbo"
+              - "deepinfra-api.chat.deepseekAiDeepSeekV3"
+              - "deepinfra-api.chat.deepseekAiDeepSeekV4Flash"
+              - "deepinfra-api.chat.deepseekAiDeepSeekV4Pro"
+              - "deepinfra-api.chat.deepseekAiDeepSeekV4Pro0813"
+              - "deepinfra-api.chat.deepseekAiDeepSeekV41Flash"
+              - "deepinfra-api.chat.googleGemma34bIt"
+              - "deepinfra-api.chat.deepseekAiDeepSeekV41Flash1017"
+              - "deepinfra-api.chat.googleGemma312bIt"
+              - "deepinfra-api.chat.googleGemma327bIt"
+              - "deepinfra-api.chat.googleGemma426BA4BIt"
+              - "deepinfra-api.chat.googleGemma431BIt"
+              - "deepinfra-api.chat.grypheMythoMaxL213b"
+              - "deepinfra-api.chat.lizpreciatiorLzlv70bFp16Hf"
+              - "deepinfra-api.chat.metaLlamaLlama213bChatHf"
+              - "deepinfra-api.chat.metaLlamaLlama270bChatHf"
+              - "deepinfra-api.chat.metaLlamaLlama321BInstruct"
+              - "deepinfra-api.chat.metaLlamaLlama323BInstruct"
+              - "deepinfra-api.chat.metaLlamaLlama3211BVisionInstruct"
+              - "deepinfra-api.chat.metaLlamaLlama3290BVisionInstruct"
+              - "deepinfra-api.chat.metaLlamaLlama3370BInstruct"
+              - "deepinfra-api.chat.metaLlamaLlama3370BInstructTurbo"
+              - "deepinfra-api.chat.metaLlamaLlama4Maverick17B128EInstructFP8"
+              - "deepinfra-api.chat.metaLlamaLlama4Scout17B16EInstruct"
+              - "deepinfra-api.chat.metaLlamaLlamaGuard412B"
+              - "deepinfra-api.chat.metaLlamaMetaLlama38BInstruct"
+              - "deepinfra-api.chat.metaLlamaMetaLlama370BInstruct"
+              - "deepinfra-api.chat.metaLlamaMetaLlama318BInstruct"
+              - "deepinfra-api.chat.metaLlamaMetaLlama3170BInstruct"
+              - "deepinfra-api.chat.metaLlamaMetaLlama31405BInstruct"
+              - "deepinfra-api.chat.microsoftPhi4"
+              - "deepinfra-api.chat.miniMaxAIMiniMaxM2"
+              - "deepinfra-api.chat.miniMaxAIMiniMaxM3"
+              - "deepinfra-api.chat.mistralaiMistral7BInstructV01"
+              - "deepinfra-api.chat.mistralaiMistral7BInstructV02"
+              - "deepinfra-api.chat.mistralaiMixtral8x7BInstructV01"
+              - "deepinfra-api.chat.moonshotaiKimiK2Instruct"
+              - "deepinfra-api.chat.moonshotaiKimiK2Thinking"
+              - "deepinfra-api.chat.moonshotaiKimiK26"
+              - "deepinfra-api.chat.moonshotaiKimiK3"
+              - "deepinfra-api.chat.moonshotaiKimiK31Pro"
+              - "deepinfra-api.chat.nvidiaLlama31Nemotron70BInstruct"
+              - "deepinfra-api.chat.nvidiaLlama33NemotronSuper49BV15"
+              - "deepinfra-api.chat.nvidiaNemotron3Nano30BA3B"
+              - "deepinfra-api.chat.nvidiaNemotron3NanoOmni30BA3BReasoning"
+              - "deepinfra-api.chat.nvidiaNVIDIANemotron3Ultra550BA55B"
+              - "deepinfra-api.chat.nvidiaNVIDIANemotron35Lightning"
+              - "deepinfra-api.chat.nvidiaNVIDIANemotronNano9BV2"
+              - "deepinfra-api.chat.nvidiaNVIDIANemotron35SuperVL"
+              - "deepinfra-api.chat.nvidiaNVIDIANemotronNano12BV2VL"
+              - "deepinfra-api.chat.openaiGptOss20b"
+              - "deepinfra-api.chat.openaiGptOss120b"
+              - "deepinfra-api.chat.phindPhindCodeLlama34BV2"
+              - "deepinfra-api.chat.qwenQwen314B"
+              - "deepinfra-api.chat.qwenQwen330BA3B"
+              - "deepinfra-api.chat.qwenQwen332B"
+              - "deepinfra-api.chat.qwenQwen3235BA22B"
+              - "deepinfra-api.chat.qwenQwen3Embedding06B"
+              - "deepinfra-api.chat.qwenQwen3Embedding4B"
+              - "deepinfra-api.chat.qwenQwen3Embedding8B"
+              - "deepinfra-api.chat.qwenQwen3Reranker06B"
+              - "deepinfra-api.chat.qwenQwen3Reranker4B"
+              - "deepinfra-api.chat.qwenQwen3Reranker8B"
+              - "deepinfra-api.chat.qwenQwen3824TA95B"
+              - "deepinfra-api.chat.qwenQwen3827B"
+              - "deepinfra-api.chat.tencentHy4Preview"
+              - "deepinfra-api.chat.thinkingmachinesInkling2Small"
+              - "deepinfra-api.chat.xiaomiMiMoMiMoV26Pro"
+              - "deepinfra-api.chat.zaiOrgGLM51"
+              - "deepinfra-api.chat.zaiOrgGLM53"
+          - "deepinfra-api.embeddings":
+              - "deepinfra-api.embeddings.thenlperGteLarge"
+          - "deepinfra-api.inference":
+              - "deepinfra-api.inference.blackForestLabsFLUX1Dev"
+              - "deepinfra-api.inference.blackForestLabsFLUX1Schnell"
+              - "deepinfra-api.inference.gpt2"
+              - "deepinfra-api.inference.metaLlamaMetaLlama38BInstruct"
+              - "deepinfra-api.inference.metaLlamaMetaLlama370BInstruct"
+              - "deepinfra-api.inference.stabilityaiSdxlTurbo"
+          - "deepinfra-api.responses":
+              - "deepinfra-api.responses.deepseekAiDeepSeekV41Flash"
+      - section: "📌 DeepSeek API"
+        slug: deepseek-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-c38f1247-1d41-4001-9945-865affeb20d9-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - deepseek-api
+        contents:
+          - "deepseek-api.🚀GetStarted":
+              - "deepseek-api.🚀GetStarted.chatDeepseekFlash"
+          - "deepseek-api.chat":
+              - "deepseek-api.chat.deepseekChat"
+              - "deepseek-api.chat.deepseekFlash"
+              - "deepseek-api.chat.deepseekReasoner"
+              - "deepseek-api.chat.deepseekV4Flash"
+              - "deepseek-api.chat.deepseekV4Pro"
+          - "deepseek-api.models":
+              - "deepseek-api.models.models"
+          - "deepseek-api.responses":
+              - "deepseek-api.responses.deepseekFlash"
+              - "deepseek-api.responses.deepseekV4Pro"
+      - section: "📌 Docker Model Runner API (Localhost)"
+        slug: docker-model-runner-api-localhost
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-fd65bb3b-f989-4a0f-b5f8-ba0e8edebe8c-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - docker-model-runner-api-localhost
+        contents:
+          - "docker-model-runner-api-localhost.🚀GetStarted":
+              - "docker-model-runner-api-localhost.🚀GetStarted.chatAiGemma3"
+          - "docker-model-runner-api-localhost.chat":
+              - "docker-model-runner-api-localhost.chat.aiDeepcoderPreview"
+              - "docker-model-runner-api-localhost.chat.aiDeepseekR1DistillLlama"
+              - "docker-model-runner-api-localhost.chat.aiGemma3"
+              - "docker-model-runner-api-localhost.chat.aiGemma3Qat"
+              - "docker-model-runner-api-localhost.chat.aiLlama31"
+              - "docker-model-runner-api-localhost.chat.aiLlama32"
+              - "docker-model-runner-api-localhost.chat.aiLlama33"
+              - "docker-model-runner-api-localhost.chat.aiMistral"
+              - "docker-model-runner-api-localhost.chat.aiMistralNemo"
+              - "docker-model-runner-api-localhost.chat.aiPhi4"
+              - "docker-model-runner-api-localhost.chat.aiQwen25"
+              - "docker-model-runner-api-localhost.chat.aiQwq"
+              - "docker-model-runner-api-localhost.chat.aiSmollm2"
+          - "docker-model-runner-api-localhost.embeddings":
+              - "docker-model-runner-api-localhost.embeddings.aiMxbaiEmbedLarge"
+      - section: "📌 Eden AI API"
+        slug: eden-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-33bc9009-0d5d-45d4-b3b4-9c2c6e78a266-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - eden-ai-api
+        contents:
+          - "eden-ai-api.🚀GetStarted":
+              - "eden-ai-api.🚀GetStarted.chatMultipleProviders"
+          - "eden-ai-api.chat":
+              - "eden-ai-api.chat.chatMultipleProviders"
       - section: "📌 ElevenLabs API"
         slug: elevenlabs-api
         summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-75b1d2e1-4a68-4b35-bf53-81c5034a8a23-overview.mdx
         collapsed: open-by-default
         referenced-packages:
           - elevenlabs-api
-        contents: []
+        contents:
+          - "elevenlabs-api.🚀GetStarted":
+              - "elevenlabs-api.🚀GetStarted.speechToTextScribeV2"
+          - "elevenlabs-api.models":
+              - "elevenlabs-api.models.models"
+          - "elevenlabs-api.music":
+              - "elevenlabs-api.music.musicV25"
+              - "elevenlabs-api.music.musicV1"
+          - "elevenlabs-api.speechToText":
+              - "elevenlabs-api.speechToText.speechToTextScribeV3"
+              - "elevenlabs-api.speechToText.speechToTextScribeV2"
+          - "elevenlabs-api.textToSpeech":
+              - "elevenlabs-api.textToSpeech.elevenFlashV25"
+              - "elevenlabs-api.textToSpeech.elevenMultilingualV2"
+              - "elevenlabs-api.textToSpeech.elevenTurboV25"
+              - "elevenlabs-api.textToSpeech.elevenV3"
+              - "elevenlabs-api.textToSpeech.elevenV4"
+              - "elevenlabs-api.textToSpeech.elevenV4Turbo"
+          - "elevenlabs-api.voices":
+              - "elevenlabs-api.voices.voices"
+      - section: "📌 fal.ai API"
+        slug: fal-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-7de52107-238e-487a-af63-a1f90e737bae-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - fal-ai-api
+        contents:
+          - "fal-ai-api.🚀GetStarted":
+              - "fal-ai-api.🚀GetStarted.generateImageNanoBanana2"
+          - "fal-ai-api.generateAudio":
+              - "fal-ai-api.generateAudio.generateAudio"
+          - "fal-ai-api.generateImage":
+              - "fal-ai-api.generateImage.nanoBananaPro"
+              - "fal-ai-api.generateImage.nanoBanana2"
+              - "fal-ai-api.generateImage.fluxProV11Ultra"
+              - "fal-ai-api.generateImage.fluxProKontext"
+              - "fal-ai-api.generateImage.openaiGptImage26FlareTextToImage"
+              - "fal-ai-api.generateImage.openaiGptImage26SunburstTextToImage"
+              - "fal-ai-api.generateImage.bytedanceSeedreamV55TextToImage"
+              - "fal-ai-api.generateImage.veo3"
+              - "fal-ai-api.generateImage.veo3Fast"
+          - "fal-ai-api.generateVideo":
+              - "fal-ai-api.generateVideo.generateVideoTxtToVid"
+              - "fal-ai-api.generateVideo.generateVideoImgToVid"
+          - "fal-ai-api.queue":
+              - "fal-ai-api.queue.response"
+              - "fal-ai-api.queue.status"
+      - section: "📌 Fireworks AI API"
+        slug: fireworks-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-814b9777-b195-49ef-ad3f-282d8dece895-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - fireworks-ai-api
+        contents:
+          - "fireworks-ai-api.🚀GetStarted":
+              - "fireworks-ai-api.🚀GetStarted.chatGlm5p3"
+          - "fireworks-ai-api.batch":
+              - "fireworks-ai-api.batch.createDataset"
+              - "fireworks-ai-api.batch.uploadFile"
+              - "fireworks-ai-api.batch.createBatchJob"
+              - "fireworks-ai-api.batch.getBatchJob"
+              - "fireworks-ai-api.batch.getBatchJobs"
+              - "fireworks-ai-api.batch.getResponse"
+          - "fireworks-ai-api.chat":
+              - "fireworks-ai-api.chat.deepseekV4p1Flash"
+              - "fireworks-ai-api.chat.deepseekV4p1Flash1017"
+              - "fireworks-ai-api.chat.ember1"
+              - "fireworks-ai-api.chat.glm5p3"
+              - "fireworks-ai-api.chat.glm5p3Flash"
+              - "fireworks-ai-api.chat.gptOss120b"
+              - "fireworks-ai-api.chat.kimiK3"
+              - "fireworks-ai-api.chat.kimiK3p1Pro"
+              - "fireworks-ai-api.chat.minimaxM3"
+              - "fireworks-ai-api.chat.minimaxM3p1Flash"
+              - "fireworks-ai-api.chat.museSparkOpen"
+              - "fireworks-ai-api.chat.qwen3p82p4tA95b"
+          - "fireworks-ai-api.embeddings":
+              - "fireworks-ai-api.embeddings.nomicAiNomicEmbedTextV15"
+          - "fireworks-ai-api.responses":
+              - "fireworks-ai-api.responses.deepseekV4p1Flash"
+              - "fireworks-ai-api.responses.glm5p3"
+          - "fireworks-ai-api.systemOne":
+              - "fireworks-ai-api.systemOne.accountsFireworksModelsRune"
+      - section: "📌 Google Gemini API & Vertex AI API"
+        slug: google-gemini-api-vertex-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-6ce9a9ab-bc82-436c-bee8-ff5d32e19ba6-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - google-gemini-api-vertex-ai-api
+        contents:
+          - "google-gemini-api-vertex-ai-api.🚀GetStarted":
+              - "google-gemini-api-vertex-ai-api.🚀GetStarted.generateContentGemini4Hydrogen"
+          - "google-gemini-api-vertex-ai-api.geminiApi":
+              - "google-gemini-api-vertex-ai-api.geminiApi.interactionsApi":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.interactionsApi.antigravityPreview092026"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.interactionsApi.deepResearchMaxPreview042026Minutes"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.interactionsApi.deepResearchMaxPreview042026"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.interactionsApi.deepResearchPreview042026Minutes"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.interactionsApi.deepResearchPreview042026"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.interactionsApi.gemini3FlashPreviewSeconds"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.interactionsApi.geminiOmni12Flash"
+              - "google-gemini-api-vertex-ai-api.geminiApi.batchApi":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.batchApi.createBatch"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.batchApi.getBatch"
+              - "google-gemini-api-vertex-ai-api.geminiApi.decisionsApi":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.decisionsApi.geminiDecision1"
+              - "google-gemini-api-vertex-ai-api.geminiApi.embedding":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.embedding.geminiEmbedding001"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.embedding.geminiEmbedding2"
+              - "google-gemini-api-vertex-ai-api.geminiApi.gemma4":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemma4.gemma426bA4bIt"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemma4.gemma431bIt"
+              - "google-gemini-api-vertex-ai-api.geminiApi.gemini4":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini4.gemini4Argon"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini4.gemini4Carbon"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini4.gemini4Hydrogen"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini4.gemini4Neon"
+              - "google-gemini-api-vertex-ai-api.geminiApi.gemini38":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini38.determinismTest"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini38.gemini38Flash"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini38.gemini38FlashLiteTts"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini38.gemini38FlashTts"
+              - "google-gemini-api-vertex-ai-api.geminiApi.gemini37":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini37.gemini37Flash"
+              - "google-gemini-api-vertex-ai-api.geminiApi.gemini36":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini36.gemini36Flash"
+              - "google-gemini-api-vertex-ai-api.geminiApi.gemini35":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini35.gemini35Flash"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini35.gemini35FlashLite"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini35.gemini35Transcribe"
+              - "google-gemini-api-vertex-ai-api.geminiApi.gemini31":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini31.gemini31FlashImage"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini31.gemini31FlashLite"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini31.gemini31FlashLiteImage"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini31.gemini31ProPreview"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini31.geminiNanoBanana21"
+              - "google-gemini-api-vertex-ai-api.geminiApi.gemini3":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini3.gemini3FlashPreview"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini3.gemini3ProImage"
+              - "google-gemini-api-vertex-ai-api.geminiApi.gemini25":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini25.gemini25Flash"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini25.gemini25FlashImage"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini25.gemini25FlashLite"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini25.gemini25Pro"
+              - "google-gemini-api-vertex-ai-api.geminiApi.geminiRoboticsEr2":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.geminiRoboticsEr2.geminiRoboticsEr2Preview"
+              - "google-gemini-api-vertex-ai-api.geminiApi.lyria3":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.lyria3.lyria35"
+              - "google-gemini-api-vertex-ai-api.geminiApi.veo3":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.veo3.veo30FastGenerate001"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.veo3.veo30FastGenerate001GetOperation"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.veo3.veo30FastGenerate001DownloadVideo"
+              - "google-gemini-api-vertex-ai-api.geminiApi.geminiNanoBanana21"
+              - "google-gemini-api-vertex-ai-api.geminiApi.openAICompatible"
+              - "google-gemini-api-vertex-ai-api.geminiApi.models"
+          - "google-gemini-api-vertex-ai-api.vertexAiApi":
+              - "google-gemini-api-vertex-ai-api.vertexAiApi.anthropic":
+                  - "google-gemini-api-vertex-ai-api.vertexAiApi.anthropic.claudeHaiku55"
+                  - "google-gemini-api-vertex-ai-api.vertexAiApi.anthropic.claudeOpus55"
+              - "google-gemini-api-vertex-ai-api.vertexAiApi.deepSeek":
+                  - "google-gemini-api-vertex-ai-api.vertexAiApi.deepSeek.deepseekAiDeepseekV41FlashMaas"
+              - "google-gemini-api-vertex-ai-api.vertexAiApi.google":
+                  - "google-gemini-api-vertex-ai-api.vertexAiApi.google.gemini38Flash"
+                  - "google-gemini-api-vertex-ai-api.vertexAiApi.google.gemini4Argon"
+                  - "google-gemini-api-vertex-ai-api.vertexAiApi.google.geminiEmbedding2"
+                  - "google-gemini-api-vertex-ai-api.vertexAiApi.google.openAICompatible"
+                  - "google-gemini-api-vertex-ai-api.vertexAiApi.google.veo31Generate001"
+                  - "google-gemini-api-vertex-ai-api.vertexAiApi.google.veo31Generate001Operation"
+              - "google-gemini-api-vertex-ai-api.vertexAiApi.meta":
+                  - "google-gemini-api-vertex-ai-api.vertexAiApi.meta.metaLlama4Maverick17b128eInstructMaas"
+              - "google-gemini-api-vertex-ai-api.vertexAiApi.xAi":
+                  - "google-gemini-api-vertex-ai-api.vertexAiApi.xAi.xaiGrok47"
+      - section: "📌 Groq API ⚡"
+        slug: groq-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-9730cbb3-9f2f-4e8c-b2fc-ed975ea41d36-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - groq-api
+        contents:
+          - "groq-api.🚀GetStarted":
+              - "groq-api.🚀GetStarted.chatOpenaiGptOss120b"
+          - "groq-api.chat":
+              - "groq-api.chat.allam27b"
+              - "groq-api.chat.metaLlamaLlamaPromptGuard222m"
+              - "groq-api.chat.metaLlamaLlamaPromptGuard286m"
+              - "groq-api.chat.openaiGptOss20b"
+              - "groq-api.chat.openaiGptOss120b"
+              - "groq-api.chat.openaiGptOssSafeguard20b"
+              - "groq-api.chat.qwenQwen3827b"
+          - "groq-api.responses":
+              - "groq-api.responses.openaiGptOss120b"
+              - "groq-api.responses.qwenQwen3827b"
+          - "groq-api.speechToText":
+              - "groq-api.speechToText.whisperLargeV3"
+              - "groq-api.speechToText.whisperLargeV3Turbo"
+      - section: "📌 Hugging Face API"
+        slug: hugging-face-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-24e561e6-da78-4398-b374-d85057a01335-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - hugging-face-api
+        contents:
+          - "hugging-face-api.🚀GetStarted":
+              - "hugging-face-api.🚀GetStarted.chatGptOss120bViaCerebras"
+          - "hugging-face-api.chat":
+              - "hugging-face-api.chat.deepseekAiDeepSeekV41Flash1017"
+              - "hugging-face-api.chat.inclusionAILing31Flash"
+              - "hugging-face-api.chat.metaModelsMuseSparkOpen816BA42B"
+              - "hugging-face-api.chat.miniMaxAIMiniMaxM31Flash"
+              - "hugging-face-api.chat.moonshotaiKimiK31Pro"
+              - "hugging-face-api.chat.qwenQwen38FlashNextFP8"
+              - "hugging-face-api.chat.reflectionBeam10501BA23B"
+              - "hugging-face-api.chat.thinkingmachinesInkling2Small"
+          - "hugging-face-api.huggingFaceSpaces":
+              - "hugging-face-api.huggingFaceSpaces.rag":
+                  - "hugging-face-api.huggingFaceSpaces.rag.naiveRAGQuestionAnswering"
+                  - "hugging-face-api.huggingFaceSpaces.rag.naiveRAGQuestionAnswering2"
+                  - "hugging-face-api.huggingFaceSpaces.rag.advancedRAGRecommendationSystem"
+                  - "hugging-face-api.huggingFaceSpaces.rag.advancedRAGRecommendationSystem2"
+                  - "hugging-face-api.huggingFaceSpaces.rag.agenticRAGCrewAIDeepResearch"
+                  - "hugging-face-api.huggingFaceSpaces.rag.agenticRAGCrewAIDeepResearch2"
+                  - "hugging-face-api.huggingFaceSpaces.rag.agenticRAGLangGraphDeepResearch"
+                  - "hugging-face-api.huggingFaceSpaces.rag.agenticRAGLangGraphDeepResearch2"
+                  - "hugging-face-api.huggingFaceSpaces.rag.agenticRAGOpenAIAssistantsAPIDeepResearch"
+                  - "hugging-face-api.huggingFaceSpaces.rag.agenticRAGOpenAIAssistantsAPIDeepResearch2"
+              - "hugging-face-api.huggingFaceSpaces.agenticAi":
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.agenticAILangChainToolCalling"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.agenticAILangChainToolCalling2"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.multiAgentAICrewAIDeepResearch"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.multiAgentAICrewAIDeepResearch2"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.multiAgentAILangGraphDeepResearch"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.multiAgentAILangGraphDeepResearch2"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.multiAgentAILangGraphChess"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.multiAgentAILangGraphChess2"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.multiAgentAIAutoGenChess"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.multiAgentAIAutoGenChess2"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.multiAgentAIAutoGenCodeGenerationExecution"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.multiAgentAIAutoGenCodeGenerationExecution2"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.openAIAssistantsAPICodeGenerationExecution"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.openAIAssistantsAPICodeGenerationExecution2"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.gAIAGeneralAIAssistant"
+                  - "hugging-face-api.huggingFaceSpaces.agenticAi.gAIAGeneralAIAssistant2"
+          - "hugging-face-api.imageToText":
+              - "hugging-face-api.imageToText.qwenQwen3VL8BInstruct"
+          - "hugging-face-api.inferenceProviders":
+              - "hugging-face-api.inferenceProviders.cerebras":
+                  - "hugging-face-api.inferenceProviders.cerebras.openaiGptOss120b"
+              - "hugging-face-api.inferenceProviders.fireworksAi":
+                  - "hugging-face-api.inferenceProviders.fireworksAi.openaiGptOss120b"
+              - "hugging-face-api.inferenceProviders.groq":
+                  - "hugging-face-api.inferenceProviders.groq.openaiGptOss20b"
+                  - "hugging-face-api.inferenceProviders.groq.openaiGptOss120b"
+              - "hugging-face-api.inferenceProviders.nebiusAi":
+                  - "hugging-face-api.inferenceProviders.nebiusAi.googleGemma327bIt"
+              - "hugging-face-api.inferenceProviders.novita":
+                  - "hugging-face-api.inferenceProviders.novita.metaLlamaLlama4Maverick17b128eInstructFp8"
+                  - "hugging-face-api.inferenceProviders.novita.metaLlamaLlama4Scout17b16eInstruct"
+                  - "hugging-face-api.inferenceProviders.novita.moonshotaiKimiK2Instruct"
+              - "hugging-face-api.inferenceProviders.togetherAi":
+                  - "hugging-face-api.inferenceProviders.togetherAi.deepseekAiDeepSeekR1"
+                  - "hugging-face-api.inferenceProviders.togetherAi.miniMaxAIMiniMaxM3"
+                  - "hugging-face-api.inferenceProviders.togetherAi.moonshotaiKimiK2Instruct"
+                  - "hugging-face-api.inferenceProviders.togetherAi.openaiGptOss20b"
+                  - "hugging-face-api.inferenceProviders.togetherAi.openaiGptOss120b"
+                  - "hugging-face-api.inferenceProviders.togetherAi.zaiOrgGLM53"
+          - "hugging-face-api.objectDetection":
+              - "hugging-face-api.objectDetection.facebookDetrResnet50"
+          - "hugging-face-api.responses":
+              - "hugging-face-api.responses.openaiGptOss120b"
+          - "hugging-face-api.speechToText":
+              - "hugging-face-api.speechToText.openaiWhisperLargeV3"
+              - "hugging-face-api.speechToText.openaiWhisperLargeV3Turbo"
+          - "hugging-face-api.summarization":
+              - "hugging-face-api.summarization.facebookBartLargeCnn"
+          - "hugging-face-api.textToAudio":
+              - "hugging-face-api.textToAudio.facebookMusicgenSmall"
+              - "hugging-face-api.textToAudio.facebookMusicgenStereoLarge"
+          - "hugging-face-api.textToImage":
+              - "hugging-face-api.textToImage.blackForestLabsFLUX1Dev"
+              - "hugging-face-api.textToImage.blackForestLabsFLUX1Schnell"
+              - "hugging-face-api.textToImage.stabilityaiStableDiffusion35Large"
+              - "hugging-face-api.textToImage.stabilityaiStableDiffusion35LargeTurbo"
+              - "hugging-face-api.textToImage.stabilityaiStableDiffusion35Medium"
+              - "hugging-face-api.textToImage.stabilityaiStableDiffusionXlBase10"
+          - "hugging-face-api.textToSpeech":
+              - "hugging-face-api.textToSpeech.facebookFastspeech2EnLjspeech"
+      - section: "📌 IBM watsonx.ai API"
+        slug: ibm-watsonx-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-844c14d1-298b-419a-8db8-10c53d523d32-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - ibm-watsonx-ai-api
+        contents:
+          - "ibm-watsonx-ai-api.🚀GetStarted":
+              - "ibm-watsonx-ai-api.🚀GetStarted.identityToken"
+              - "ibm-watsonx-ai-api.🚀GetStarted.questionAnsweringIbmGranite4HSmall"
+          - "ibm-watsonx-ai-api.authentication":
+              - "ibm-watsonx-ai-api.authentication.identityToken"
+          - "ibm-watsonx-ai-api.embeddings":
+              - "ibm-watsonx-ai-api.embeddings.ibmGraniteEmbedding278mMultilingual"
+              - "ibm-watsonx-ai-api.embeddings.ibmSlate30mEnglishRtrvrV2"
+              - "ibm-watsonx-ai-api.embeddings.ibmSlate125mEnglishRtrvrV2"
+          - "ibm-watsonx-ai-api.modelGateway":
+              - "ibm-watsonx-ai-api.modelGateway.tenant":
+                  - "ibm-watsonx-ai-api.modelGateway.tenant.tenant"
+              - "ibm-watsonx-ai-api.modelGateway.providers":
+                  - "ibm-watsonx-ai-api.modelGateway.providers.iBMWatsonxAi"
+                  - "ibm-watsonx-ai-api.modelGateway.providers.openAI"
+                  - "ibm-watsonx-ai-api.modelGateway.providers.geminiOpenAICompatible"
+                  - "ibm-watsonx-ai-api.modelGateway.providers.groqOpenAICompatible"
+                  - "ibm-watsonx-ai-api.modelGateway.providers.xAIOpenAICompatible"
+                  - "ibm-watsonx-ai-api.modelGateway.providers.anthropic"
+                  - "ibm-watsonx-ai-api.modelGateway.providers.amazonBedrock"
+                  - "ibm-watsonx-ai-api.modelGateway.providers.cerebras"
+                  - "ibm-watsonx-ai-api.modelGateway.providers.nVIDIAAI"
+                  - "ibm-watsonx-ai-api.modelGateway.providers.providers"
+                  - "ibm-watsonx-ai-api.modelGateway.providers.provider"
+              - "ibm-watsonx-ai-api.modelGateway.models":
+                  - "ibm-watsonx-ai-api.modelGateway.models.ibmWatsonxAi":
+                      - "ibm-watsonx-ai-api.modelGateway.models.ibmWatsonxAi.llama3370bInstruct"
+                  - "ibm-watsonx-ai-api.modelGateway.models.openAi":
+                      - "ibm-watsonx-ai-api.modelGateway.models.openAi.gpt520250807"
+                      - "ibm-watsonx-ai-api.modelGateway.models.openAi.gpt5Mini20250807"
+                      - "ibm-watsonx-ai-api.modelGateway.models.openAi.gpt5Nano20250807"
+                      - "ibm-watsonx-ai-api.modelGateway.models.openAi.o4Mini"
+                      - "ibm-watsonx-ai-api.modelGateway.models.openAi.o3"
+                      - "ibm-watsonx-ai-api.modelGateway.models.openAi.gpt41"
+                      - "ibm-watsonx-ai-api.modelGateway.models.openAi.gpt41Mini"
+                      - "ibm-watsonx-ai-api.modelGateway.models.openAi.gpt41Nano"
+                      - "ibm-watsonx-ai-api.modelGateway.models.openAi.textEmbedding3Large"
+                  - "ibm-watsonx-ai-api.modelGateway.models.geminiOpenAiCompatible":
+                      - "ibm-watsonx-ai-api.modelGateway.models.geminiOpenAiCompatible.gemini25Pro"
+                      - "ibm-watsonx-ai-api.modelGateway.models.geminiOpenAiCompatible.gemini25Flash"
+                      - "ibm-watsonx-ai-api.modelGateway.models.geminiOpenAiCompatible.gemini20Flash"
+                  - "ibm-watsonx-ai-api.modelGateway.models.groqOpenAiCompatible⚡":
+                      - "ibm-watsonx-ai-api.modelGateway.models.groqOpenAiCompatible⚡.llama4Scout17b16eInstruct"
+                  - "ibm-watsonx-ai-api.modelGateway.models.xAiOpenAiCompatible":
+                      - "ibm-watsonx-ai-api.modelGateway.models.xAiOpenAiCompatible.grok4"
+                  - "ibm-watsonx-ai-api.modelGateway.models.anthropic":
+                      - "ibm-watsonx-ai-api.modelGateway.models.anthropic.claudeOpus4"
+                  - "ibm-watsonx-ai-api.modelGateway.models.amazonBedrock":
+                      - "ibm-watsonx-ai-api.modelGateway.models.amazonBedrock.claude4Opus"
+                  - "ibm-watsonx-ai-api.modelGateway.models.cerebras⚡":
+                      - "ibm-watsonx-ai-api.modelGateway.models.cerebras⚡.llama3370b"
+                      - "ibm-watsonx-ai-api.modelGateway.models.cerebras⚡.qwen332b"
+                  - "ibm-watsonx-ai-api.modelGateway.models.nvidiaAi":
+                      - "ibm-watsonx-ai-api.modelGateway.models.nvidiaAi.deepseekR1"
+                  - "ibm-watsonx-ai-api.modelGateway.models.models"
+                  - "ibm-watsonx-ai-api.modelGateway.models.model"
+                  - "ibm-watsonx-ai-api.modelGateway.models.providerModels"
+              - "ibm-watsonx-ai-api.modelGateway.inference":
+                  - "ibm-watsonx-ai-api.modelGateway.inference.chat":
+                      - "ibm-watsonx-ai-api.modelGateway.inference.chat.ibmWatsonxAi":
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.ibmWatsonxAi.llama3370bInstruct"
+                      - "ibm-watsonx-ai-api.modelGateway.inference.chat.openAi":
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.openAi.gpt41"
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.openAi.gpt41Mini"
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.openAi.gpt41Nano"
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.openAi.gpt520250807"
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.openAi.gpt5Mini20250807"
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.openAi.gpt5Nano20250807"
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.openAi.o3"
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.openAi.o4Mini"
+                      - "ibm-watsonx-ai-api.modelGateway.inference.chat.geminiOpenAiCompatible":
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.geminiOpenAiCompatible.gemini20Flash"
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.geminiOpenAiCompatible.gemini25Flash"
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.geminiOpenAiCompatible.gemini25Pro"
+                      - "ibm-watsonx-ai-api.modelGateway.inference.chat.groqOpenAiCompatible⚡":
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.groqOpenAiCompatible⚡.llama4Scout17b16eInstruct"
+                      - "ibm-watsonx-ai-api.modelGateway.inference.chat.xAiOpenAiCompatible":
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.xAiOpenAiCompatible.grok4"
+                      - "ibm-watsonx-ai-api.modelGateway.inference.chat.anthropic":
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.anthropic.claudeOpus4"
+                      - "ibm-watsonx-ai-api.modelGateway.inference.chat.amazonBedrock":
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.amazonBedrock.claude4Opus"
+                      - "ibm-watsonx-ai-api.modelGateway.inference.chat.cerebras⚡":
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.cerebras⚡.llama3370b"
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.cerebras⚡.qwen332b"
+                      - "ibm-watsonx-ai-api.modelGateway.inference.chat.nvidiaAi":
+                          - "ibm-watsonx-ai-api.modelGateway.inference.chat.nvidiaAi.deepseekR1"
+                  - "ibm-watsonx-ai-api.modelGateway.inference.completions":
+                      - "ibm-watsonx-ai-api.modelGateway.inference.completions.llama3370bInstruct"
+                  - "ibm-watsonx-ai-api.modelGateway.inference.embeddings":
+                      - "ibm-watsonx-ai-api.modelGateway.inference.embeddings.textEmbedding3Large"
+          - "ibm-watsonx-ai-api.models":
+              - "ibm-watsonx-ai-api.models.iBMGraniteGuardian38bInput"
+              - "ibm-watsonx-ai-api.models.iBMGraniteGuardian38bOutputAnswerRelevance"
+              - "ibm-watsonx-ai-api.models.iBMGraniteGuardian38bOutputContextRelevance"
+              - "ibm-watsonx-ai-api.models.iBMGraniteGuardian38bOutputGroundedness"
+              - "ibm-watsonx-ai-api.models.ibmGranite4HSmall"
+              - "ibm-watsonx-ai-api.models.metaAILlama3370bInstruct"
+              - "ibm-watsonx-ai-api.models.metaAILlama4Maverick17b128eInstructFp8"
+              - "ibm-watsonx-ai-api.models.mistralAIMistralSmall3124bInstruct2503"
+              - "ibm-watsonx-ai-api.models.mistralLarge2512"
+              - "ibm-watsonx-ai-api.models.openAIGptOss120b"
+      - section: "📌 InclusionAI API (Ant Ling)"
+        slug: inclusionai-api-ant-ling
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-0f90d466-f9da-4776-9324-d1d0622fd4e7-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - inclusionai-api-ant-ling
+        contents:
+          - "inclusionai-api-ant-ling.🚀GetStarted":
+              - "inclusionai-api-ant-ling.🚀GetStarted.chatLing31Flash"
+          - "inclusionai-api-ant-ling.chat":
+              - "inclusionai-api-ant-ling.chat.ling261T"
+              - "inclusionai-api-ant-ling.chat.ling26Flash"
+              - "inclusionai-api-ant-ling.chat.ling30Flash"
+              - "inclusionai-api-ant-ling.chat.ling30FlashVL"
+              - "inclusionai-api-ant-ling.chat.ling31Flash"
+              - "inclusionai-api-ant-ling.chat.ring261T"
+      - section: "📌 Luma AI API"
+        slug: luma-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-5e10a499-9690-470f-9a25-bbf24c6e55bb-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - luma-ai-api
+        contents:
+          - "luma-ai-api.🚀GetStarted":
+              - "luma-ai-api.🚀GetStarted.imageGenerationUni1"
+          - "luma-ai-api.generations":
+              - "luma-ai-api.generations.getGeneration"
+          - "luma-ai-api.image":
+              - "luma-ai-api.image.uni1Max"
+              - "luma-ai-api.image.uni1"
+          - "luma-ai-api.video":
+              - "luma-ai-api.video.ray32"
+      - section: "📌 Meta Model API"
+        slug: meta-model-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-10ea8ac7-0fce-426e-807f-ed7bce74db66-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - meta-model-api
+        contents:
+          - "meta-model-api.🚀GetStarted":
+              - "meta-model-api.🚀GetStarted.chatMuseWonder10"
+          - "meta-model-api.chat":
+              - "meta-model-api.chat.museEmber10"
+              - "meta-model-api.chat.museSpark11"
+              - "meta-model-api.chat.museSpark12"
+              - "meta-model-api.chat.museSpark12Contributor"
+              - "meta-model-api.chat.museSpark13"
+              - "meta-model-api.chat.museSpark13Contributor"
+              - "meta-model-api.chat.museWonder10"
+          - "meta-model-api.messages":
+              - "meta-model-api.messages.museEmber10"
+              - "meta-model-api.messages.museSpark11"
+              - "meta-model-api.messages.museSpark12"
+              - "meta-model-api.messages.museSpark12Contributor"
+              - "meta-model-api.messages.museSpark13"
+              - "meta-model-api.messages.museSpark13Contributor"
+          - "meta-model-api.responses":
+              - "meta-model-api.responses.museEmber10"
+              - "meta-model-api.responses.museImage10"
+              - "meta-model-api.responses.museSpark11"
+              - "meta-model-api.responses.museSpark11GuardrailFalsePositive"
+              - "meta-model-api.responses.museSpark12"
+              - "meta-model-api.responses.museSpark12Contributor"
+              - "meta-model-api.responses.museSpark13"
+              - "meta-model-api.responses.museSpark13Contributor"
+              - "meta-model-api.responses.museWonder10"
+              - "meta-model-api.responses.sam31"
+          - "meta-model-api.speechToText":
+              - "meta-model-api.speechToText.museVoiceTranscribe10"
+      - section: "📌 Microsoft Foundry API (Azure OpenAI)"
+        slug: microsoft-foundry-api-azure-openai
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-00e332ef-3167-4274-a2fa-4086f53756f2-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - microsoft-foundry-api-azure-openai
+        contents:
+          - "microsoft-foundry-api-azure-openai.🚀GetStarted":
+              - "microsoft-foundry-api-azure-openai.🚀GetStarted.responsesDeployment"
+              - "microsoft-foundry-api-azure-openai.🚀GetStarted.messagesClaudeHaiku55"
+          - "microsoft-foundry-api-azure-openai.chat":
+              - "microsoft-foundry-api-azure-openai.chat.chat"
+          - "microsoft-foundry-api-azure-openai.decision":
+              - "microsoft-foundry-api-azure-openai.decision.decision1Choice"
+              - "microsoft-foundry-api-azure-openai.decision.decision1Noul"
+              - "microsoft-foundry-api-azure-openai.decision.decision1Score"
+          - "microsoft-foundry-api-azure-openai.messagesAnthropic":
+              - "microsoft-foundry-api-azure-openai.messagesAnthropic.claudeHaiku55"
+          - "microsoft-foundry-api-azure-openai.models":
+              - "microsoft-foundry-api-azure-openai.models.models"
+          - "microsoft-foundry-api-azure-openai.responses":
+              - "microsoft-foundry-api-azure-openai.responses.textInput"
+      - section: "📌 MiniMax API"
+        slug: minimax-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-da44cdc0-5e2f-443a-831a-bfc7762b9dbb-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - minimax-api
+        contents:
+          - "minimax-api.🚀GetStarted":
+              - "minimax-api.🚀GetStarted.chatMiniMaxM3"
+          - "minimax-api.chat":
+              - "minimax-api.chat.miniMaxM27"
+              - "minimax-api.chat.miniMaxM27Highspeed"
+              - "minimax-api.chat.miniMaxM3"
+              - "minimax-api.chat.miniMaxM31Flash"
+              - "minimax-api.chat.miniMaxM4"
+          - "minimax-api.image":
+              - "minimax-api.image.image01"
+          - "minimax-api.responses":
+              - "minimax-api.responses.miniMaxM3"
+              - "minimax-api.responses.miniMaxM31Flash"
+              - "minimax-api.responses.miniMaxM4"
+          - "minimax-api.speech":
+              - "minimax-api.speech.speech28Hd"
+              - "minimax-api.speech.speech28Turbo"
+          - "minimax-api.video":
+              - "minimax-api.video.miniMaxH3"
+              - "minimax-api.video.miniMaxH3Max"
+              - "minimax-api.video.queryTask"
+      - section: "📌 Mistral AI API"
+        slug: mistral-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-a2821cd2-040a-48d7-86e1-42ee05ba1fb3-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - mistral-ai-api
+        contents:
+          - "mistral-ai-api.🚀GetStarted":
+              - "mistral-ai-api.🚀GetStarted.chatMistralLarge4"
+          - "mistral-ai-api.agents":
+              - "mistral-ai-api.agents.createAgentSimple"
+              - "mistral-ai-api.agents.createAgentWebSearch"
+              - "mistral-ai-api.agents.createAgentCodeInterpreter"
+              - "mistral-ai-api.agents.createAgentImageGeneration"
+              - "mistral-ai-api.agents.createAgentDocumentLibrary"
+              - "mistral-ai-api.agents.createAgentFunctionCalling"
+              - "mistral-ai-api.agents.handoffs"
+              - "mistral-ai-api.agents.updateAgent"
+              - "mistral-ai-api.agents.conversation"
+          - "mistral-ai-api.batch":
+              - "mistral-ai-api.batch.getBatchJobs"
+              - "mistral-ai-api.batch.createBatchJob"
+              - "mistral-ai-api.batch.getBatchJob"
+              - "mistral-ai-api.batch.cancelBatchJob"
+          - "mistral-ai-api.chat":
+              - "mistral-ai-api.chat.codestral2508"
+              - "mistral-ai-api.chat.codestralLatest"
+              - "mistral-ai-api.chat.devstral2512"
+              - "mistral-ai-api.chat.labsLeanstral15"
+              - "mistral-ai-api.chat.ministral3bLatest"
+              - "mistral-ai-api.chat.ministral8bLatest"
+              - "mistral-ai-api.chat.ministral14b2512"
+              - "mistral-ai-api.chat.mistralEmbed"
+              - "mistral-ai-api.chat.mistralLarge4"
+              - "mistral-ai-api.chat.mistralLarge2402"
+              - "mistral-ai-api.chat.mistralLarge2407"
+              - "mistral-ai-api.chat.mistralLargeLatest"
+              - "mistral-ai-api.chat.mistralMedium"
+              - "mistral-ai-api.chat.mistralMedium35"
+              - "mistral-ai-api.chat.mistralMedium2312"
+              - "mistral-ai-api.chat.mistralMediumLatest"
+              - "mistral-ai-api.chat.mistralOcrLatest"
+              - "mistral-ai-api.chat.mistralSmall"
+              - "mistral-ai-api.chat.mistralSmall2312"
+              - "mistral-ai-api.chat.mistralSmall2402"
+              - "mistral-ai-api.chat.mistralSmall2603"
+              - "mistral-ai-api.chat.mistralSmallLatest"
+              - "mistral-ai-api.chat.mistralTiny"
+              - "mistral-ai-api.chat.mistralTiny2312"
+              - "mistral-ai-api.chat.openMistral7b"
+              - "mistral-ai-api.chat.openMistralNemo2407"
+              - "mistral-ai-api.chat.openMixtral8x7b"
+              - "mistral-ai-api.chat.openMixtral8x22b"
+              - "mistral-ai-api.chat.pixtral12b2409"
+              - "mistral-ai-api.chat.voxtralMiniLatest"
+              - "mistral-ai-api.chat.voxtralSmallLatest"
+              - "mistral-ai-api.chat.zaiGlm53"
+              - "mistral-ai-api.chat.zaiGlm54"
+          - "mistral-ai-api.classifiers":
+              - "mistral-ai-api.classifiers.moderations"
+              - "mistral-ai-api.classifiers.moderationsChat"
+          - "mistral-ai-api.embeddings":
+              - "mistral-ai-api.embeddings.codestralEmbed"
+              - "mistral-ai-api.embeddings.mistralEmbed"
+          - "mistral-ai-api.files":
+              - "mistral-ai-api.files.uploadFile"
+              - "mistral-ai-api.files.listFiles"
+              - "mistral-ai-api.files.retrieveFile"
+              - "mistral-ai-api.files.deleteFile"
+              - "mistral-ai-api.files.downloadFile"
+          - "mistral-ai-api.models":
+              - "mistral-ai-api.models.listModels"
+              - "mistral-ai-api.models.retrieveModel"
+              - "mistral-ai-api.models.deleteModel"
+              - "mistral-ai-api.models.updateFineTunedModel"
+              - "mistral-ai-api.models.archiveFineTunedModel"
+              - "mistral-ai-api.models.unarchiveFineTunedModel"
+          - "mistral-ai-api.ocr":
+              - "mistral-ai-api.ocr.mistralOcrLatest"
+      - section: "📌 Moonshot AI API (Kimi)"
+        slug: moonshot-ai-api-kimi
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-4a4fdec6-8ca3-4cf7-b800-6f638592c3c7-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - moonshot-ai-api-kimi
+        contents:
+          - "moonshot-ai-api-kimi.🚀GetStarted":
+              - "moonshot-ai-api-kimi.🚀GetStarted.chatKimiK31Pro"
+          - "moonshot-ai-api-kimi.chat":
+              - "moonshot-ai-api-kimi.chat.kimiK26"
+              - "moonshot-ai-api-kimi.chat.kimiK27Code"
+              - "moonshot-ai-api-kimi.chat.kimiK27CodeHighspeed"
+              - "moonshot-ai-api-kimi.chat.kimiK3"
+              - "moonshot-ai-api-kimi.chat.kimiK31Pro"
+          - "moonshot-ai-api-kimi.models":
+              - "moonshot-ai-api-kimi.models.models"
+          - "moonshot-ai-api-kimi.responses":
+              - "moonshot-ai-api-kimi.responses.kimiK3"
+              - "moonshot-ai-api-kimi.responses.kimiK31Pro"
+      - section: "📌 Nebius AI API"
+        slug: nebius-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-eb0f663d-6a95-4f28-bc22-52a3a7669590-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - nebius-ai-api
+        contents:
+          - "nebius-ai-api.🚀GetStarted":
+              - "nebius-ai-api.🚀GetStarted.chatDeepseekAiDeepSeekV41Flash1017"
+          - "nebius-ai-api.chat":
+              - "nebius-ai-api.chat.deepseekAiDeepSeekV41Flash1017"
+              - "nebius-ai-api.chat.metaLlamaLlama3370BInstruct"
+              - "nebius-ai-api.chat.metaModelsMuseSparkOpen"
+              - "nebius-ai-api.chat.miniMaxAIMiniMaxM3"
+              - "nebius-ai-api.chat.miniMaxAIMiniMaxM31Flash"
+              - "nebius-ai-api.chat.moonshotaiKimiK3"
+              - "nebius-ai-api.chat.moonshotaiKimiK31Pro"
+              - "nebius-ai-api.chat.nvidiaNemotron3Ultra550bA55b"
+              - "nebius-ai-api.chat.nvidiaNemotron35SuperVL"
+              - "nebius-ai-api.chat.nvidiaNVIDIANemotron3Nano30BA3B"
+              - "nebius-ai-api.chat.openaiGptOss120b"
+              - "nebius-ai-api.chat.reflectionBeam"
+              - "nebius-ai-api.chat.thinkingmachinesInkling2Small"
+              - "nebius-ai-api.chat.zaiOrgGLM53"
+              - "nebius-ai-api.chat.zaiOrgGLM54"
+          - "nebius-ai-api.models":
+              - "nebius-ai-api.models.models"
+          - "nebius-ai-api.responses":
+              - "nebius-ai-api.responses.deepseekAiDeepSeekV41Flash1017"
+      - section: "📌 Novita API"
+        slug: novita-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d8d28b27-ae5c-43c5-8594-77f91baa699b-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - novita-api
+        contents:
+          - "novita-api.🚀GetStarted":
+              - "novita-api.🚀GetStarted.chatDeepseekDeepseekV41Flash"
+          - "novita-api.audio":
+              - "novita-api.audio.emily"
+              - "novita-api.audio.james"
+              - "novita-api.audio.olivia"
+              - "novita-api.audio.michael"
+              - "novita-api.audio.sarah"
+              - "novita-api.audio.john"
+              - "novita-api.audio.audio"
+          - "novita-api.chat":
+              - "novita-api.chat.deepseekDeepseekV41Flash"
+              - "novita-api.chat.deepseekDeepseekV41Flash1017"
+              - "novita-api.chat.deepseekDeepseekV3"
+              - "novita-api.chat.metaLlamaLlama318bInstruct"
+              - "novita-api.chat.metaLlamaLlama3370bInstruct"
+              - "novita-api.chat.metaLlamaLlama4Maverick17b128eInstructFp8"
+              - "novita-api.chat.metaLlamaLlama4Scout17b16eInstruct"
+              - "novita-api.chat.minimaxMinimaxM3"
+              - "novita-api.chat.minimaxMinimaxM31Flash"
+              - "novita-api.chat.minimaxaiMinimaxM180k"
+              - "novita-api.chat.moonshotaiKimiK3"
+              - "novita-api.chat.moonshotaiKimiK31Pro"
+              - "novita-api.chat.openaiGptOss120b"
+              - "novita-api.chat.stepfunStep5Preview"
+              - "novita-api.chat.tencentHy4"
+              - "novita-api.chat.tencentHy4Preview"
+              - "novita-api.chat.xiaomimimoMimoV26Flash"
+              - "novita-api.chat.xiaomimimoMimoV26Pro"
+              - "novita-api.chat.zaiOrgGlm53"
+              - "novita-api.chat.zaiOrgGlm53FlashX"
+          - "novita-api.image":
+              - "novita-api.image.image"
+          - "novita-api.models":
+              - "novita-api.models.models"
+          - "novita-api.video":
+              - "novita-api.video.video"
+              - "novita-api.video.video2"
+      - section: "📌 NVIDIA AI API"
+        slug: nvidia-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f88ef52e-e501-4b21-be80-2ded6940fc1f-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - nvidia-ai-api
+        contents:
+          - "nvidia-ai-api.🚀GetStarted":
+              - "nvidia-ai-api.🚀GetStarted.chatNvidiaNemotron3Super120bA12b"
+          - "nvidia-ai-api.chat":
+              - "nvidia-ai-api.chat.deepseekAiDeepseekV41Flash"
+              - "nvidia-ai-api.chat.googleCodegemma7b"
+              - "nvidia-ai-api.chat.googleGemma2b"
+              - "nvidia-ai-api.chat.metaCodellama70b"
+              - "nvidia-ai-api.chat.metaLlama270b"
+              - "nvidia-ai-api.chat.metaLlama3290bVisionInstruct"
+              - "nvidia-ai-api.chat.microsoftPhi35MoeInstruct"
+              - "nvidia-ai-api.chat.minimaxaiMinimaxM31Flash"
+              - "nvidia-ai-api.chat.mistralaiMistralLarge"
+              - "nvidia-ai-api.chat.mistralaiMistralLarge41tA52b"
+              - "nvidia-ai-api.chat.nvMistralaiMistralNemo12bInstruct"
+              - "nvidia-ai-api.chat.nvidiaLlama31NemotronUltra253bV1"
+              - "nvidia-ai-api.chat.nvidiaNemotron3Super120bA12b"
+              - "nvidia-ai-api.chat.nvidiaNemotron3Ultra550bA55b"
+              - "nvidia-ai-api.chat.nvidiaNemotron35BoltE4b"
+              - "nvidia-ai-api.chat.nvidiaNemotron35Lightning30bA3b"
+              - "nvidia-ai-api.chat.nvidiaNemotron4340bInstruct"
+              - "nvidia-ai-api.chat.openaiGptOss20b"
+              - "nvidia-ai-api.chat.stepfunAiStep5Preview"
+          - "nvidia-ai-api.imageGeneration":
+              - "nvidia-ai-api.imageGeneration.stabilityaiSdxlTurbo"
+          - "nvidia-ai-api.videoGeneration":
+              - "nvidia-ai-api.videoGeneration.stabilityaiStableVideoDiffusion"
+      - section: "📌 Ollama API (Localhost & Cloud)"
+        slug: ollama-api-localhost-cloud
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2ea8088c-43df-440a-b6de-4a84ac3fa60c-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - ollama-api-localhost-cloud
+        contents:
+          - "ollama-api-localhost-cloud.🚀GetStarted":
+              - "ollama-api-localhost-cloud.🚀GetStarted.pullPull"
+              - "ollama-api-localhost-cloud.🚀GetStarted.listPulledList"
+              - "ollama-api-localhost-cloud.🚀GetStarted.runRun"
+              - "ollama-api-localhost-cloud.🚀GetStarted.listRunningPs"
+              - "ollama-api-localhost-cloud.🚀GetStarted.generate"
+              - "ollama-api-localhost-cloud.🚀GetStarted.stopStop"
+              - "ollama-api-localhost-cloud.🚀GetStarted.deleteRm"
+          - "ollama-api-localhost-cloud.cloud":
+              - "ollama-api-localhost-cloud.cloud.generate":
+                  - "ollama-api-localhost-cloud.cloud.generate.gptOss20bCloud"
+                  - "ollama-api-localhost-cloud.cloud.generate.gptOss120bCloud"
+                  - "ollama-api-localhost-cloud.cloud.generate.nemotron3UltraCloud"
+              - "ollama-api-localhost-cloud.cloud.webSearch":
+                  - "ollama-api-localhost-cloud.cloud.webSearch.webSearch"
+          - "ollama-api-localhost-cloud.localhost":
+              - "ollama-api-localhost-cloud.localhost.deepseekCoderV2"
+              - "ollama-api-localhost-cloud.localhost.deepseekR115b"
+              - "ollama-api-localhost-cloud.localhost.gemma2"
+              - "ollama-api-localhost-cloud.localhost.llama3"
+              - "ollama-api-localhost-cloud.localhost.llama31"
+              - "ollama-api-localhost-cloud.localhost.llama32"
+              - "ollama-api-localhost-cloud.localhost.llama321b"
+              - "ollama-api-localhost-cloud.localhost.mistral"
+              - "ollama-api-localhost-cloud.localhost.phi35"
+              - "ollama-api-localhost-cloud.localhost.phi3Mini"
+              - "ollama-api-localhost-cloud.localhost.qwen2"
+              - "ollama-api-localhost-cloud.localhost.qwen2515b"
+          - "ollama-api-localhost-cloud.responses":
+              - "ollama-api-localhost-cloud.responses.gptOss120b"
+      - section: "📌 OpenAI API"
+        slug: openai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-b1b59a8b-824a-4af2-8675-661ad26aa745-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - openai-api
+        contents:
+          - "openai-api.🚀GetStartedInference":
+              - "openai-api.🚀GetStartedInference.reasoningModels":
+                  - "openai-api.🚀GetStartedInference.reasoningModels.chatGpt6Luna"
+              - "openai-api.🚀GetStartedInference.gptModels":
+                  - "openai-api.🚀GetStartedInference.gptModels.chatGpt61Sol"
+          - "openai-api.audio":
+              - "openai-api.audio.speech":
+                  - "openai-api.audio.speech.gpt4oMiniTts"
+                  - "openai-api.audio.speech.gpt4oMiniTts20251215"
+                  - "openai-api.audio.speech.tts1"
+                  - "openai-api.audio.speech.tts1HdAlloy"
+                  - "openai-api.audio.speech.tts1HdAsh"
+                  - "openai-api.audio.speech.tts1HdBallad"
+                  - "openai-api.audio.speech.tts1HdCoral"
+                  - "openai-api.audio.speech.tts1HdEcho"
+                  - "openai-api.audio.speech.tts1HdFable"
+                  - "openai-api.audio.speech.tts1HdNova"
+                  - "openai-api.audio.speech.tts1HdOnyx"
+                  - "openai-api.audio.speech.tts1HdSage"
+                  - "openai-api.audio.speech.tts1HdShimmer"
+                  - "openai-api.audio.speech.tts1HdVerse"
+              - "openai-api.audio.transcription":
+                  - "openai-api.audio.transcription.gpt4oMiniTranscribe"
+                  - "openai-api.audio.transcription.gpt4oMiniTranscribe20251215"
+                  - "openai-api.audio.transcription.gpt4oTranscribe"
+                  - "openai-api.audio.transcription.gptTranscribe"
+                  - "openai-api.audio.transcription.whisper1"
+              - "openai-api.audio.translation":
+                  - "openai-api.audio.translation.whisper1"
+          - "openai-api.batch":
+              - "openai-api.batch.createBatch"
+              - "openai-api.batch.getBatches"
+              - "openai-api.batch.getBatch"
+              - "openai-api.batch.cancelBatch"
+          - "openai-api.chat":
+              - "openai-api.chat.reasoningModels":
+                  - "openai-api.chat.reasoningModels.o3"
+              - "openai-api.chat.gptModels":
+                  - "openai-api.chat.gptModels.determinismTest"
+                  - "openai-api.chat.gptModels.gpt41"
+                  - "openai-api.chat.gptModels.gpt41Mini"
+                  - "openai-api.chat.gptModels.gpt4oImg"
+                  - "openai-api.chat.gptModels.gpt4oTxt"
+                  - "openai-api.chat.gptModels.gpt4oMini"
+                  - "openai-api.chat.gptModels.gpt520250807"
+                  - "openai-api.chat.gptModels.gpt5Mini20250807"
+                  - "openai-api.chat.gptModels.gpt5Nano20250807"
+                  - "openai-api.chat.gptModels.gpt51"
+                  - "openai-api.chat.gptModels.gpt52"
+                  - "openai-api.chat.gptModels.gpt54"
+                  - "openai-api.chat.gptModels.gpt54Mini"
+                  - "openai-api.chat.gptModels.gpt54Nano"
+                  - "openai-api.chat.gptModels.gpt55"
+                  - "openai-api.chat.gptModels.gpt56"
+                  - "openai-api.chat.gptModels.gpt56Cyber"
+                  - "openai-api.chat.gptModels.gpt56Luna"
+                  - "openai-api.chat.gptModels.gpt56Sol"
+                  - "openai-api.chat.gptModels.gpt56Terra"
+                  - "openai-api.chat.gptModels.gpt6Astra"
+                  - "openai-api.chat.gptModels.gpt6Luna"
+                  - "openai-api.chat.gptModels.gpt6Sol"
+                  - "openai-api.chat.gptModels.gpt61Sol"
+                  - "openai-api.chat.gptModels.gpt61Terra"
+                  - "openai-api.chat.gptModels.gpt62Astra"
+                  - "openai-api.chat.gptModels.gpt62Sol"
+          - "openai-api.embeddings":
+              - "openai-api.embeddings.textEmbedding3Large"
+              - "openai-api.embeddings.textEmbedding3Small"
+              - "openai-api.embeddings.textEmbeddingAda002"
+          - "openai-api.evals":
+              - "openai-api.evals.createEval"
+              - "openai-api.evals.getEvals"
+              - "openai-api.evals.getEval"
+              - "openai-api.evals.updateEval"
+              - "openai-api.evals.deleteEval"
+              - "openai-api.evals.createFile"
+              - "openai-api.evals.createEvalRun"
+              - "openai-api.evals.cancelEvalRun"
+              - "openai-api.evals.deleteEvalRun"
+          - "openai-api.files":
+              - "openai-api.files.uploadFile"
+              - "openai-api.files.getFiles"
+              - "openai-api.files.getFile"
+              - "openai-api.files.getFileContent"
+              - "openai-api.files.deleteFile"
+          - "openai-api.images":
+              - "openai-api.images.imageGeneration":
+                  - "openai-api.images.imageGeneration.gptImage2"
+                  - "openai-api.images.imageGeneration.gptImage25Flare20260908"
+                  - "openai-api.images.imageGeneration.gptImage25Sunburst20260908"
+                  - "openai-api.images.imageGeneration.gptImage26Flare"
+                  - "openai-api.images.imageGeneration.gptImage26Sunburst"
+          - "openai-api.models":
+              - "openai-api.models.getModel"
+              - "openai-api.models.getModels"
+          - "openai-api.moderations":
+              - "openai-api.moderations.moderations"
+          - "openai-api.responses":
+              - "openai-api.responses.gpt62Astra"
+              - "openai-api.responses.gpt62Sol"
+              - "openai-api.responses.gpt6Astra"
+              - "openai-api.responses.gpt6AstraUltrafast"
+              - "openai-api.responses.gpt61Sol"
+              - "openai-api.responses.gpt6Sol"
+              - "openai-api.responses.gpt6Luna"
+              - "openai-api.responses.gpt56Cyber"
+              - "openai-api.responses.gpt56"
+              - "openai-api.responses.gpt56Sol"
+              - "openai-api.responses.gpt56Terra"
+              - "openai-api.responses.gpt56Luna"
+              - "openai-api.responses.gpt55"
+              - "openai-api.responses.gpt55Pro"
+              - "openai-api.responses.gpt54"
+              - "openai-api.responses.gpt54Mini"
+              - "openai-api.responses.gpt54Nano"
+              - "openai-api.responses.gpt52"
+              - "openai-api.responses.gpt51"
+              - "openai-api.responses.gpt53Codex"
+              - "openai-api.responses.gpt52Codex"
+              - "openai-api.responses.gpt52Pro"
+              - "openai-api.responses.gpt520250807"
+              - "openai-api.responses.gpt5Mini20250807"
+              - "openai-api.responses.gpt5Nano"
+              - "openai-api.responses.o4MiniDeepResearch20250626"
+              - "openai-api.responses.o3DeepResearch"
+              - "openai-api.responses.o3Pro"
+              - "openai-api.responses.gpt4o"
+              - "openai-api.responses.gpt61Terra"
+              - "openai-api.responses.imageInput"
+              - "openai-api.responses.toolsWebSearch"
+              - "openai-api.responses.toolsFileSearchRag"
+              - "openai-api.responses.toolsRemoteMcp"
+              - "openai-api.responses.functions"
+              - "openai-api.responses.reasoning"
+              - "openai-api.responses.streaming"
+              - "openai-api.responses.response"
+              - "openai-api.responses.response2"
+          - "openai-api.vectorStores":
+              - "openai-api.vectorStores.createVectorStore"
+              - "openai-api.vectorStores.listVectorStores"
+              - "openai-api.vectorStores.getVectorStore"
+              - "openai-api.vectorStores.modifyVectorStore"
+              - "openai-api.vectorStores.deleteVectorStore"
+              - "openai-api.vectorStores.createVectorStoreFile"
+              - "openai-api.vectorStores.listVectorStoreFiles"
+              - "openai-api.vectorStores.getVectorStoreFile"
+              - "openai-api.vectorStores.deleteVectorStoreFile"
+              - "openai-api.vectorStores.createVectorStoreFileBatch"
+              - "openai-api.vectorStores.getVectorStoreFileBatch"
+              - "openai-api.vectorStores.listVectorStoreFileBatchFiles"
+      - section: "📌 OpenRouter API"
+        slug: openrouter-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-73666145-7728-4a46-b404-be409317f040-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - openrouter-api
+        contents:
+          - "openrouter-api.🚀GetStarted":
+              - "openrouter-api.🚀GetStarted.chatDeepseekDeepseekV41Flash"
+          - "openrouter-api.amazon":
+              - "openrouter-api.amazon.amazonNova2LiteV1"
+          - "openrouter-api.claude":
+              - "openrouter-api.claude.anthropicClaudeFable52"
+              - "openrouter-api.claude.anthropicClaudeHaiku55"
+              - "openrouter-api.claude.anthropicClaudeOpus41"
+              - "openrouter-api.claude.anthropicClaudeOpus55"
+              - "openrouter-api.claude.anthropicClaudeSonnet55"
+          - "openrouter-api.deepSeek":
+              - "openrouter-api.deepSeek.deepseekDeepseekChat"
+              - "openrouter-api.deepSeek.deepseekDeepseekV41Flash"
+              - "openrouter-api.deepSeek.deepseekDeepseekV41Flash1017"
+          - "openrouter-api.embeddings":
+              - "openrouter-api.embeddings.baaiBgeBaseEnV15"
+              - "openrouter-api.embeddings.baaiBgeLargeEnV15"
+              - "openrouter-api.embeddings.baaiBgeM3"
+              - "openrouter-api.embeddings.googleGeminiEmbedding001"
+              - "openrouter-api.embeddings.intfloatE5BaseV2"
+              - "openrouter-api.embeddings.intfloatE5LargeV2"
+              - "openrouter-api.embeddings.intfloatMultilingualE5Large"
+              - "openrouter-api.embeddings.mistralaiCodestralEmbed2505"
+              - "openrouter-api.embeddings.mistralaiMistralEmbed2312"
+              - "openrouter-api.embeddings.openaiTextEmbedding3Large"
+              - "openrouter-api.embeddings.openaiTextEmbedding3Small"
+              - "openrouter-api.embeddings.openaiTextEmbeddingAda002"
+              - "openrouter-api.embeddings.qwenQwen3Embedding4b"
+              - "openrouter-api.embeddings.qwenQwen3Embedding8b"
+              - "openrouter-api.embeddings.sentenceTransformersAllMinilmL6V2"
+              - "openrouter-api.embeddings.sentenceTransformersAllMinilmL12V2"
+              - "openrouter-api.embeddings.sentenceTransformersAllMpnetBaseV2"
+              - "openrouter-api.embeddings.sentenceTransformersMultiQaMpnetBaseDotV1"
+              - "openrouter-api.embeddings.sentenceTransformersParaphraseMinilmL6V2"
+              - "openrouter-api.embeddings.thenlperGteBase"
+              - "openrouter-api.embeddings.thenlperGteLarge"
+          - "openrouter-api.gemini":
+              - "openrouter-api.gemini.googleGemini38Flash"
+              - "openrouter-api.gemini.googleGemini4Argon"
+              - "openrouter-api.gemini.googleGemini4Carbon"
+              - "openrouter-api.gemini.googleGemini4Hydrogen"
+              - "openrouter-api.gemini.googleGemma227bIt"
+          - "openrouter-api.gpt":
+              - "openrouter-api.gpt.openaiGpt4o"
+              - "openrouter-api.gpt.openaiGpt4oMini"
+              - "openrouter-api.gpt.openaiGpt61Sol"
+              - "openrouter-api.gpt.openaiGptOss20b"
+              - "openrouter-api.gpt.openaiGpt61Terra"
+              - "openrouter-api.gpt.openaiGpt61TerraPro"
+              - "openrouter-api.gpt.openaiGptOss120b"
+          - "openrouter-api.grok":
+              - "openrouter-api.grok.xAiGrok47"
+          - "openrouter-api.llama":
+              - "openrouter-api.llama.metaLlamaLlama321bInstruct"
+              - "openrouter-api.llama.metaLlamaLlama323bInstruct"
+              - "openrouter-api.llama.metaLlamaLlama3370bInstruct"
+          - "openrouter-api.meta":
+              - "openrouter-api.meta.metaMuseSparkOpen"
+              - "openrouter-api.meta.metaMuseWonder"
+          - "openrouter-api.microsoft":
+              - "openrouter-api.microsoft.microsoftMicrosoftDecision1"
+              - "openrouter-api.microsoft.microsoftPhi4"
+          - "openrouter-api.miniMax":
+              - "openrouter-api.miniMax.minimaxMinimaxM3"
+              - "openrouter-api.miniMax.minimaxMinimaxM31Flash"
+          - "openrouter-api.mistral":
+              - "openrouter-api.mistral.mistralaiMistralLarge"
+              - "openrouter-api.mistral.mistralaiMistralLarge40"
+              - "openrouter-api.mistral.mistralaiMistralNemo"
+          - "openrouter-api.moonshot":
+              - "openrouter-api.moonshot.moonshotaiKimiK3"
+              - "openrouter-api.moonshot.moonshotaiKimiK31Pro"
+          - "openrouter-api.nova":
+              - "openrouter-api.nova.amazonNovaLiteV1"
+              - "openrouter-api.nova.amazonNovaMicroV1"
+              - "openrouter-api.nova.amazonNovaProV1"
+          - "openrouter-api.nvidia":
+              - "openrouter-api.nvidia.nvidiaNemotron3Ultra550bA55bFree"
+              - "openrouter-api.nvidia.nvidiaNemotron35SuperVl"
+          - "openrouter-api.qwen":
+              - "openrouter-api.qwen.qwenQwen38Max0902"
+              - "openrouter-api.qwen.qwenQwen2572bInstruct"
+              - "openrouter-api.qwen.qwenQwen25Coder32bInstruct"
+          - "openrouter-api.reflection":
+              - "openrouter-api.reflection.reflectionBeam10501bA23b"
+          - "openrouter-api.responses":
+              - "openrouter-api.responses.anthropicClaudeHaiku55"
+              - "openrouter-api.responses.deepseekDeepseekV41Flash"
+          - "openrouter-api.router":
+              - "openrouter-api.router.openrouterAuto"
+          - "openrouter-api.stepFun":
+              - "openrouter-api.stepFun.stepfunStep5Preview"
+          - "openrouter-api.tencent":
+              - "openrouter-api.tencent.tencentHy4"
+              - "openrouter-api.tencent.tencentHy4Preview"
+          - "openrouter-api.thinkingMachines":
+              - "openrouter-api.thinkingMachines.thinkingmachinesInkling2Small"
+          - "openrouter-api.xiaomi":
+              - "openrouter-api.xiaomi.xiaomiMimoV26Pro"
+          - "openrouter-api.zAi":
+              - "openrouter-api.zAi.zAiGlm46Exacto"
+              - "openrouter-api.zAi.zAiGlm53"
+      - section: "📌 Perplexity AI API"
+        slug: perplexity-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-6da4d34d-dd01-423e-8b1e-588b52cf362a-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - perplexity-ai-api
+        contents:
+          - "perplexity-ai-api.🚀GetStarted":
+              - "perplexity-ai-api.🚀GetStarted.chatSonarPro"
+          - "perplexity-ai-api.chat":
+              - "perplexity-ai-api.chat.sonar"
+              - "perplexity-ai-api.chat.sonarDeepResearch"
+              - "perplexity-ai-api.chat.sonarPro"
+              - "perplexity-ai-api.chat.sonarReasoningProPoweredByDeepSeek"
+          - "perplexity-ai-api.search":
+              - "perplexity-ai-api.search.search"
+      - section: "📌 Reflection AI API"
+        slug: reflection-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d266b82a-2dd5-494b-b93f-bdb5ba55d34d-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - reflection-ai-api
+        contents:
+          - "reflection-ai-api.🚀GetStarted":
+              - "reflection-ai-api.🚀GetStarted.chatBeam10501BA23B"
+          - "reflection-ai-api.chat":
+              - "reflection-ai-api.chat.beam10501BA23B"
+          - "reflection-ai-api.models":
+              - "reflection-ai-api.models.model"
+              - "reflection-ai-api.models.models"
+      - section: "📌 Reka AI API"
+        slug: reka-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-9050ec2e-0f59-4455-991c-32159bc83c54-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - reka-ai-api
+        contents:
+          - "reka-ai-api.🚀GetStarted":
+              - "reka-ai-api.🚀GetStarted.chatRekaEdge2603"
+          - "reka-ai-api.chat":
+              - "reka-ai-api.chat.deepseek41Flash20261017"
+              - "reka-ai-api.chat.rekaEdge2603"
+              - "reka-ai-api.chat.rekaFlash"
+              - "reka-ai-api.chat.rekaFlash3"
+          - "reka-ai-api.models":
+              - "reka-ai-api.models.models"
+      - section: "📌 Replicate API"
+        slug: replicate-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-9667bf7c-7af3-4cb8-bae6-9159d8ba2ce0-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - replicate-api
+        contents:
+          - "replicate-api.🚀GetStarted":
+              - "replicate-api.🚀GetStarted.chatAnthropicClaudeOpus47"
+              - "replicate-api.🚀GetStarted.chatAnthropicClaudeOpus47GetPrediction"
+          - "replicate-api.chat":
+              - "replicate-api.chat.deepseekAiDeepseekV31"
+              - "replicate-api.chat.anthropicClaudeOpus47"
+              - "replicate-api.chat.deepseekAiDeepseekR1"
+              - "replicate-api.chat.deepseekAiDeepseekR1GetPrediction"
+              - "replicate-api.chat.ibmGraniteGranite328bInstruct"
+              - "replicate-api.chat.ibmGraniteGranite328bInstructGetPrediction"
+              - "replicate-api.chat.ibmGraniteGraniteVision322b"
+              - "replicate-api.chat.ibmGraniteGraniteVision322bGetPrediction"
+              - "replicate-api.chat.metaMetaLlama31405bInstruct"
+              - "replicate-api.chat.metaMetaLlama31405bInstructGetPrediction"
+              - "replicate-api.chat.metaMetaLlama370bInstruct"
+              - "replicate-api.chat.metaMetaLlama370bInstructGetPrediction"
+              - "replicate-api.chat.metaMetaLlama38bInstruct"
+              - "replicate-api.chat.metaMetaLlama38bInstructGetPrediction"
+              - "replicate-api.chat.mistralaiMistral7bV01"
+              - "replicate-api.chat.mistralaiMistral7bV01GetPrediction"
+              - "replicate-api.chat.openaiGptOss120b"
+          - "replicate-api.images":
+              - "replicate-api.images.blackForestLabsFlux3Image"
+              - "replicate-api.images.googleNanoBanana21"
+              - "replicate-api.images.blackForestLabsFluxSchnell"
+              - "replicate-api.images.blackForestLabsFluxSchnellGetPrediction"
+      - section: "📌 Runway API"
+        slug: runway-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-8de2253c-d8bb-4881-aec4-fb0d61fd38ab-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - runway-api
+        contents:
+          - "runway-api.🚀GetStarted":
+              - "runway-api.🚀GetStarted.textToVideoGen45"
+          - "runway-api.image":
+              - "runway-api.image.gen4Image"
+          - "runway-api.tasks":
+              - "runway-api.tasks.getTask"
+          - "runway-api.video":
+              - "runway-api.video.gen45"
+              - "runway-api.video.gen45ImageToVideo"
+      - section: "📌 SambaNova API ⚡"
+        slug: sambanova-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-c4d61bf4-1b95-4d6f-8cbb-b37cbf8cb7c6-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - sambanova-api
+        contents:
+          - "sambanova-api.🚀GetStarted":
+              - "sambanova-api.🚀GetStarted.chatMiniMaxM31Flash"
+          - "sambanova-api.chat":
+              - "sambanova-api.chat.gemma431BIt"
+              - "sambanova-api.chat.gptOss120b"
+              - "sambanova-api.chat.miniMaxM31Flash"
+      - section: "📌 SiliconFlow API"
+        slug: siliconflow-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d25bd669-b609-4f45-b74f-f23a044ca23e-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - siliconflow-api
+        contents:
+          - "siliconflow-api.🚀GetStarted":
+              - "siliconflow-api.🚀GetStarted.chatDeepseekAiDeepSeekV4Flash"
+          - "siliconflow-api.chat":
+              - "siliconflow-api.chat.deepseekAiDeepSeekV4Flash"
+              - "siliconflow-api.chat.deepseekAiDeepSeekV4Pro"
+              - "siliconflow-api.chat.miniMaxAIMiniMaxM25"
+              - "siliconflow-api.chat.moonshotaiKimiK26"
+              - "siliconflow-api.chat.openaiGptOss120b"
+              - "siliconflow-api.chat.qwenQwen3635BA3B"
+              - "siliconflow-api.chat.tencentHy3Preview"
+              - "siliconflow-api.chat.zaiOrgGLM51"
+          - "siliconflow-api.embeddings":
+              - "siliconflow-api.embeddings.qwenQwen3Embedding8B"
+          - "siliconflow-api.image":
+              - "siliconflow-api.image.blackForestLabsFLUX2Pro"
+          - "siliconflow-api.models":
+              - "siliconflow-api.models.models"
+          - "siliconflow-api.rerank":
+              - "siliconflow-api.rerank.qwenQwen3Reranker8B"
+          - "siliconflow-api.systemOne":
+              - "siliconflow-api.systemOne.kev4B"
+      - section: "📌 Stability AI API"
+        slug: stability-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2b242a8c-7fb3-4168-8fc9-8594abdd26d3-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - stability-ai-api
+        contents:
+          - "stability-ai-api.🚀GetStarted":
+              - "stability-ai-api.🚀GetStarted.imageGenerationStableDiffusionXl1024V10"
+          - "stability-ai-api.v1":
+              - "stability-ai-api.v1.generation":
+                  - "stability-ai-api.v1.generation.engineId":
+                      - "stability-ai-api.v1.generation.engineId.textToImage":
+                          - "stability-ai-api.v1.generation.engineId.textToImage.stableDiffusionXl1024V10"
+                      - "stability-ai-api.v1.generation.engineId.imageToImage":
+                          - "stability-ai-api.v1.generation.engineId.imageToImage.stableDiffusionXl1024V10"
+              - "stability-ai-api.v1.engines":
+                  - "stability-ai-api.v1.engines.list":
+                      - "stability-ai-api.v1.engines.list.list"
+          - "stability-ai-api.v2Alpha":
+              - "stability-ai-api.v2Alpha.imageToVideo":
+                  - "stability-ai-api.v2Alpha.imageToVideo.result":
+                      - "stability-ai-api.v2Alpha.imageToVideo.result.id":
+                          - "stability-ai-api.v2Alpha.imageToVideo.result.id.imageToVideoResult"
+                  - "stability-ai-api.v2Alpha.imageToVideo.imageToVideo"
+          - "stability-ai-api.v2Beta":
+              - "stability-ai-api.v2Beta.imageToVideo":
+                  - "stability-ai-api.v2Beta.imageToVideo.result":
+                      - "stability-ai-api.v2Beta.imageToVideo.result.id":
+                          - "stability-ai-api.v2Beta.imageToVideo.result.id.imageToVideoResult"
+                  - "stability-ai-api.v2Beta.imageToVideo.imageToVideo"
+              - "stability-ai-api.v2Beta.stableImage":
+                  - "stability-ai-api.v2Beta.stableImage.generate":
+                      - "stability-ai-api.v2Beta.stableImage.generate.core":
+                          - "stability-ai-api.v2Beta.stableImage.generate.core.stableImageCore"
+                      - "stability-ai-api.v2Beta.stableImage.generate.sd3":
+                          - "stability-ai-api.v2Beta.stableImage.generate.sd3.stableDiffusion30"
+                      - "stability-ai-api.v2Beta.stableImage.generate.ultra":
+                          - "stability-ai-api.v2Beta.stableImage.generate.ultra.stableImageUltra"
+      - section: "📌 StepFun API"
+        slug: stepfun-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-e23fb1c9-1cce-490a-b415-ddc2f3c6cfaa-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - stepfun-api
+        contents:
+          - "stepfun-api.🚀GetStarted":
+              - "stepfun-api.🚀GetStarted.chatStep5Preview"
+          - "stepfun-api.chat":
+              - "stepfun-api.chat.step35Flash"
+              - "stepfun-api.chat.step37Flash"
+              - "stepfun-api.chat.step5"
+              - "stepfun-api.chat.step5Preview"
+          - "stepfun-api.models":
+              - "stepfun-api.models.models"
+      - section: "📌 Tencent Hy API (TokenHub)"
+        slug: tencent-hy-api-tokenhub
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-8eef86e2-7d40-45ee-b652-7c2f5840ccb9-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - tencent-hy-api-tokenhub
+        contents:
+          - "tencent-hy-api-tokenhub.🚀GetStarted":
+              - "tencent-hy-api-tokenhub.🚀GetStarted.chatHy4Preview"
+          - "tencent-hy-api-tokenhub.chat":
+              - "tencent-hy-api-tokenhub.chat.deepseekV4Flash202605"
+              - "tencent-hy-api-tokenhub.chat.deepseekV4Pro"
+              - "tencent-hy-api-tokenhub.chat.deepseekV4Pro0813"
+              - "tencent-hy-api-tokenhub.chat.deepseekV4Pro202606"
+              - "tencent-hy-api-tokenhub.chat.deepseekV41Flash"
+              - "tencent-hy-api-tokenhub.chat.deepseekDeepseekFlash"
+              - "tencent-hy-api-tokenhub.chat.deepseekDeepseekV4FlashVisionExp"
+              - "tencent-hy-api-tokenhub.chat.glm52"
+              - "tencent-hy-api-tokenhub.chat.glm53"
+              - "tencent-hy-api-tokenhub.chat.glm53Flash"
+              - "tencent-hy-api-tokenhub.chat.glm53Flashx"
+              - "tencent-hy-api-tokenhub.chat.hy3"
+              - "tencent-hy-api-tokenhub.chat.hy4Preview"
+              - "tencent-hy-api-tokenhub.chat.kimiK26"
+              - "tencent-hy-api-tokenhub.chat.kimiK27Code"
+              - "tencent-hy-api-tokenhub.chat.kimiK27CodeHighspeed"
+              - "tencent-hy-api-tokenhub.chat.kimiK28Preview"
+              - "tencent-hy-api-tokenhub.chat.kimiK3"
+              - "tencent-hy-api-tokenhub.chat.mimoV26Flash"
+              - "tencent-hy-api-tokenhub.chat.mimoV26Pro"
+              - "tencent-hy-api-tokenhub.chat.minimaxM27"
+              - "tencent-hy-api-tokenhub.chat.minimaxM3"
+              - "tencent-hy-api-tokenhub.chat.step5Preview"
+          - "tencent-hy-api-tokenhub.models":
+              - "tencent-hy-api-tokenhub.models.models"
+          - "tencent-hy-api-tokenhub.responses":
+              - "tencent-hy-api-tokenhub.responses.hy4Preview"
+      - section: "📌 Together AI API"
+        slug: together-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-630d3bca-bea6-445a-bb3c-345433dc6b53-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - together-ai-api
+        contents:
+          - "together-ai-api.🚀GetStarted":
+              - "together-ai-api.🚀GetStarted.chatDeepseekAiDeepSeekV41Flash"
+          - "together-ai-api.batch":
+              - "together-ai-api.batch.createBatchJob"
+              - "together-ai-api.batch.listBatchJobs"
+              - "together-ai-api.batch.getBatchJob"
+          - "together-ai-api.chat":
+              - "together-ai-api.chat.deepseekAiDeepSeekV3"
+              - "together-ai-api.chat.deepseekAiDeepSeekV4Pro0813"
+              - "together-ai-api.chat.deepseekAiDeepSeekV41Flash"
+              - "together-ai-api.chat.deepseekAiDeepSeekV41Flash1017"
+              - "together-ai-api.chat.metaModelsMuseSparkOpen816BA42B"
+              - "together-ai-api.chat.miniMaxAIMiniMaxM31Flash"
+              - "together-ai-api.chat.mistralaiMixtral8x22BInstructV01"
+              - "together-ai-api.chat.moonshotaiKimiK3"
+              - "together-ai-api.chat.moonshotaiKimiK31Pro"
+              - "together-ai-api.chat.nvidiaNVIDIANemotron35SuperVL"
+              - "together-ai-api.chat.qwenQwen257BInstructTurbo"
+              - "together-ai-api.chat.qwenQwen38Flash"
+              - "together-ai-api.chat.reflectionBeam10501BA23B"
+              - "together-ai-api.chat.thinkingmachinesInkling2Small"
+              - "together-ai-api.chat.virtueaiVirtueGuardSafety"
+              - "together-ai-api.chat.zaiOrgGLM53"
+          - "together-ai-api.codeInterpreter":
+              - "together-ai-api.codeInterpreter.python"
+          - "together-ai-api.embeddings":
+              - "together-ai-api.embeddings.bAAIBgeBaseEnV15"
+          - "together-ai-api.files":
+              - "together-ai-api.files.uploadFile"
+              - "together-ai-api.files.listFiles"
+              - "together-ai-api.files.getFile"
+              - "together-ai-api.files.getFileContents"
+              - "together-ai-api.files.deleteFile"
+          - "together-ai-api.fineTuning":
+              - "together-ai-api.fineTuning.createJob"
+              - "together-ai-api.fineTuning.listJobs"
+              - "together-ai-api.fineTuning.listJob"
+              - "together-ai-api.fineTuning.listJobEvents"
+              - "together-ai-api.fineTuning.downloadModel"
+              - "together-ai-api.fineTuning.cancelJob"
+          - "together-ai-api.images":
+              - "together-ai-api.images.blackForestLabsFLUX1KontextMax"
+              - "together-ai-api.images.blackForestLabsFLUX1KontextPro"
+              - "together-ai-api.images.blackForestLabsFLUX1Pro"
+              - "together-ai-api.images.blackForestLabsFLUX11Pro"
+              - "together-ai-api.images.blackForestLabsFLUX2Max"
+          - "together-ai-api.models":
+              - "together-ai-api.models.getModels"
+      - section: "📌 TypeSafe AI API"
+        slug: typesafe-ai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f467ab90-936d-4c87-8ef0-77c77bae9050-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - typesafe-ai-api
+        contents:
+          - "typesafe-ai-api.🚀GetStarted":
+              - "typesafe-ai-api.🚀GetStarted.systemOneModelJevLatest"
+          - "typesafe-ai-api.systemOne":
+              - "typesafe-ai-api.systemOne.systemOneModelJevChoice"
+              - "typesafe-ai-api.systemOne.systemOneModelJevNoul"
+              - "typesafe-ai-api.systemOne.systemOneModelJevNoulChoiceScore"
+              - "typesafe-ai-api.systemOne.systemOneModelJevScore"
+              - "typesafe-ai-api.systemOne.systemOneModelJevPreviewNoulChoiceScore"
+      - section: "📌 Upstage API (Solar)"
+        slug: upstage-api-solar
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-15269a49-78b6-49a0-a477-9097aef4eb51-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - upstage-api-solar
+        contents:
+          - "upstage-api-solar.🚀GetStarted":
+              - "upstage-api-solar.🚀GetStarted.chatSolarPro4"
+          - "upstage-api-solar.chat":
+              - "upstage-api-solar.chat.solarMini4"
+              - "upstage-api-solar.chat.solarMini45Preview"
+              - "upstage-api-solar.chat.solarPro4"
+              - "upstage-api-solar.chat.synPro"
+          - "upstage-api-solar.embeddings":
+              - "upstage-api-solar.embeddings.solarEmbedding2Passage"
+              - "upstage-api-solar.embeddings.solarEmbedding2Query"
+          - "upstage-api-solar.responses":
+              - "upstage-api-solar.responses.solarMini4"
+              - "upstage-api-solar.responses.solarPro4"
+          - "upstage-api-solar.systemOne":
+              - "upstage-api-solar.systemOne.solarDecide"
+      - section: "📌 Voyage AI API (MongoDB)"
+        slug: voyage-ai-api-mongodb
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-114a9877-cef2-4075-8c9b-547f3368f5cb-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - voyage-ai-api-mongodb
+        contents:
+          - "voyage-ai-api-mongodb.🚀GetStarted":
+              - "voyage-ai-api-mongodb.🚀GetStarted.embeddingVoyage4"
+          - "voyage-ai-api-mongodb.batch":
+              - "voyage-ai-api-mongodb.batch.createBatch"
+              - "voyage-ai-api-mongodb.batch.listBatches"
+              - "voyage-ai-api-mongodb.batch.retrieveBatch"
+              - "voyage-ai-api-mongodb.batch.cancelBatch"
+          - "voyage-ai-api-mongodb.contextualizedChunkEmbedding":
+              - "voyage-ai-api-mongodb.contextualizedChunkEmbedding.voyageContext3"
+              - "voyage-ai-api-mongodb.contextualizedChunkEmbedding.voyageContext4"
+          - "voyage-ai-api-mongodb.embedding":
+              - "voyage-ai-api-mongodb.embedding.voyage2"
+              - "voyage-ai-api-mongodb.embedding.voyage3Large"
+              - "voyage-ai-api-mongodb.embedding.voyage35"
+              - "voyage-ai-api-mongodb.embedding.voyage35Lite"
+              - "voyage-ai-api-mongodb.embedding.voyage4"
+              - "voyage-ai-api-mongodb.embedding.voyage4Large"
+              - "voyage-ai-api-mongodb.embedding.voyage4Lite"
+              - "voyage-ai-api-mongodb.embedding.voyageCode3"
+              - "voyage-ai-api-mongodb.embedding.voyageCode4"
+              - "voyage-ai-api-mongodb.embedding.voyageFinance2"
+              - "voyage-ai-api-mongodb.embedding.voyageLaw2"
+              - "voyage-ai-api-mongodb.embedding.voyageMultilingual2"
+          - "voyage-ai-api-mongodb.files":
+              - "voyage-ai-api-mongodb.files.uploadFile"
+              - "voyage-ai-api-mongodb.files.listFiles"
+              - "voyage-ai-api-mongodb.files.retrieveFile"
+              - "voyage-ai-api-mongodb.files.deleteFile"
+              - "voyage-ai-api-mongodb.files.retrieveFileContent"
+              - "voyage-ai-api-mongodb.files.bulkDeleteFiles"
+          - "voyage-ai-api-mongodb.multimodalEmbedding":
+              - "voyage-ai-api-mongodb.multimodalEmbedding.voyageMultimodal35"
+          - "voyage-ai-api-mongodb.reranker":
+              - "voyage-ai-api-mongodb.reranker.rerank25"
+              - "voyage-ai-api-mongodb.reranker.rerank25Lite"
+              - "voyage-ai-api-mongodb.reranker.rerank3"
+              - "voyage-ai-api-mongodb.reranker.rerank3Lite"
+      - section: "📌 xAI API"
+        slug: xai-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-43688dec-2308-4c0b-b4b7-0aae9874a2c8-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - xai-api
+        contents:
+          - "xai-api.🚀GetStarted":
+              - "xai-api.🚀GetStarted.chatGrok47"
+          - "xai-api.chat":
+              - "xai-api.chat.grok43"
+              - "xai-api.chat.grok45"
+              - "xai-api.chat.grok46"
+              - "xai-api.chat.grok47"
+              - "xai-api.chat.grok4200309NonReasoning"
+              - "xai-api.chat.grok4200309Reasoning"
+              - "xai-api.chat.grokBuild01"
+          - "xai-api.image":
+              - "xai-api.image.grokImagineImage"
+              - "xai-api.image.grokImagineImage20"
+              - "xai-api.image.grokImagineImageQuality"
+          - "xai-api.responses":
+              - "xai-api.responses.grok43"
+              - "xai-api.responses.grok45"
+              - "xai-api.responses.grok46"
+              - "xai-api.responses.grok47"
+              - "xai-api.responses.grok4200309NonReasoning"
+              - "xai-api.responses.grok4200309Reasoning"
+              - "xai-api.responses.grok420MultiAgent0309"
+              - "xai-api.responses.grokBuild01"
+          - "xai-api.video":
+              - "xai-api.video.grokImagineVideo15"
+              - "xai-api.video.grokImagineVideo15Lite"
+              - "xai-api.video.grokImagineVideo"
+              - "xai-api.video.getVideo"
+          - "xai-api.voice":
+              - "xai-api.voice.ttsAra"
+              - "xai-api.voice.ttsEve"
+              - "xai-api.voice.ttsLeoDe"
+              - "xai-api.voice.ttsRex"
+              - "xai-api.voice.ttsSal"
+      - section: "📌 Xiaomi MiMo API"
+        slug: xiaomi-mimo-api
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d1598745-c36a-4f94-834c-1de43c6705ac-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - xiaomi-mimo-api
+        contents:
+          - "xiaomi-mimo-api.🚀GetStarted":
+              - "xiaomi-mimo-api.🚀GetStarted.chatMimoV26Pro"
+          - "xiaomi-mimo-api.chat":
+              - "xiaomi-mimo-api.chat.mimoV25"
+              - "xiaomi-mimo-api.chat.mimoV25Pro"
+              - "xiaomi-mimo-api.chat.mimoV26Flash"
+              - "xiaomi-mimo-api.chat.mimoV26Pro"
+              - "xiaomi-mimo-api.chat.mimoV26ProUltraspeed"
+      - section: "📌 Z.ai API (GLM)"
+        slug: z-ai-api-glm
+        summary: docs/pages/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-396917f6-2d45-4841-978f-3407ba1a0b26-overview.mdx
+        collapsed: open-by-default
+        referenced-packages:
+          - z-ai-api-glm
+        contents:
+          - "z-ai-api-glm.🚀GetStarted":
+              - "z-ai-api-glm.🚀GetStarted.chatGlm53"
+          - "z-ai-api-glm.chat":
+              - "z-ai-api-glm.chat.glm5"
+              - "z-ai-api-glm.chat.glm51"
+              - "z-ai-api-glm.chat.glm52"
+              - "z-ai-api-glm.chat.glm53"
+              - "z-ai-api-glm.chat.glm53Flash"
+              - "z-ai-api-glm.chat.glm53Flashx"
+              - "z-ai-api-glm.chat.glm53FlashxLegal"
+              - "z-ai-api-glm.chat.glm54"
 
 colors:
   accent-primary:
