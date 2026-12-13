@@ -1,8 +1,10 @@
 """Order the API Reference navigation in fern/docs.yml like the Postman workspace.
 
 Collections (one section each) are sorted A-Z as in the Postman sidebar. Inside each section,
-folders and requests follow their order in the Postman collection. The collection order is read
-from postman.com's public endpoint (no key needed), so this works for public collections only.
+folders and requests follow their order in the Postman collection. Sections start collapsed, and
+the API Reference isn't flattened: Fern renders top-level sections as fixed headings that can't
+collapse. The collection order is read from postman.com's public endpoint (no key needed), so
+this works for public collections only.
 
   python scripts/order_nav.py           rewrite fern/docs.yml in place
   python scripts/order_nav.py --check   exit 1 if fern/docs.yml isn't ordered yet
@@ -196,6 +198,8 @@ def main():
                 continue
             skipping = False
             keep.append(l)
+        keep = [l for l in keep if not l.startswith("        collapsed:")]
+        keep.insert(1, "        collapsed: true")  # collections start collapsed
         sections.append({"title": title, "ns": ns, "uid": uid[1], "keep": keep})
 
     endpoints = spec_endpoints()
@@ -209,7 +213,8 @@ def main():
     for ns in endpoints:
         warnings.append(f"namespace {ns} has no section in docs.yml")
 
-    new = "\n".join(lines[:starts[0]] + out + lines[end:]) + "\n"
+    head = [re.sub(r"^(    flattened:) true$", r"\1 false", l) for l in lines[:starts[0]]]
+    new = "\n".join(head + out + lines[end:]) + "\n"
     for w in warnings:
         print("warning:", w, file=sys.stderr)
     if new == text:
