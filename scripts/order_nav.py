@@ -56,7 +56,7 @@ def proxy_get(path):
             with urllib.request.urlopen(req, timeout=120) as r:
                 return json.loads(r.read())["data"]
         except urllib.error.HTTPError as e:
-            if e.code != 429 or not delay:
+            if (e.code != 429 and e.code < 500) or not delay:
                 sys.exit(f"postman.com read failed ({e.code}) for {path}")
         except (urllib.error.URLError, TimeoutError) as e:
             if not delay:

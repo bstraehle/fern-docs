@@ -19,6 +19,9 @@ jobs:
       - name: Order navigation like Postman
         run: python3 scripts/order_nav.py
 
+      - name: One API per collection, with its own base URLs
+        run: python3 scripts/split_apis.py
+
       - name: Publish Docs
         env:
           FERN_TOKEN: ${{ secrets.FERN_TOKEN }}

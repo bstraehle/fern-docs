@@ -23,6 +23,10 @@ Create beautiful documentation in under 5 minutes using your OpenAPI specificati
 
 The site is generated from the public [Generative AI APIs](https://www.postman.com/ai-engineer/generative-ai-apis/) Postman workspace. `scripts/order_nav.py` orders the API Reference like Postman: collections A-Z, then folders and requests in their collection order. Collections start collapsed (`collapsed: true`, with the API Reference not flattened so its sections can collapse), and folders stay closed until opened (the generated `expand-sidebar.js`, which clicked every folder open, was removed). The publish workflow runs it before `fern generate --docs`; run `python scripts/order_nav.py` locally after Fern updates `fern/docs.yml`, and `--check` to verify. Offline tests: `python -m unittest discover scripts`.
 
+## Base URLs
+
+Fern's Postman import gives every endpoint the first server of the whole workspace (`https://iam.cloud.ibm.com`) instead of its collection's `{{baseUrl}}` ([fern-api/fern#18983](https://github.com/fern-api/fern/issues/18983)). Until that's fixed, the publish workflow runs `scripts/split_apis.py` after `order_nav.py`: it turns each collection into its own API (`fern/apis/<collection>/`) whose environment holds the base URLs its requests use, resolved from the Postman collection variables, and each endpoint picks its URL with `x-fern-server-name`. It rewrites `fern/` in place, so it only runs in CI; to preview, run both scripts in a scratch copy (`git archive HEAD | tar -x -C <dir>`) and `fern docs dev` there.
+
 ## Customer showcase
 
 Get inspired by API documentation built with Fern: [Webflow](https://developers.webflow.com) | [You.com](https://you.com/docs) | [Cohere](https://docs.cohere.com) | [ElevenLabs](https://elevenlabs.io/docs)
