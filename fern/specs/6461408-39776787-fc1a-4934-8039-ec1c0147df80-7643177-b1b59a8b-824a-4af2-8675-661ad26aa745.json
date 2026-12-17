@@ -7,265 +7,7 @@
   },
   "servers": [
     {
-      "url": "https://iam.cloud.ibm.com"
-    },
-    {
-      "url": "https://us-south.ml.cloud.ibm.com"
-    },
-    {
-      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
-    },
-    {
-      "url": "https://bedrock-mantle.us-west-2.api.aws"
-    },
-    {
-      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
-    },
-    {
-      "url": "https://api.example.com"
-    },
-    {
-      "url": "https://api.groq.com/openai/v1"
-    },
-    {
-      "url": "https://generativelanguage.googleapis.com/v1beta"
-    },
-    {
-      "url": "https://aiplatform.googleapis.com"
-    },
-    {
-      "url": "https://us-central1-aiplatform.googleapis.com/v1"
-    },
-    {
-      "url": "https://api.mistral.ai/v1"
-    },
-    {
-      "url": "https://api.cohere.ai/v2"
-    },
-    {
-      "url": "https://api.cohere.ai/v1"
-    },
-    {
-      "url": "https://api.anthropic.com/v1"
-    },
-    {
-      "url": "https://api.stability.ai"
-    },
-    {
-      "url": "https://api.deepgram.com/v1"
-    },
-    {
-      "url": "https://api.together.xyz/v1"
-    },
-    {
-      "url": "https://api.together.ai"
-    },
-    {
-      "url": "https://integrate.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://ai.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/openai"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/inference"
-    },
-    {
-      "url": "https://api.perplexity.ai"
-    },
-    {
-      "url": "https://api.fireworks.ai/inference/v1"
-    },
-    {
-      "url": "https://api.fireworks.ai/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/cerebras/v1"
-    },
-    {
-      "url": "https://router.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-openai-assistants.hf.space"
-    },
-    {
-      "url": "https://bstraehle-gaia.hf.space"
-    },
-    {
-      "url": "https://api-inference.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-advanced-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/fireworks-ai/v1"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/groq/openai/v1"
-    },
-    {
-      "url": "https://bstraehle-agentic-ai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/nebius/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/novita/v3/openai"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/together/v1"
-    },
-    {
       "url": "https://api.openai.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com"
-    },
-    {
-      "url": "http://localhost:11434/api"
-    },
-    {
-      "url": "https://ollama.com/api"
-    },
-    {
-      "url": "https://ollama.com"
-    },
-    {
-      "url": "https://api.x.ai/v1"
-    },
-    {
-      "url": "https://api.deepseek.com/v1"
-    },
-    {
-      "url": "https://api.cerebras.ai/v1"
-    },
-    {
-      "url": "https://api.sambanova.ai/v1"
-    },
-    {
-      "url": "https://api.novita.ai/v3/openai"
-    },
-    {
-      "url": "https://api.novita.ai/v3"
-    },
-    {
-      "url": "https://api.novita.ai/v3beta"
-    },
-    {
-      "url": "https://queue.fal.run/fal-ai"
-    },
-    {
-      "url": "https://queue.fal.run"
-    },
-    {
-      "url": "https://openrouter.ai/api/v1"
-    },
-    {
-      "url": "https://openrouter.ai"
-    },
-    {
-      "url": "https://api.studio.nebius.ai/v1"
-    },
-    {
-      "url": "https://api.edenai.run/v2"
-    },
-    {
-      "url": "https://api.reka.ai/v1"
-    },
-    {
-      "url": "http://localhost:12434/engines/llama.cpp/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
-    },
-    {
-      "url": "https://api.voyageai.com/v1"
-    },
-    {
-      "url": "https://api.meta.ai/v1"
-    },
-    {
-      "url": "https://api.typesafe.ai/v1"
-    },
-    {
-      "url": "https://api.z.ai/api/paas/v4"
-    },
-    {
-      "url": "https://api.xiaomimimo.com/v1"
-    },
-    {
-      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
-    },
-    {
-      "url": "https://api.stepfun.ai/v1"
-    },
-    {
-      "url": "https://api.moonshot.ai/v1"
-    },
-    {
-      "url": "https://api.minimax.io"
-    },
-    {
-      "url": "https://api.bfl.ai/v1"
-    },
-    {
-      "url": "https://api.dev.runwayml.com/v1"
-    },
-    {
-      "url": "https://agents.lumalabs.ai/v1"
-    },
-    {
-      "url": "https://api.assemblyai.com/v2"
-    },
-    {
-      "url": "https://api.cartesia.ai"
-    },
-    {
-      "url": "https://api.ant-ling.com/v1"
-    },
-    {
-      "url": "https://api.reflection.ai/openai/v1"
-    },
-    {
-      "url": "https://api.upstage.ai/v1"
-    },
-    {
-      "url": "https://inference.celeris.ai"
-    },
-    {
-      "url": "https://api.siliconflow.com/v1"
-    },
-    {
-      "url": "https://api.elevenlabs.io/v1"
     }
   ],
   "paths": {
@@ -281,6 +23,12 @@
                   "type": "string"
                 },
                 "example": "Sat, 17 Oct 2026 18:04:55 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
               },
               "Content-Length": {
                 "schema": {
@@ -443,11 +191,10 @@
                               "content": {
                                 "type": "string"
                               },
-                              "refusal": {
-                                "type": "null"
-                              },
+                              "refusal": {},
                               "annotations": {
-                                "type": "array"
+                                "type": "array",
+                                "items": {}
                               }
                             }
                           },
@@ -505,9 +252,7 @@
                     "service_tier": {
                       "type": "string"
                     },
-                    "system_fingerprint": {
-                      "type": "null"
-                    }
+                    "system_fingerprint": {}
                   }
                 },
                 "example": {
@@ -609,8 +354,8 @@
     "/audio/speech": {
       "post": {
         "summary": "gpt-4o-mini-tts",
-        "responses": {},
         "description": "1. Click send and download\n    \n2. Convert file format if needed",
+        "responses": {},
         "requestBody": {
           "content": {
             "application/json": {
@@ -764,18 +509,7 @@
         "x-fern-sdk-group-name": [
           "Batch"
         ]
-      },
-      "parameters": [
-        {
-          "name": "batch",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.id}}"
-        }
-      ]
+      }
     },
     "/batches/{batch}/cancel": {
       "post": {
@@ -785,18 +519,7 @@
         "x-fern-sdk-group-name": [
           "Batch"
         ]
-      },
-      "parameters": [
-        {
-          "name": "batch",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.id}}"
-        }
-      ]
+      }
     },
     "/embeddings": {
       "post": {
@@ -942,9 +665,9 @@
                   {
                     "type": "string_check",
                     "name": "Match output to human label",
-                    "input": "{{sample.output_text}}",
+                    "input": "{{ sample.output_text }}",
                     "operation": "eq",
-                    "reference": "{{item.correct_label}}"
+                    "reference": "{{ item.correct_label }}"
                   }
                 ]
               }
@@ -974,17 +697,6 @@
           "Evals"
         ]
       },
-      "parameters": [
-        {
-          "name": "eval_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.eval_id}}"
-        }
-      ],
       "post": {
         "summary": "Update eval",
         "responses": {},
@@ -1133,7 +845,7 @@
                     },
                     {
                       "role": "user",
-                      "content": "{{item.ticket_text}}"
+                      "content": "{{ item.ticket_text }}"
                     }
                   ],
                   "source": {
@@ -1149,18 +861,7 @@
         "x-fern-sdk-group-name": [
           "Evals"
         ]
-      },
-      "parameters": [
-        {
-          "name": "eval_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.eval_id}}"
-        }
-      ]
+      }
     },
     "/evals/{eval_id}/runs/{run_id}": {
       "post": {
@@ -1170,27 +871,7 @@
         "x-fern-sdk-group-name": [
           "Evals"
         ]
-      },
-      "parameters": [
-        {
-          "name": "eval_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.eval_id}}"
-        },
-        {
-          "name": "run_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.evalrun_id}}"
-        }
-      ]
+      }
     },
     "/files/{file_id}": {
       "get": {
@@ -1201,17 +882,6 @@
           "Files"
         ]
       },
-      "parameters": [
-        {
-          "name": "file_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.id}}"
-        }
-      ],
       "delete": {
         "summary": "Delete file",
         "responses": {},
@@ -1229,18 +899,7 @@
         "x-fern-sdk-group-name": [
           "Files"
         ]
-      },
-      "parameters": [
-        {
-          "name": "file_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.id}}"
-        }
-      ]
+      }
     },
     "/images/generations": {
       "post": {
@@ -1290,18 +949,7 @@
         "x-fern-sdk-group-name": [
           "Models"
         ]
-      },
-      "parameters": [
-        {
-          "name": "model_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "gpt-3.5-turbo-16k-0613"
-        }
-      ]
+      }
     },
     "/models": {
       "get": {
@@ -1342,7 +990,7 @@
     },
     "/responses": {
       "post": {
-        "summary": "gpt-6.2-astra",
+        "summary": "gpt-6.3-astra",
         "responses": {
           "200": {
             "description": "OK",
@@ -1351,13 +999,19 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Thu, 03 Dec 2026 05:17:13 GMT"
+                "example": "Tue, 15 Dec 2026 13:12:14 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
               },
               "Content-Length": {
                 "schema": {
                   "type": "integer"
                 },
-                "example": 2536
+                "example": 2587
               },
               "Connection": {
                 "schema": {
@@ -1369,7 +1023,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "a6401a73bfbeefc9-PDX"
+                "example": "a6a5b2cf88e461c8-PDX"
               },
               "CF-Cache-Status": {
                 "schema": {
@@ -1411,7 +1065,7 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 3195
+                "example": 2320
               },
               "openai-project": {
                 "schema": {
@@ -1465,7 +1119,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "req_2d5826949e0049868ad1f5377018dd76"
+                "example": "req_a22bc7eb86ad4c608cc90c975e20799a"
               },
               "alt-svc": {
                 "schema": {
@@ -1504,11 +1158,9 @@
                     "created_at": {
                       "type": "integer"
                     },
-                    "error": {
-                      "type": "null"
-                    },
+                    "error": {},
                     "frequency_penalty": {
-                      "type": "integer"
+                      "type": "number"
                     },
                     "id": {
                       "type": "string"
@@ -1521,27 +1173,20 @@
                         }
                       }
                     },
-                    "incomplete_details": {
-                      "type": "null"
-                    },
+                    "incomplete_details": {},
                     "input_transformations": {
-                      "type": "array"
+                      "type": "array",
+                      "items": {}
                     },
-                    "instructions": {
-                      "type": "null"
-                    },
+                    "instructions": {},
                     "max_output_tokens": {
                       "type": "integer"
                     },
-                    "max_tool_calls": {
-                      "type": "null"
-                    },
+                    "max_tool_calls": {},
                     "model": {
                       "type": "string"
                     },
-                    "moderation": {
-                      "type": "null"
-                    },
+                    "moderation": {},
                     "object": {
                       "type": "string"
                     },
@@ -1556,10 +1201,12 @@
                               "type": "object",
                               "properties": {
                                 "annotations": {
-                                  "type": "array"
+                                  "type": "array",
+                                  "items": {}
                                 },
                                 "logprobs": {
-                                  "type": "array"
+                                  "type": "array",
+                                  "items": {}
                                 },
                                 "text": {
                                   "type": "string"
@@ -1592,14 +1239,10 @@
                       "type": "boolean"
                     },
                     "presence_penalty": {
-                      "type": "integer"
+                      "type": "number"
                     },
-                    "previous_response_id": {
-                      "type": "null"
-                    },
-                    "prompt_cache_key": {
-                      "type": "null"
-                    },
+                    "previous_response_id": {},
+                    "prompt_cache_key": {},
                     "prompt_cache_retention": {
                       "type": "string"
                     },
@@ -1615,14 +1258,10 @@
                         "mode": {
                           "type": "string"
                         },
-                        "summary": {
-                          "type": "null"
-                        }
+                        "summary": {}
                       }
                     },
-                    "safety_identifier": {
-                      "type": "null"
-                    },
+                    "safety_identifier": {},
                     "service_tier": {
                       "type": "string"
                     },
@@ -1633,7 +1272,7 @@
                       "type": "boolean"
                     },
                     "temperature": {
-                      "type": "integer"
+                      "type": "number"
                     },
                     "text": {
                       "type": "object",
@@ -1704,13 +1343,14 @@
                       }
                     },
                     "tools": {
-                      "type": "array"
+                      "type": "array",
+                      "items": {}
                     },
                     "top_logprobs": {
                       "type": "integer"
                     },
                     "top_p": {
-                      "type": "integer"
+                      "type": "number"
                     },
                     "truncation": {
                       "type": "string"
@@ -1759,11 +1399,10 @@
                         }
                       }
                     },
-                    "user": {
-                      "type": "null"
-                    },
+                    "user": {},
                     "metadata": {
-                      "type": "object"
+                      "type": "object",
+                      "properties": {}
                     }
                   }
                 },
@@ -1775,11 +1414,11 @@
                   "billing": {
                     "payer": "developer"
                   },
-                  "completed_at": 1796275033,
-                  "created_at": 1796275030,
+                  "completed_at": 1797340334,
+                  "created_at": 1797340333,
                   "error": null,
-                  "frequency_penalty": 0,
-                  "id": "resp_08ab11d3660efb14016b10fb55db7c87d0a8381e9506e79fef",
+                  "frequency_penalty": 0.0,
+                  "id": "resp_044c3b447f9b4372016b213cac2e6887d093a39e554b9a6651",
                   "image": {
                     "context_compression": "disabled"
                   },
@@ -1788,7 +1427,7 @@
                   "instructions": null,
                   "max_output_tokens": 4096,
                   "max_tool_calls": null,
-                  "model": "gpt-6.2-astra",
+                  "model": "gpt-6.3-astra",
                   "moderation": null,
                   "object": "response",
                   "output": [
@@ -1797,11 +1436,11 @@
                         {
                           "annotations": [],
                           "logprobs": [],
-                          "text": "A large language model learns patterns in language and uses them to generate text. A reasoning model is typically a large language model trained to spend more computational effort working through problems before answering, especially on tasks that require multiple steps.",
+                          "text": "A large language model (LLM) generates text by predicting the next token based on patterns learned from training data. A reasoning model is typically an LLM specially trained to spend more time working through complex problems before producing an answer, improving performance on tasks like mathematics, logic, and coding.",
                           "type": "output_text"
                         }
                       ],
-                      "id": "msg_08ab11d3660efb14016b10fb57f0bc87d08c2f8b4677b10617",
+                      "id": "msg_044c3b447f9b4372016b213cad42d087d08dcf4e95f36eb425",
                       "phase": "final_answer",
                       "role": "assistant",
                       "status": "completed",
@@ -1809,7 +1448,7 @@
                     }
                   ],
                   "parallel_tool_calls": true,
-                  "presence_penalty": 0,
+                  "presence_penalty": 0.0,
                   "previous_response_id": null,
                   "prompt_cache_key": null,
                   "prompt_cache_retention": "24h",
@@ -1823,7 +1462,7 @@
                   "service_tier": "default",
                   "status": "completed",
                   "store": false,
-                  "temperature": 1,
+                  "temperature": 1.0,
                   "text": {
                     "format": {
                       "type": "text"
@@ -1851,7 +1490,7 @@
                   },
                   "tools": [],
                   "top_logprobs": 0,
-                  "top_p": 1,
+                  "top_p": 1.0,
                   "truncation": "disabled",
                   "usage": {
                     "input_tokens": 24,
@@ -1863,11 +1502,11 @@
                       },
                       "cached_tokens": 0
                     },
-                    "output_tokens": 48,
+                    "output_tokens": 62,
                     "output_tokens_details": {
                       "reasoning_tokens": 0
                     },
-                    "total_tokens": 72
+                    "total_tokens": 86
                   },
                   "user": null,
                   "metadata": {}
@@ -1910,7 +1549,8 @@
                     }
                   },
                   "tools": {
-                    "type": "array"
+                    "type": "array",
+                    "items": {}
                   },
                   "store": {
                     "type": "boolean"
@@ -1921,7 +1561,7 @@
                 }
               },
               "example": {
-                "model": "gpt-6.2-astra",
+                "model": "gpt-6.3-astra",
                 "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
                 "text": {
                   "format": {
@@ -1938,7 +1578,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "gpt62Astra",
+        "x-fern-sdk-method-name": "gpt63Astra",
         "x-fern-sdk-group-name": [
           "Responses"
         ]
@@ -1953,17 +1593,6 @@
           "Responses"
         ]
       },
-      "parameters": [
-        {
-          "name": "temp.id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.id}}"
-        }
-      ],
       "delete": {
         "summary": "Response",
         "responses": {},
@@ -2047,17 +1676,6 @@
           "Vector Stores"
         ]
       },
-      "parameters": [
-        {
-          "name": "vector_store_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.vs_id}}"
-        }
-      ],
       "post": {
         "summary": "Modify vector store",
         "parameters": [
@@ -2148,17 +1766,6 @@
           "Vector Stores"
         ]
       },
-      "parameters": [
-        {
-          "name": "vector_store_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.vs_id}}"
-        }
-      ],
       "get": {
         "summary": "List vector store files",
         "parameters": [
@@ -2197,26 +1804,6 @@
           "Vector Stores"
         ]
       },
-      "parameters": [
-        {
-          "name": "vector_store_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.vs_id}}"
-        },
-        {
-          "name": "file_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.file_id}}"
-        }
-      ],
       "delete": {
         "summary": "Delete vector store file",
         "parameters": [
@@ -2254,21 +1841,9 @@
           "content": {
             "application/json": {
               "schema": {
-                "type": "object",
-                "properties": {
-                  "file_ids": {
-                    "type": "array",
-                    "items": {
-                      "type": "string"
-                    }
-                  }
-                }
+                "type": "string"
               },
-              "example": {
-                "file_ids": [
-                  "{{temp.file_id}}"
-                ]
-              }
+              "example": "{\r\n    \"file_ids\": [{{temp.file_id}}]\r\n}"
             }
           }
         },
@@ -2276,18 +1851,7 @@
         "x-fern-sdk-group-name": [
           "Vector Stores"
         ]
-      },
-      "parameters": [
-        {
-          "name": "vector_store_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.vs_id}}"
-        }
-      ]
+      }
     },
     "/vector_stores/{vector_store_id}/file_batches/{batch_id}": {
       "get": {
@@ -2307,27 +1871,7 @@
         "x-fern-sdk-group-name": [
           "Vector Stores"
         ]
-      },
-      "parameters": [
-        {
-          "name": "vector_store_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.vs_id}}"
-        },
-        {
-          "name": "batch_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.vsfb_id}}"
-        }
-      ]
+      }
     },
     "/vector_stores/{vector_store_id}/file_batches/{batch_id}/files": {
       "get": {
@@ -2347,40 +1891,7 @@
         "x-fern-sdk-group-name": [
           "Vector Stores"
         ]
-      },
-      "parameters": [
-        {
-          "name": "vector_store_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.vs_id}}"
-        },
-        {
-          "name": "batch_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp._vsfb_id}}"
-        }
-      ]
-    }
-  },
-  "components": {
-    "securitySchemes": {
-      "BearerAuth": {
-        "type": "http",
-        "scheme": "bearer"
       }
     }
-  },
-  "security": [
-    {
-      "BearerAuth": []
-    }
-  ]
+  }
 }

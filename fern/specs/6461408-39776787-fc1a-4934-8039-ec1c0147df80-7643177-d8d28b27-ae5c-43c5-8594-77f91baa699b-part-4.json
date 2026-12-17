@@ -7,165 +7,6 @@
   },
   "servers": [
     {
-      "url": "https://iam.cloud.ibm.com"
-    },
-    {
-      "url": "https://us-south.ml.cloud.ibm.com"
-    },
-    {
-      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
-    },
-    {
-      "url": "https://bedrock-mantle.us-west-2.api.aws"
-    },
-    {
-      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
-    },
-    {
-      "url": "https://api.example.com"
-    },
-    {
-      "url": "https://api.groq.com/openai/v1"
-    },
-    {
-      "url": "https://generativelanguage.googleapis.com/v1beta"
-    },
-    {
-      "url": "https://aiplatform.googleapis.com"
-    },
-    {
-      "url": "https://us-central1-aiplatform.googleapis.com/v1"
-    },
-    {
-      "url": "https://api.mistral.ai/v1"
-    },
-    {
-      "url": "https://api.cohere.ai/v2"
-    },
-    {
-      "url": "https://api.cohere.ai/v1"
-    },
-    {
-      "url": "https://api.anthropic.com/v1"
-    },
-    {
-      "url": "https://api.stability.ai"
-    },
-    {
-      "url": "https://api.deepgram.com/v1"
-    },
-    {
-      "url": "https://api.together.xyz/v1"
-    },
-    {
-      "url": "https://api.together.ai"
-    },
-    {
-      "url": "https://integrate.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://ai.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/openai"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/inference"
-    },
-    {
-      "url": "https://api.perplexity.ai"
-    },
-    {
-      "url": "https://api.fireworks.ai/inference/v1"
-    },
-    {
-      "url": "https://api.fireworks.ai/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/cerebras/v1"
-    },
-    {
-      "url": "https://router.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-openai-assistants.hf.space"
-    },
-    {
-      "url": "https://bstraehle-gaia.hf.space"
-    },
-    {
-      "url": "https://api-inference.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-advanced-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/fireworks-ai/v1"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/groq/openai/v1"
-    },
-    {
-      "url": "https://bstraehle-agentic-ai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/nebius/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/novita/v3/openai"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/together/v1"
-    },
-    {
-      "url": "https://api.openai.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com"
-    },
-    {
-      "url": "http://localhost:11434/api"
-    },
-    {
-      "url": "https://ollama.com/api"
-    },
-    {
-      "url": "https://ollama.com"
-    },
-    {
-      "url": "https://api.x.ai/v1"
-    },
-    {
-      "url": "https://api.deepseek.com/v1"
-    },
-    {
-      "url": "https://api.cerebras.ai/v1"
-    },
-    {
-      "url": "https://api.sambanova.ai/v1"
-    },
-    {
       "url": "https://api.novita.ai/v3/openai"
     },
     {
@@ -173,99 +14,6 @@
     },
     {
       "url": "https://api.novita.ai/v3beta"
-    },
-    {
-      "url": "https://queue.fal.run/fal-ai"
-    },
-    {
-      "url": "https://queue.fal.run"
-    },
-    {
-      "url": "https://openrouter.ai/api/v1"
-    },
-    {
-      "url": "https://openrouter.ai"
-    },
-    {
-      "url": "https://api.studio.nebius.ai/v1"
-    },
-    {
-      "url": "https://api.edenai.run/v2"
-    },
-    {
-      "url": "https://api.reka.ai/v1"
-    },
-    {
-      "url": "http://localhost:12434/engines/llama.cpp/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
-    },
-    {
-      "url": "https://api.voyageai.com/v1"
-    },
-    {
-      "url": "https://api.meta.ai/v1"
-    },
-    {
-      "url": "https://api.typesafe.ai/v1"
-    },
-    {
-      "url": "https://api.z.ai/api/paas/v4"
-    },
-    {
-      "url": "https://api.xiaomimimo.com/v1"
-    },
-    {
-      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
-    },
-    {
-      "url": "https://api.stepfun.ai/v1"
-    },
-    {
-      "url": "https://api.moonshot.ai/v1"
-    },
-    {
-      "url": "https://api.minimax.io"
-    },
-    {
-      "url": "https://api.bfl.ai/v1"
-    },
-    {
-      "url": "https://api.dev.runwayml.com/v1"
-    },
-    {
-      "url": "https://agents.lumalabs.ai/v1"
-    },
-    {
-      "url": "https://api.assemblyai.com/v2"
-    },
-    {
-      "url": "https://api.cartesia.ai"
-    },
-    {
-      "url": "https://api.ant-ling.com/v1"
-    },
-    {
-      "url": "https://api.reflection.ai/openai/v1"
-    },
-    {
-      "url": "https://api.upstage.ai/v1"
-    },
-    {
-      "url": "https://inference.celeris.ai"
-    },
-    {
-      "url": "https://api.siliconflow.com/v1"
-    },
-    {
-      "url": "https://api.elevenlabs.io/v1"
     }
   ],
   "paths": {
@@ -326,8 +74,263 @@
     },
     "/chat/completions": {
       "post": {
-        "summary": "deepseek/deepseek_v3",
-        "responses": {},
+        "summary": "deepseek/deepseek-v4.1-flash-1214",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 13:18:17 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1835
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Via": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1.1 Caddy"
+              },
+              "X-Direct-Core-Path": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "direct"
+              },
+              "X-Fusion-Transport": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "embedded"
+              },
+              "X-Ratelimit-Limit-Requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 50
+              },
+              "X-Ratelimit-Limit-Tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 50000000
+              },
+              "X-Ratelimit-Remaining-Requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 49
+              },
+              "X-Ratelimit-Remaining-Tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 50000000
+              },
+              "X-Ratelimit-Reset-Requests": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1s"
+              },
+              "X-Ratelimit-Reset-Tokens": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0s"
+              },
+              "X-Request-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "req_0cba3ac57067593e70501bee87e984a9"
+              },
+              "X-Trace-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "dc07ec563a51c057d246ca56e1bb6dca"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "reasoning_content": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "audio_tokens": {
+                              "type": "integer"
+                            },
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_creation_input_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_read_input_tokens": {
+                              "type": "integer"
+                            },
+                            "text_tokens": {
+                              "type": "integer"
+                            },
+                            "image_tokens": {
+                              "type": "integer"
+                            },
+                            "video_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "audio_tokens": {
+                              "type": "integer"
+                            },
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            },
+                            "accepted_prediction_tokens": {
+                              "type": "integer"
+                            },
+                            "rejected_prediction_tokens": {
+                              "type": "integer"
+                            },
+                            "text_tokens": {
+                              "type": "integer"
+                            },
+                            "image_tokens": {
+                              "type": "integer"
+                            },
+                            "video_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "dc07ec563a51c057d246ca56e1bb6dca",
+                  "object": "chat.completion",
+                  "created": 1797340696,
+                  "model": "deepseek/deepseek-v4.1-flash-1214",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model is a neural network trained to predict the next token in text, so it generates fluent responses mainly by pattern completion. A reasoning model is a variant or system trained to spend extra computation on multi-step deliberation—planning, checking, and revising intermediate steps—before producing a final answer.",
+                        "reasoning_content": "We need answer in two sentences. Need explain difference. Need concise. Large language model predicts next token based on patterns; reasoning model is trained/designed to perform multi-step deliberation, planning, verification, sometimes internal reasoning before final answer. Need two sentences exactly. Mention not mutually exclusive? Two sentences. Ensure difference. Maybe: \"A large language model is a neural network trained to predict the next token in text, so it generates fluent responses by pattern completion. A reasoning model is a variant or system trained to spend extra computation on multi-step deliberation—planning, checking, and revising intermediate steps—before producing an answer, rather than relying mainly on immediate pattern completion.\" That's two sentences. Good."
+                      },
+                      "finish_reason": "stop"
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 48,
+                    "completion_tokens": 205,
+                    "total_tokens": 253,
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "cache_creation_input_tokens": 0,
+                      "cache_read_input_tokens": 0,
+                      "text_tokens": 0,
+                      "image_tokens": 0,
+                      "video_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 142,
+                      "accepted_prediction_tokens": 0,
+                      "rejected_prediction_tokens": 0,
+                      "text_tokens": 0,
+                      "image_tokens": 0,
+                      "video_tokens": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -357,7 +360,7 @@
                 }
               },
               "example": {
-                "model": "deepseek/deepseek_v3",
+                "model": "deepseek/deepseek-v4.1-flash-1214",
                 "messages": [
                   {
                     "role": "user",
@@ -369,24 +372,11 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "deepseekDeepseekV3",
+        "x-fern-sdk-method-name": "deepseekDeepseekV41Flash1214",
         "x-fern-sdk-group-name": [
           "Chat"
         ]
       }
     }
-  },
-  "components": {
-    "securitySchemes": {
-      "BearerAuth": {
-        "type": "http",
-        "scheme": "bearer"
-      }
-    }
-  },
-  "security": [
-    {
-      "BearerAuth": []
-    }
-  ]
+  }
 }

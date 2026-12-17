@@ -1,0 +1,99 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Alibaba Cloud API (Aliyun)",
+    "version": "1.0.0",
+    "description": "### About Alibaba Cloud (Aliyun)\n\n\"Alibaba Cloud is one of the world's largest cloud computing companies, providing scalable, secure, and reliable cloud computing services globally to accelerate digitalization empowered by comprehensive cloud products and solutions.\"\n\nAlibaba Cloud builds its own Qwen models and, through Model Studio, also hosts models from other labs such as DeepSeek and GLM. On the workspace overview it is listed under **Cloud platforms**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Alibaba Cloud Account: [https://account.alibabacloud.com/](https://account.alibabacloud.com/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n    \n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `alibaba_cloud_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:alibaba_cloud_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://modelstudio.console.alibabacloud.com/](https://modelstudio.console.alibabacloud.com/)\n    \n- Models: [https://modelstudio.console.alibabacloud.com/](https://modelstudio.console.alibabacloud.com/)"
+  },
+  "servers": [
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
+    },
+    {
+      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "qwen-vl-ocr",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "type": {
+                                "type": "string"
+                              },
+                              "image_url": {
+                                "type": "object",
+                                "properties": {
+                                  "url": {
+                                    "type": "string"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "qwen-vl-ocr",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": [
+                      {
+                        "type": "image_url",
+                        "image_url": {
+                          "url": "https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20241022/emyrja/dog_and_girl.jpeg"
+                        }
+                      },
+                      {
+                        "type": "text",
+                        "text": "Describe this image in one sentence."
+                      }
+                    ]
+                  }
+                ],
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "qwenVlOcr",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    }
+  }
+}

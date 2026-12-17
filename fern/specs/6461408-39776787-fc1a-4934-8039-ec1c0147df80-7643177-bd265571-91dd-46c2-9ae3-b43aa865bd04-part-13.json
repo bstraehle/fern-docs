@@ -1,0 +1,286 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Cohere API",
+    "version": "1.0.0",
+    "description": "### About\n\n\"Cohere builds powerful models and AI solutions enabling enterprises to automate processes, empower employees, and turn fragmented data into actionable insights.\"\n\nCohere builds its own Command, Embed and Rerank models for enterprise search and RAG. On the workspace overview it is listed under **Model makers**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Cohere Account: [https://cohere.com/](https://cohere.com/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `cohere_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:cohere_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://docs.cohere.com/reference/about](https://docs.cohere.com/reference/about)\n    \n- Models: [https://docs.cohere.com/docs/models](https://docs.cohere.com/docs/models)"
+  },
+  "servers": [
+    {
+      "url": "https://api.cohere.ai/v1"
+    },
+    {
+      "url": "https://api.cohere.ai/v2"
+    }
+  ],
+  "paths": {
+    "/chat": {
+      "post": {
+        "summary": "tiny-aya-global",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "X-Debug-Trace-ID"
+              },
+              "cache-control": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-cache, no-store, no-transform, must-revalidate, private, max-age=0"
+              },
+              "content-type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "expires": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Thu, 01 Jan 1970 00:00:00 GMT"
+              },
+              "num_chars": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1915
+              },
+              "num_tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 59
+              },
+              "pragma": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-cache"
+              },
+              "vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Origin"
+              },
+              "x-accel-expires": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 0
+              },
+              "x-debug-trace-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2428aef48667a3602e21aed53baf786c"
+              },
+              "x-endpoint-monthly-call-limit": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1000
+              },
+              "x-trial-endpoint-call-limit": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 40
+              },
+              "x-trial-endpoint-call-remaining": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 37
+              },
+              "date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:01:18 GMT"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 516
+              },
+              "x-envoy-upstream-service-time": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 372
+              },
+              "server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "envoy"
+              },
+              "Via": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1.1 google"
+              },
+              "Alt-Svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "type": {
+                                "type": "string"
+                              },
+                              "text": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "finish_reason": {
+                      "type": "string"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "billed_units": {
+                          "type": "object",
+                          "properties": {
+                            "input_tokens": {
+                              "type": "integer"
+                            },
+                            "output_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "tokens": {
+                          "type": "object",
+                          "properties": {
+                            "input_tokens": {
+                              "type": "integer"
+                            },
+                            "output_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "cached_tokens": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "f0ce6004-bf2c-4e69-8e61-3db2687fc83b",
+                  "message": {
+                    "role": "assistant",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "A large language model is trained on vast amounts of text data to predict and generate human-like language, while a reasoning model is designed to understand and solve complex problems, often using structured logic and mathematical reasoning."
+                      }
+                    ]
+                  },
+                  "finish_reason": "COMPLETE",
+                  "usage": {
+                    "billed_units": {
+                      "input_tokens": 18,
+                      "output_tokens": 41
+                    },
+                    "tokens": {
+                      "input_tokens": 382,
+                      "output_tokens": 44
+                    },
+                    "cached_tokens": 352
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "tiny-aya-global",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "tinyAyaGlobal",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    }
+  }
+}

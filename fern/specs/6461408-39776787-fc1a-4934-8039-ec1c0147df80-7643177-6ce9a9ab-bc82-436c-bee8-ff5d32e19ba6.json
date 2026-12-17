@@ -7,27 +7,6 @@
   },
   "servers": [
     {
-      "url": "https://iam.cloud.ibm.com"
-    },
-    {
-      "url": "https://us-south.ml.cloud.ibm.com"
-    },
-    {
-      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
-    },
-    {
-      "url": "https://bedrock-mantle.us-west-2.api.aws"
-    },
-    {
-      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
-    },
-    {
-      "url": "https://api.example.com"
-    },
-    {
-      "url": "https://api.groq.com/openai/v1"
-    },
-    {
       "url": "https://generativelanguage.googleapis.com/v1beta"
     },
     {
@@ -37,239 +16,11 @@
       "url": "https://us-central1-aiplatform.googleapis.com/v1"
     },
     {
-      "url": "https://api.mistral.ai/v1"
-    },
-    {
-      "url": "https://api.cohere.ai/v2"
-    },
-    {
-      "url": "https://api.cohere.ai/v1"
-    },
-    {
-      "url": "https://api.anthropic.com/v1"
-    },
-    {
-      "url": "https://api.stability.ai"
-    },
-    {
-      "url": "https://api.deepgram.com/v1"
-    },
-    {
-      "url": "https://api.together.xyz/v1"
-    },
-    {
-      "url": "https://api.together.ai"
-    },
-    {
-      "url": "https://integrate.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://ai.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/openai"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/inference"
-    },
-    {
-      "url": "https://api.perplexity.ai"
-    },
-    {
-      "url": "https://api.fireworks.ai/inference/v1"
-    },
-    {
-      "url": "https://api.fireworks.ai/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/cerebras/v1"
-    },
-    {
-      "url": "https://router.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-openai-assistants.hf.space"
-    },
-    {
-      "url": "https://bstraehle-gaia.hf.space"
-    },
-    {
-      "url": "https://api-inference.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-advanced-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/fireworks-ai/v1"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/groq/openai/v1"
-    },
-    {
-      "url": "https://bstraehle-agentic-ai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/nebius/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/novita/v3/openai"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/together/v1"
-    },
-    {
-      "url": "https://api.openai.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com"
-    },
-    {
-      "url": "http://localhost:11434/api"
-    },
-    {
-      "url": "https://ollama.com/api"
-    },
-    {
-      "url": "https://ollama.com"
-    },
-    {
-      "url": "https://api.x.ai/v1"
-    },
-    {
-      "url": "https://api.deepseek.com/v1"
-    },
-    {
-      "url": "https://api.cerebras.ai/v1"
-    },
-    {
-      "url": "https://api.sambanova.ai/v1"
-    },
-    {
-      "url": "https://api.novita.ai/v3/openai"
-    },
-    {
-      "url": "https://api.novita.ai/v3"
-    },
-    {
-      "url": "https://api.novita.ai/v3beta"
-    },
-    {
-      "url": "https://queue.fal.run/fal-ai"
-    },
-    {
-      "url": "https://queue.fal.run"
-    },
-    {
-      "url": "https://openrouter.ai/api/v1"
-    },
-    {
-      "url": "https://openrouter.ai"
-    },
-    {
-      "url": "https://api.studio.nebius.ai/v1"
-    },
-    {
-      "url": "https://api.edenai.run/v2"
-    },
-    {
-      "url": "https://api.reka.ai/v1"
-    },
-    {
-      "url": "http://localhost:12434/engines/llama.cpp/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
-    },
-    {
-      "url": "https://api.voyageai.com/v1"
-    },
-    {
-      "url": "https://api.meta.ai/v1"
-    },
-    {
-      "url": "https://api.typesafe.ai/v1"
-    },
-    {
-      "url": "https://api.z.ai/api/paas/v4"
-    },
-    {
-      "url": "https://api.xiaomimimo.com/v1"
-    },
-    {
-      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
-    },
-    {
-      "url": "https://api.stepfun.ai/v1"
-    },
-    {
-      "url": "https://api.moonshot.ai/v1"
-    },
-    {
-      "url": "https://api.minimax.io"
-    },
-    {
-      "url": "https://api.bfl.ai/v1"
-    },
-    {
-      "url": "https://api.dev.runwayml.com/v1"
-    },
-    {
-      "url": "https://agents.lumalabs.ai/v1"
-    },
-    {
-      "url": "https://api.assemblyai.com/v2"
-    },
-    {
-      "url": "https://api.cartesia.ai"
-    },
-    {
-      "url": "https://api.ant-ling.com/v1"
-    },
-    {
-      "url": "https://api.reflection.ai/openai/v1"
-    },
-    {
-      "url": "https://api.upstage.ai/v1"
-    },
-    {
-      "url": "https://inference.celeris.ai"
-    },
-    {
-      "url": "https://api.siliconflow.com/v1"
-    },
-    {
-      "url": "https://api.elevenlabs.io/v1"
+      "url": "{temp.uri}"
     }
   ],
   "paths": {
-    "/models/gemini-4-hydrogen/generatecontent": {
+    "/models/gemini-4-hydrogen:generateContent": {
       "post": {
         "summary": "Generate content (gemini-4-hydrogen)",
         "parameters": [
@@ -291,6 +42,12 @@
                   "type": "string"
                 },
                 "example": "standard"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json; charset=UTF-8"
               },
               "Vary": {
                 "schema": {
@@ -564,6 +321,197 @@
         ]
       }
     },
+    "/models/gemini-nano-banana-2.1:generateContent": {
+      "post": {
+        "summary": "gemini-nano-banana-2.1",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "{{vault:google_gemini_api_key}}"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "contents": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "parts": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "text": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "generationConfig": {
+                    "type": "object",
+                    "properties": {
+                      "responseModalities": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "imageConfig": {
+                        "type": "object",
+                        "properties": {
+                          "image_size": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "tools": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "googleSearch": {
+                          "type": "object",
+                          "properties": {}
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "contents": [
+                  {
+                    "role": "user",
+                    "parts": [
+                      {
+                        "text": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text."
+                      }
+                    ]
+                  }
+                ],
+                "generationConfig": {
+                  "responseModalities": [
+                    "IMAGE",
+                    "TEXT"
+                  ],
+                  "imageConfig": {
+                    "image_size": "1K"
+                  }
+                },
+                "tools": [
+                  {
+                    "googleSearch": {}
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "geminiNanoBanana21",
+        "x-fern-sdk-group-name": [
+          "Gemini API"
+        ]
+      }
+    },
+    "/openai/chat/completions": {
+      "post": {
+        "summary": "OpenAI Compatible",
+        "parameters": [
+          {
+            "name": "Authorization",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "Bearer {{vault:google_gemini_api_key}}"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "gemini-3.8-flash",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "openAICompatible",
+        "x-fern-sdk-group-name": [
+          "Gemini API"
+        ]
+      }
+    },
+    "/models": {
+      "get": {
+        "summary": "Models",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "{{vault:google_gemini_api_key}}"
+          }
+        ],
+        "responses": {},
+        "x-fern-sdk-method-name": "models",
+        "x-fern-sdk-group-name": [
+          "Gemini API"
+        ]
+      }
+    },
     "/interactions": {
       "post": {
         "summary": "antigravity-preview-09-2026",
@@ -629,20 +577,9 @@
           "Gemini API",
           "Interactions API"
         ]
-      },
-      "parameters": [
-        {
-          "name": "interaction_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "v1_ChdVZlhTYXN1UkRzV2txdHNQOWFLMnNRURIXVWZYU2FzdVJEc1drcXRzUDlhSzJzUVE"
-        }
-      ]
+      }
     },
-    "/models/gemini-2.5-flash/batchgeneratecontent": {
+    "/models/gemini-2.5-flash:batchGenerateContent": {
       "post": {
         "summary": "Create Batch",
         "parameters": [
@@ -794,18 +731,7 @@
           "Gemini API",
           "Batch API"
         ]
-      },
-      "parameters": [
-        {
-          "name": "temp.batch_name",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.batch_name}}"
-        }
-      ]
+      }
     },
     "/decisions": {
       "post": {
@@ -951,7 +877,7 @@
         ]
       }
     },
-    "/models/gemini-embedding-001/embedcontent": {
+    "/models/gemini-embedding-001:embedContent": {
       "post": {
         "summary": "gemini-embedding-001",
         "parameters": [
@@ -1012,7 +938,7 @@
         ]
       }
     },
-    "/models/gemma-4-26b-a4b-it/generatecontent": {
+    "/models/gemma-4-26b-a4b-it:generateContent": {
       "post": {
         "summary": "gemma-4-26b-a4b-it",
         "parameters": [
@@ -1093,7 +1019,7 @@
         ]
       }
     },
-    "/models/gemma-4-31b-it/generatecontent": {
+    "/models/gemma-4-31b-it:generateContent": {
       "post": {
         "summary": "gemma-4-31b-it",
         "parameters": [
@@ -1174,7 +1100,7 @@
         ]
       }
     },
-    "/models/gemini-4-argon/generatecontent": {
+    "/models/gemini-4-argon:generateContent": {
       "post": {
         "summary": "gemini-4-argon",
         "parameters": [
@@ -1255,7 +1181,7 @@
         ]
       }
     },
-    "/models/gemini-4-carbon/generatecontent": {
+    "/models/gemini-4-carbon:generateContent": {
       "post": {
         "summary": "gemini-4-carbon",
         "parameters": [
@@ -1336,7 +1262,7 @@
         ]
       }
     },
-    "/models/gemini-4-neon/generatecontent": {
+    "/models/gemini-4-neon:generateContent": {
       "post": {
         "summary": "gemini-4-neon",
         "parameters": [
@@ -1417,7 +1343,7 @@
         ]
       }
     },
-    "/models/gemini-3.8-flash/generatecontent": {
+    "/models/gemini-3.8-flash:generateContent": {
       "post": {
         "summary": "determinism-test",
         "parameters": [
@@ -1494,7 +1420,7 @@
         ]
       }
     },
-    "/models/gemini-3.8-flash-lite-tts/generatecontent": {
+    "/models/gemini-3.8-flash-lite-tts:generateContent": {
       "post": {
         "summary": "gemini-3.8-flash-lite-tts",
         "parameters": [
@@ -1597,7 +1523,7 @@
         ]
       }
     },
-    "/models/gemini-3.8-flash-tts/generatecontent": {
+    "/models/gemini-3.8-flash-tts:generateContent": {
       "post": {
         "summary": "gemini-3.8-flash-tts",
         "parameters": [
@@ -1700,7 +1626,7 @@
         ]
       }
     },
-    "/models/gemini-3.7-flash/generatecontent": {
+    "/models/gemini-3.7-flash:generateContent": {
       "post": {
         "summary": "gemini-3.7-flash",
         "parameters": [
@@ -1781,7 +1707,7 @@
         ]
       }
     },
-    "/models/gemini-3.6-flash/generatecontent": {
+    "/models/gemini-3.6-flash:generateContent": {
       "post": {
         "summary": "gemini-3.6-flash",
         "parameters": [
@@ -1862,7 +1788,7 @@
         ]
       }
     },
-    "/models/gemini-3.5-flash/generatecontent": {
+    "/models/gemini-3.5-flash:generateContent": {
       "post": {
         "summary": "gemini-3.5-flash",
         "parameters": [
@@ -1943,7 +1869,7 @@
         ]
       }
     },
-    "/models/gemini-3.5-flash-lite/generatecontent": {
+    "/models/gemini-3.5-flash-lite:generateContent": {
       "post": {
         "summary": "gemini-3.5-flash-lite",
         "parameters": [
@@ -2024,7 +1950,7 @@
         ]
       }
     },
-    "/models/gemini-3.1-flash-image/generatecontent": {
+    "/models/gemini-3.1-flash-image:generateContent": {
       "post": {
         "summary": "gemini-3.1-flash-image",
         "parameters": [
@@ -2091,7 +2017,8 @@
                       "type": "object",
                       "properties": {
                         "googleSearch": {
-                          "type": "object"
+                          "type": "object",
+                          "properties": {}
                         }
                       }
                     }
@@ -2134,7 +2061,7 @@
         ]
       }
     },
-    "/models/gemini-3.1-flash-lite/generatecontent": {
+    "/models/gemini-3.1-flash-lite:generateContent": {
       "post": {
         "summary": "gemini-3.1-flash-lite",
         "parameters": [
@@ -2215,16 +2142,16 @@
         ]
       }
     },
-    "/models/gemini-3.1-pro-preview/generatecontent": {
+    "/models/gemini-3.1-pro-preview:generateContent": {
       "post": {
         "summary": "gemini-3.1-pro-preview",
         "parameters": [
           {
             "name": "key",
             "in": "query",
-            "required": false,
-            "deprecated": false,
-            "schema": {},
+            "schema": {
+              "type": "string"
+            },
             "example": "{{vault:google_gemini_api_key}}"
           }
         ],
@@ -2296,9 +2223,9 @@
         ]
       }
     },
-    "/models/gemini-nano-banana-2.1/generatecontent": {
+    "/models/gemini-3-flash-preview:generateContent": {
       "post": {
-        "summary": "gemini-nano-banana-2.1",
+        "summary": "gemini-3-flash-preview",
         "parameters": [
           {
             "name": "key",
@@ -2306,116 +2233,6 @@
             "schema": {
               "type": "string"
             },
-            "example": "{{vault:google_gemini_api_key}}"
-          }
-        ],
-        "responses": {},
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "type": "object",
-                "properties": {
-                  "contents": {
-                    "type": "array",
-                    "items": {
-                      "type": "object",
-                      "properties": {
-                        "role": {
-                          "type": "string"
-                        },
-                        "parts": {
-                          "type": "array",
-                          "items": {
-                            "type": "object",
-                            "properties": {
-                              "text": {
-                                "type": "string"
-                              }
-                            }
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "generationConfig": {
-                    "type": "object",
-                    "properties": {
-                      "responseModalities": {
-                        "type": "array",
-                        "items": {
-                          "type": "string"
-                        }
-                      },
-                      "imageConfig": {
-                        "type": "object",
-                        "properties": {
-                          "image_size": {
-                            "type": "string"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "tools": {
-                    "type": "array",
-                    "items": {
-                      "type": "object",
-                      "properties": {
-                        "googleSearch": {
-                          "type": "object"
-                        }
-                      }
-                    }
-                  }
-                }
-              },
-              "example": {
-                "contents": [
-                  {
-                    "role": "user",
-                    "parts": [
-                      {
-                        "text": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text."
-                      }
-                    ]
-                  }
-                ],
-                "generationConfig": {
-                  "responseModalities": [
-                    "IMAGE",
-                    "TEXT"
-                  ],
-                  "imageConfig": {
-                    "image_size": "1K"
-                  }
-                },
-                "tools": [
-                  {
-                    "googleSearch": {}
-                  }
-                ]
-              }
-            }
-          }
-        },
-        "x-fern-sdk-method-name": "geminiNanoBanana21",
-        "x-fern-sdk-group-name": [
-          "Gemini API",
-          "gemini-3.1"
-        ]
-      }
-    },
-    "/models/gemini-3-flash-preview/generatecontent": {
-      "post": {
-        "summary": "gemini-3-flash-preview",
-        "parameters": [
-          {
-            "name": "key",
-            "in": "query",
-            "required": false,
-            "deprecated": false,
-            "schema": {},
             "example": "{{vault:google_gemini_api_key}}"
           }
         ],
@@ -2487,7 +2304,7 @@
         ]
       }
     },
-    "/models/gemini-3-pro-image/generatecontent": {
+    "/models/gemini-3-pro-image:generateContent": {
       "post": {
         "summary": "gemini-3-pro-image",
         "parameters": [
@@ -2554,7 +2371,8 @@
                       "type": "object",
                       "properties": {
                         "googleSearch": {
-                          "type": "object"
+                          "type": "object",
+                          "properties": {}
                         }
                       }
                     }
@@ -2597,7 +2415,7 @@
         ]
       }
     },
-    "/models/gemini-2.5-flash/generatecontent": {
+    "/models/gemini-2.5-flash:generateContent": {
       "post": {
         "summary": "gemini-2.5-flash",
         "parameters": [
@@ -2678,7 +2496,7 @@
         ]
       }
     },
-    "/models/gemini-2.5-flash-image/generatecontent": {
+    "/models/gemini-2.5-flash-image:generateContent": {
       "post": {
         "summary": "gemini-2.5-flash-image",
         "parameters": [
@@ -2771,7 +2589,7 @@
         ]
       }
     },
-    "/models/gemini-2.5-flash-lite/generatecontent": {
+    "/models/gemini-2.5-flash-lite:generateContent": {
       "post": {
         "summary": "gemini-2.5-flash-lite",
         "parameters": [
@@ -2852,7 +2670,7 @@
         ]
       }
     },
-    "/models/gemini-2.5-pro/generatecontent": {
+    "/models/gemini-2.5-pro:generateContent": {
       "post": {
         "summary": "gemini-2.5-pro",
         "parameters": [
@@ -2933,7 +2751,7 @@
         ]
       }
     },
-    "/models/gemini-robotics-er-2-preview/generatecontent": {
+    "/models/gemini-robotics-er-2-preview:generateContent": {
       "post": {
         "summary": "gemini-robotics-er-2-preview",
         "parameters": [
@@ -3010,7 +2828,7 @@
         ]
       }
     },
-    "/models/lyria-3.5/generatecontent": {
+    "/models/lyria-3.5:generateContent": {
       "post": {
         "summary": "lyria-3.5",
         "parameters": [
@@ -3076,16 +2894,16 @@
         ]
       }
     },
-    "/models/veo-3.0-fast-generate-001/predictlongrunning": {
+    "/models/veo-3.0-fast-generate-001:predictLongRunning": {
       "post": {
         "summary": "veo-3.0-fast-generate-001",
         "parameters": [
           {
             "name": "x-goog-api-key",
             "in": "header",
-            "required": false,
-            "deprecated": false,
-            "schema": {},
+            "schema": {
+              "type": "string"
+            },
             "example": "{{vault:google_gemini_api_key}}"
           }
         ],
@@ -3126,6 +2944,27 @@
         ]
       }
     },
+    "/{temp.name}": {
+      "get": {
+        "summary": "veo-3.0-fast-generate-001 - Get operation",
+        "parameters": [
+          {
+            "name": "x-goog-api-key",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "{{vault:google_gemini_api_key}}"
+          }
+        ],
+        "responses": {},
+        "x-fern-sdk-method-name": "veo30FastGenerate001GetOperation",
+        "x-fern-sdk-group-name": [
+          "Gemini API",
+          "veo-3"
+        ]
+      }
+    },
     "/": {
       "get": {
         "summary": "veo-3.0-fast-generate-001 - Download video",
@@ -3133,9 +2972,9 @@
           {
             "name": "x-goog-api-key",
             "in": "header",
-            "required": false,
-            "deprecated": false,
-            "schema": {},
+            "schema": {
+              "type": "string"
+            },
             "example": "{{vault:google_gemini_api_key}}"
           }
         ],
@@ -3147,88 +2986,7 @@
         ]
       }
     },
-    "/openai/chat/completions": {
-      "post": {
-        "summary": "OpenAI Compatible",
-        "parameters": [
-          {
-            "name": "Authorization",
-            "in": "header",
-            "schema": {
-              "type": "string"
-            },
-            "example": "Bearer {{vault:google_gemini_api_key}}"
-          }
-        ],
-        "responses": {},
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "type": "object",
-                "properties": {
-                  "model": {
-                    "type": "string"
-                  },
-                  "messages": {
-                    "type": "array",
-                    "items": {
-                      "type": "object",
-                      "properties": {
-                        "role": {
-                          "type": "string"
-                        },
-                        "content": {
-                          "type": "string"
-                        }
-                      }
-                    }
-                  },
-                  "max_tokens": {
-                    "type": "integer"
-                  }
-                }
-              },
-              "example": {
-                "model": "gemini-3.8-flash",
-                "messages": [
-                  {
-                    "role": "user",
-                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
-                  }
-                ],
-                "max_tokens": 4096
-              }
-            }
-          }
-        },
-        "x-fern-sdk-method-name": "openAICompatible",
-        "x-fern-sdk-group-name": [
-          "Gemini API"
-        ]
-      }
-    },
-    "/models": {
-      "get": {
-        "summary": "Models",
-        "parameters": [
-          {
-            "name": "key",
-            "in": "query",
-            "schema": {
-              "type": "string"
-            },
-            "example": "{{vault:google_gemini_api_key}}"
-          }
-        ],
-        "responses": {},
-        "x-fern-sdk-method-name": "models",
-        "x-fern-sdk-group-name": [
-          "Gemini API"
-        ]
-      }
-    },
-    "/v1/projects/{projectId}/locations/global/publishers/anthropic/models/claude-haiku-5-5/rawpredict": {
+    "/v1/projects/{projectId}/locations/global/publishers/anthropic/models/claude-haiku-5-5:rawPredict": {
       "post": {
         "summary": "claude-haiku-5-5",
         "responses": {},
@@ -3278,20 +3036,9 @@
           "Vertex AI API",
           "Anthropic"
         ]
-      },
-      "parameters": [
-        {
-          "name": "projectId",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": ""
-        }
-      ]
+      }
     },
-    "/v1/projects/{projectId}/locations/global/publishers/anthropic/models/claude-opus-5-5/rawpredict": {
+    "/v1/projects/{projectId}/locations/global/publishers/anthropic/models/claude-opus-5-5:rawPredict": {
       "post": {
         "summary": "claude-opus-5-5",
         "responses": {},
@@ -3341,18 +3088,7 @@
           "Vertex AI API",
           "Anthropic"
         ]
-      },
-      "parameters": [
-        {
-          "name": "projectId",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": ""
-        }
-      ]
+      }
     },
     "/v1/projects/{projectId}/locations/global/endpoints/openapi/chat/completions": {
       "post": {
@@ -3404,20 +3140,9 @@
           "Vertex AI API",
           "DeepSeek"
         ]
-      },
-      "parameters": [
-        {
-          "name": "projectId",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": ""
-        }
-      ]
+      }
     },
-    "/v1/projects/{projectId}/locations/global/publishers/google/models/gemini-3.8-flash/generatecontent": {
+    "/v1/projects/{projectId}/locations/global/publishers/google/models/gemini-3.8-flash:generateContent": {
       "post": {
         "summary": "gemini-3.8-flash",
         "responses": {},
@@ -3482,20 +3207,9 @@
           "Vertex AI API",
           "Google"
         ]
-      },
-      "parameters": [
-        {
-          "name": "projectId",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": ""
-        }
-      ]
+      }
     },
-    "/v1/projects/{projectId}/locations/global/publishers/google/models/gemini-4-argon/generatecontent": {
+    "/v1/projects/{projectId}/locations/global/publishers/google/models/gemini-4-argon:generateContent": {
       "post": {
         "summary": "gemini-4-argon",
         "responses": {},
@@ -3560,20 +3274,9 @@
           "Vertex AI API",
           "Google"
         ]
-      },
-      "parameters": [
-        {
-          "name": "projectId",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": ""
-        }
-      ]
+      }
     },
-    "/projects/{projectId}/locations/{locationId}/publishers/google/models/gemini-embedding-2/embedcontent": {
+    "/projects/{projectId}/locations/{locationId}/publishers/google/models/gemini-embedding-2:embedContent": {
       "post": {
         "summary": "gemini-embedding-2",
         "responses": {},
@@ -3618,29 +3321,9 @@
           "Vertex AI API",
           "Google"
         ]
-      },
-      "parameters": [
-        {
-          "name": "projectId",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": ""
-        },
-        {
-          "name": "locationId",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "us-central1"
-        }
-      ]
+      }
     },
-    "/projects/{projectId}/locations/{locationId}/publishers/google/models/veo-3.1-generate-001/predictlongrunning": {
+    "/projects/{projectId}/locations/{locationId}/publishers/google/models/veo-3.1-generate-001:predictLongRunning": {
       "post": {
         "summary": "veo-3.1-generate-001",
         "responses": {},
@@ -3693,29 +3376,9 @@
           "Vertex AI API",
           "Google"
         ]
-      },
-      "parameters": [
-        {
-          "name": "projectId",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": ""
-        },
-        {
-          "name": "locationId",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "us-central1"
-        }
-      ]
+      }
     },
-    "/projects/{projectId}/locations/{locationId}/publishers/google/models/veo-3.1-generate-001/fetchpredictoperation": {
+    "/projects/{projectId}/locations/{locationId}/publishers/google/models/veo-3.1-generate-001:fetchPredictOperation": {
       "post": {
         "summary": "veo-3.1-generate-001 (operation)",
         "responses": {},
@@ -3741,27 +3404,7 @@
           "Vertex AI API",
           "Google"
         ]
-      },
-      "parameters": [
-        {
-          "name": "projectId",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": ""
-        },
-        {
-          "name": "locationId",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "us-central1"
-        }
-      ]
+      }
     },
     "/v1/projects/{projectId}/locations/global/endpoints/openapi/responses": {
       "post": {
@@ -3797,31 +3440,7 @@
           "Vertex AI API",
           "xAI"
         ]
-      },
-      "parameters": [
-        {
-          "name": "projectId",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": ""
-        }
-      ]
-    }
-  },
-  "components": {
-    "securitySchemes": {
-      "BearerAuth": {
-        "type": "http",
-        "scheme": "bearer"
       }
     }
-  },
-  "security": [
-    {
-      "BearerAuth": []
-    }
-  ]
+  }
 }

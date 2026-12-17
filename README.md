@@ -19,6 +19,10 @@ Create beautiful documentation in under 5 minutes using your OpenAPI specificati
 
 </div>
 
+## Sync from Postman
+
+Fern's own Postman import stopped updating this site once the repo was connected, so `scripts/sync_postman.py` does that job: it reads the public [Generative AI APIs](https://www.postman.com/ai-engineer/generative-ai-apis/) collections and rewrites `fern/specs`, the overview pages, `generators.yml` and the API Reference sections of `docs.yml` in the format Fern's import used (one OpenAPI operation per request). The `sync-postman` workflow runs it daily at 20:00 UTC (or on demand), commits only when a collection changed, and then publishes; every publish counts against Fern's monthly page generations. Locally: `python scripts/sync_postman.py && python scripts/order_nav.py`.
+
 ## Navigation order
 
 The site is generated from the public [Generative AI APIs](https://www.postman.com/ai-engineer/generative-ai-apis/) Postman workspace. `scripts/order_nav.py` orders the API Reference like Postman: collections A-Z, then folders and requests in their collection order. Collections start collapsed (`collapsed: true`, with the API Reference not flattened so its sections can collapse), and folders stay closed until opened (the generated `expand-sidebar.js`, which clicked every folder open, was removed). The publish workflow runs it before `fern generate --docs`; run `python scripts/order_nav.py` locally after Fern updates `fern/docs.yml`, and `--check` to verify. Offline tests: `python -m unittest discover scripts`.

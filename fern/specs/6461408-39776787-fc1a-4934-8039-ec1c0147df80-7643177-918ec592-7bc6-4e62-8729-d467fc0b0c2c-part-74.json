@@ -1,0 +1,73 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 DeepInfra API",
+    "version": "1.0.0",
+    "description": "### About Deep Infra\n\n\"DeepInfra offers cost-effective, scalable, easy-to-deploy, and production-ready machine-learning models and infrastructures for deep-learning models.\"\n\nDeepInfra runs a large catalog of open models from other labs, such as DeepSeek, Qwen, Llama and Nemotron, through OpenAI-compatible Chat and Responses APIs. On the workspace overview it is listed under **Inference hosts**.\n\n### Prerequisites\n\n- Postman Account\n    \n- DeepInfra Account: [https://deepinfra.com/](https://deepinfra.com/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `deepinfra_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:deepinfra_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://deepinfra.com/docs](https://deepinfra.com/docs)\n    \n- Models: [https://deepinfra.com/models](https://deepinfra.com/models)"
+  },
+  "servers": [
+    {
+      "url": "https://api.deepinfra.com/v1/openai"
+    },
+    {
+      "url": "https://api.deepinfra.com/v1/inference"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  },
+                  "stream": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "example": {
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "model": "XiaomiMiMo/MiMo-V2.6-Pro",
+                "max_tokens": 4096,
+                "stream": false
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "xiaomiMiMoMiMoV26Pro",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    }
+  }
+}

@@ -7,265 +7,7 @@
   },
   "servers": [
     {
-      "url": "https://iam.cloud.ibm.com"
-    },
-    {
-      "url": "https://us-south.ml.cloud.ibm.com"
-    },
-    {
-      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
-    },
-    {
-      "url": "https://bedrock-mantle.us-west-2.api.aws"
-    },
-    {
-      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
-    },
-    {
-      "url": "https://api.example.com"
-    },
-    {
-      "url": "https://api.groq.com/openai/v1"
-    },
-    {
-      "url": "https://generativelanguage.googleapis.com/v1beta"
-    },
-    {
-      "url": "https://aiplatform.googleapis.com"
-    },
-    {
-      "url": "https://us-central1-aiplatform.googleapis.com/v1"
-    },
-    {
       "url": "https://api.mistral.ai/v1"
-    },
-    {
-      "url": "https://api.cohere.ai/v2"
-    },
-    {
-      "url": "https://api.cohere.ai/v1"
-    },
-    {
-      "url": "https://api.anthropic.com/v1"
-    },
-    {
-      "url": "https://api.stability.ai"
-    },
-    {
-      "url": "https://api.deepgram.com/v1"
-    },
-    {
-      "url": "https://api.together.xyz/v1"
-    },
-    {
-      "url": "https://api.together.ai"
-    },
-    {
-      "url": "https://integrate.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://ai.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/openai"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/inference"
-    },
-    {
-      "url": "https://api.perplexity.ai"
-    },
-    {
-      "url": "https://api.fireworks.ai/inference/v1"
-    },
-    {
-      "url": "https://api.fireworks.ai/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/cerebras/v1"
-    },
-    {
-      "url": "https://router.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-openai-assistants.hf.space"
-    },
-    {
-      "url": "https://bstraehle-gaia.hf.space"
-    },
-    {
-      "url": "https://api-inference.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-advanced-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/fireworks-ai/v1"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/groq/openai/v1"
-    },
-    {
-      "url": "https://bstraehle-agentic-ai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/nebius/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/novita/v3/openai"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/together/v1"
-    },
-    {
-      "url": "https://api.openai.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com"
-    },
-    {
-      "url": "http://localhost:11434/api"
-    },
-    {
-      "url": "https://ollama.com/api"
-    },
-    {
-      "url": "https://ollama.com"
-    },
-    {
-      "url": "https://api.x.ai/v1"
-    },
-    {
-      "url": "https://api.deepseek.com/v1"
-    },
-    {
-      "url": "https://api.cerebras.ai/v1"
-    },
-    {
-      "url": "https://api.sambanova.ai/v1"
-    },
-    {
-      "url": "https://api.novita.ai/v3/openai"
-    },
-    {
-      "url": "https://api.novita.ai/v3"
-    },
-    {
-      "url": "https://api.novita.ai/v3beta"
-    },
-    {
-      "url": "https://queue.fal.run/fal-ai"
-    },
-    {
-      "url": "https://queue.fal.run"
-    },
-    {
-      "url": "https://openrouter.ai/api/v1"
-    },
-    {
-      "url": "https://openrouter.ai"
-    },
-    {
-      "url": "https://api.studio.nebius.ai/v1"
-    },
-    {
-      "url": "https://api.edenai.run/v2"
-    },
-    {
-      "url": "https://api.reka.ai/v1"
-    },
-    {
-      "url": "http://localhost:12434/engines/llama.cpp/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
-    },
-    {
-      "url": "https://api.voyageai.com/v1"
-    },
-    {
-      "url": "https://api.meta.ai/v1"
-    },
-    {
-      "url": "https://api.typesafe.ai/v1"
-    },
-    {
-      "url": "https://api.z.ai/api/paas/v4"
-    },
-    {
-      "url": "https://api.xiaomimimo.com/v1"
-    },
-    {
-      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
-    },
-    {
-      "url": "https://api.stepfun.ai/v1"
-    },
-    {
-      "url": "https://api.moonshot.ai/v1"
-    },
-    {
-      "url": "https://api.minimax.io"
-    },
-    {
-      "url": "https://api.bfl.ai/v1"
-    },
-    {
-      "url": "https://api.dev.runwayml.com/v1"
-    },
-    {
-      "url": "https://agents.lumalabs.ai/v1"
-    },
-    {
-      "url": "https://api.assemblyai.com/v2"
-    },
-    {
-      "url": "https://api.cartesia.ai"
-    },
-    {
-      "url": "https://api.ant-ling.com/v1"
-    },
-    {
-      "url": "https://api.reflection.ai/openai/v1"
-    },
-    {
-      "url": "https://api.upstage.ai/v1"
-    },
-    {
-      "url": "https://inference.celeris.ai"
-    },
-    {
-      "url": "https://api.siliconflow.com/v1"
-    },
-    {
-      "url": "https://api.elevenlabs.io/v1"
     }
   ],
   "paths": {
@@ -379,18 +121,242 @@
         "x-fern-sdk-group-name": [
           "Agents"
         ]
-      },
-      "parameters": [
-        {
-          "name": "temp.agent_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.agent_id}}"
-        }
-      ]
+      }
+    },
+    "/audio/transcriptions": {
+      "post": {
+        "summary": "voxtral-small-transcribe-3",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:46:22 GMT"
+              },
+              "content-type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "content-length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 5252
+              },
+              "mistral-correlation-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "01a27b74-bab9-7985-943b-974d360c02f6"
+              },
+              "x-kong-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "01a27b74-bab9-7985-943b-974d360c02f6"
+              },
+              "x-max-retry-attempts-reached": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "false"
+              },
+              "x-ratelimit-limit-audio-seconds-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 7200
+              },
+              "x-ratelimit-remaining-audio-seconds-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 6638
+              },
+              "x-ratelimit-audio-seconds-query-cost": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 281
+              },
+              "x-ratelimit-limit-req-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 360
+              },
+              "x-ratelimit-remaining-req-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 359
+              },
+              "x-envoy-upstream-service-time": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 5453
+              },
+              "server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "access-control-allow-origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "x-kong-upstream-latency": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 5455
+              },
+              "x-kong-proxy-latency": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 21
+              },
+              "cf-cache-status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "strict-transport-security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=15552000; includeSubDomains; preload"
+              },
+              "x-content-type-options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "cf-ray": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a6a84bfd6f36e57c-LAX"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "model": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    },
+                    "language": {},
+                    "segments": {
+                      "type": "array",
+                      "items": {}
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_audio_seconds": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "service_tier": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "finish_reason": {}
+                  }
+                },
+                "example": {
+                  "model": "voxtral-small-transcribe-3",
+                  "text": "Smoke from hundreds of wildfires in Canada is triggering air quality alerts throughout the U.S. Skylines from Maine to Maryland to Minnesota are gray and smoggy. And in some places, the air quality wa... (4,963 characters)",
+                  "language": null,
+                  "segments": [],
+                  "usage": {
+                    "prompt_audio_seconds": 281,
+                    "prompt_tokens": 3,
+                    "total_tokens": 4806,
+                    "completion_tokens": 1053,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "audio_tokens": 3750
+                    },
+                    "service_tier": "standard"
+                  },
+                  "finish_reason": null
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string",
+                    "example": "voxtral-small-transcribe-3"
+                  },
+                  "file_url": {
+                    "type": "string",
+                    "example": "https://raw.githubusercontent.com/AssemblyAI-Community/audio-examples/main/20230607_me_canadian_wildfires.mp3"
+                  }
+                }
+              },
+              "example": {
+                "model": "voxtral-small-transcribe-3",
+                "file_url": "https://raw.githubusercontent.com/AssemblyAI-Community/audio-examples/main/20230607_me_canadian_wildfires.mp3"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "voxtralSmallTranscribe3",
+        "x-fern-sdk-group-name": [
+          "Audio"
+        ]
+      }
     },
     "/chat/completions": {
       "post": {
@@ -475,7 +441,8 @@
                     }
                   },
                   "tools": {
-                    "type": "array"
+                    "type": "array",
+                    "items": {}
                   },
                   "completion_args": {
                     "type": "object",
@@ -586,8 +553,7 @@
                         "type": "string"
                       },
                       "document_url": {
-                        "type": "string",
-                        "format": "uri"
+                        "type": "string"
                       }
                     }
                   },
@@ -613,18 +579,5 @@
         ]
       }
     }
-  },
-  "components": {
-    "securitySchemes": {
-      "BearerAuth": {
-        "type": "http",
-        "scheme": "bearer"
-      }
-    }
-  },
-  "security": [
-    {
-      "BearerAuth": []
-    }
-  ]
+  }
 }

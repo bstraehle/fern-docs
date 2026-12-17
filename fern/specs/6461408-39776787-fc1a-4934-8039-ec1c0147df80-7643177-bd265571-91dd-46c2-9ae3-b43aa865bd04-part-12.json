@@ -1,0 +1,286 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Cohere API",
+    "version": "1.0.0",
+    "description": "### About\n\n\"Cohere builds powerful models and AI solutions enabling enterprises to automate processes, empower employees, and turn fragmented data into actionable insights.\"\n\nCohere builds its own Command, Embed and Rerank models for enterprise search and RAG. On the workspace overview it is listed under **Model makers**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Cohere Account: [https://cohere.com/](https://cohere.com/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `cohere_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:cohere_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://docs.cohere.com/reference/about](https://docs.cohere.com/reference/about)\n    \n- Models: [https://docs.cohere.com/docs/models](https://docs.cohere.com/docs/models)"
+  },
+  "servers": [
+    {
+      "url": "https://api.cohere.ai/v1"
+    },
+    {
+      "url": "https://api.cohere.ai/v2"
+    }
+  ],
+  "paths": {
+    "/chat": {
+      "post": {
+        "summary": "tiny-aya-fire",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "X-Debug-Trace-ID"
+              },
+              "cache-control": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-cache, no-store, no-transform, must-revalidate, private, max-age=0"
+              },
+              "content-type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "expires": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Thu, 01 Jan 1970 00:00:00 GMT"
+              },
+              "num_chars": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1915
+              },
+              "num_tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 84
+              },
+              "pragma": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-cache"
+              },
+              "vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Origin"
+              },
+              "x-accel-expires": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 0
+              },
+              "x-debug-trace-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2462fb0c18900315733055681cb9c457"
+              },
+              "x-endpoint-monthly-call-limit": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1000
+              },
+              "x-trial-endpoint-call-limit": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 40
+              },
+              "x-trial-endpoint-call-remaining": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 38
+              },
+              "date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:01:16 GMT"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 691
+              },
+              "x-envoy-upstream-service-time": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 551
+              },
+              "server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "envoy"
+              },
+              "Via": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1.1 google"
+              },
+              "Alt-Svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "type": {
+                                "type": "string"
+                              },
+                              "text": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "finish_reason": {
+                      "type": "string"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "billed_units": {
+                          "type": "object",
+                          "properties": {
+                            "input_tokens": {
+                              "type": "integer"
+                            },
+                            "output_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "tokens": {
+                          "type": "object",
+                          "properties": {
+                            "input_tokens": {
+                              "type": "integer"
+                            },
+                            "output_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "cached_tokens": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "903cb911-c084-45b8-8753-93ea35721132",
+                  "message": {
+                    "role": "assistant",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "A large language model is primarily designed to understand and generate human-like text based on patterns learned from vast amounts of text data, focusing on language understanding and generation tasks. In contrast, a reasoning model is specialized in solving complex problems and making logical deductions, often using structured data and algorithms to perform tasks like mathematical reasoning or logical inference."
+                      }
+                    ]
+                  },
+                  "finish_reason": "COMPLETE",
+                  "usage": {
+                    "billed_units": {
+                      "input_tokens": 18,
+                      "output_tokens": 66
+                    },
+                    "tokens": {
+                      "input_tokens": 382,
+                      "output_tokens": 69
+                    },
+                    "cached_tokens": 352
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "tiny-aya-fire",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "tinyAyaFire",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    }
+  }
+}

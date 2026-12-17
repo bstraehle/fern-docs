@@ -7,272 +7,289 @@
   },
   "servers": [
     {
-      "url": "https://iam.cloud.ibm.com"
-    },
-    {
-      "url": "https://us-south.ml.cloud.ibm.com"
-    },
-    {
-      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
-    },
-    {
-      "url": "https://bedrock-mantle.us-west-2.api.aws"
-    },
-    {
-      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
-    },
-    {
-      "url": "https://api.example.com"
-    },
-    {
-      "url": "https://api.groq.com/openai/v1"
-    },
-    {
-      "url": "https://generativelanguage.googleapis.com/v1beta"
-    },
-    {
-      "url": "https://aiplatform.googleapis.com"
-    },
-    {
-      "url": "https://us-central1-aiplatform.googleapis.com/v1"
-    },
-    {
-      "url": "https://api.mistral.ai/v1"
-    },
-    {
-      "url": "https://api.cohere.ai/v2"
-    },
-    {
-      "url": "https://api.cohere.ai/v1"
-    },
-    {
-      "url": "https://api.anthropic.com/v1"
-    },
-    {
-      "url": "https://api.stability.ai"
-    },
-    {
-      "url": "https://api.deepgram.com/v1"
-    },
-    {
-      "url": "https://api.together.xyz/v1"
-    },
-    {
-      "url": "https://api.together.ai"
-    },
-    {
-      "url": "https://integrate.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://ai.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/openai"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/inference"
-    },
-    {
-      "url": "https://api.perplexity.ai"
-    },
-    {
-      "url": "https://api.fireworks.ai/inference/v1"
-    },
-    {
-      "url": "https://api.fireworks.ai/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/cerebras/v1"
-    },
-    {
-      "url": "https://router.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-openai-assistants.hf.space"
-    },
-    {
-      "url": "https://bstraehle-gaia.hf.space"
-    },
-    {
-      "url": "https://api-inference.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-advanced-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/fireworks-ai/v1"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/groq/openai/v1"
-    },
-    {
-      "url": "https://bstraehle-agentic-ai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/nebius/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/novita/v3/openai"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/together/v1"
-    },
-    {
-      "url": "https://api.openai.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com"
-    },
-    {
-      "url": "http://localhost:11434/api"
-    },
-    {
-      "url": "https://ollama.com/api"
-    },
-    {
-      "url": "https://ollama.com"
-    },
-    {
-      "url": "https://api.x.ai/v1"
-    },
-    {
-      "url": "https://api.deepseek.com/v1"
-    },
-    {
-      "url": "https://api.cerebras.ai/v1"
-    },
-    {
       "url": "https://api.sambanova.ai/v1"
-    },
-    {
-      "url": "https://api.novita.ai/v3/openai"
-    },
-    {
-      "url": "https://api.novita.ai/v3"
-    },
-    {
-      "url": "https://api.novita.ai/v3beta"
-    },
-    {
-      "url": "https://queue.fal.run/fal-ai"
-    },
-    {
-      "url": "https://queue.fal.run"
-    },
-    {
-      "url": "https://openrouter.ai/api/v1"
-    },
-    {
-      "url": "https://openrouter.ai"
-    },
-    {
-      "url": "https://api.studio.nebius.ai/v1"
-    },
-    {
-      "url": "https://api.edenai.run/v2"
-    },
-    {
-      "url": "https://api.reka.ai/v1"
-    },
-    {
-      "url": "http://localhost:12434/engines/llama.cpp/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
-    },
-    {
-      "url": "https://api.voyageai.com/v1"
-    },
-    {
-      "url": "https://api.meta.ai/v1"
-    },
-    {
-      "url": "https://api.typesafe.ai/v1"
-    },
-    {
-      "url": "https://api.z.ai/api/paas/v4"
-    },
-    {
-      "url": "https://api.xiaomimimo.com/v1"
-    },
-    {
-      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
-    },
-    {
-      "url": "https://api.stepfun.ai/v1"
-    },
-    {
-      "url": "https://api.moonshot.ai/v1"
-    },
-    {
-      "url": "https://api.minimax.io"
-    },
-    {
-      "url": "https://api.bfl.ai/v1"
-    },
-    {
-      "url": "https://api.dev.runwayml.com/v1"
-    },
-    {
-      "url": "https://agents.lumalabs.ai/v1"
-    },
-    {
-      "url": "https://api.assemblyai.com/v2"
-    },
-    {
-      "url": "https://api.cartesia.ai"
-    },
-    {
-      "url": "https://api.ant-ling.com/v1"
-    },
-    {
-      "url": "https://api.reflection.ai/openai/v1"
-    },
-    {
-      "url": "https://api.upstage.ai/v1"
-    },
-    {
-      "url": "https://inference.celeris.ai"
-    },
-    {
-      "url": "https://api.siliconflow.com/v1"
-    },
-    {
-      "url": "https://api.elevenlabs.io/v1"
     }
   ],
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "gpt-oss-120b",
-        "responses": {},
+        "summary": "GLM-5.3",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 13:14:54 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json; charset=utf-8"
+              },
+              "Transfer-Encoding": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chunked"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Inference-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "03585ea0-2080-497a-a9e1-0043e073c2e6"
+              },
+              "X-Ratelimit-Limit-Requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 60
+              },
+              "X-Ratelimit-Limit-Requests-Day": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 12000
+              },
+              "X-Ratelimit-Remaining-Requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 59
+              },
+              "X-Ratelimit-Remaining-Requests-Day": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 11999
+              },
+              "X-Ratelimit-Reset-Requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1797340555
+              },
+              "X-Ratelimit-Reset-Requests-Day": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1797426895
+              },
+              "X-Request-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "dcgjqhfujdf1akp9b96g"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=31536000; includeSubDomains"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "X-Frame-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "SAMEORIGIN"
+              },
+              "Permissions-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "camera=(), microphone=(), geolocation=()"
+              },
+              "Referrer-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "strict-origin-when-cross-origin"
+              },
+              "Content-Security-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "default-src 'none'"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "index": {
+                            "type": "integer"
+                          },
+                          "logprobs": {},
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "content": {
+                                "type": "string"
+                              },
+                              "reasoning": {
+                                "type": "string"
+                              },
+                              "role": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "system_fingerprint": {
+                      "type": "string"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens_after_first_per_sec": {
+                          "type": "number"
+                        },
+                        "completion_tokens_after_first_per_sec_first_ten": {
+                          "type": "number"
+                        },
+                        "completion_tokens_after_first_per_sec_graph": {
+                          "type": "number"
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "completion_tokens_per_sec": {
+                          "type": "number"
+                        },
+                        "end_time": {
+                          "type": "number"
+                        },
+                        "is_last_response": {
+                          "type": "boolean"
+                        },
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cache_creation_tokens": {
+                              "type": "integer"
+                            },
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "start_time": {
+                          "type": "number"
+                        },
+                        "stop_reason": {
+                          "type": "string"
+                        },
+                        "time_to_first_token": {
+                          "type": "number"
+                        },
+                        "total_latency": {
+                          "type": "number"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens_per_sec": {
+                          "type": "number"
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "choices": [
+                    {
+                      "finish_reason": "stop",
+                      "index": 0,
+                      "logprobs": null,
+                      "message": {
+                        "content": "A large language model generates answers directly by predicting text based on patterns learned during training, which makes it fast and fluent but prone to errors on multi-step problems. A reasoning model—typically an LLM further trained with reinforcement learning—produces extended internal chains of thought, deliberately working through a problem step-by-step before answering, trading slower and more compute-intensive responses for significantly better performance on tasks like math, logic, and complex planning.",
+                        "reasoning": "The user wants a concise, two-sentence explanation of the difference between a large language model (LLM) and a reasoning model.\n\nLet me think about the actual technical distinction:\n\n**Large Language Models (LLMs):**\n- Trained on vast text corpora to predict the next token\n- Generate responses directly based on pattern matching and learned associations\n- Fast, direct output\n- Traditional examples: GPT-3, early GPT-4, Claude (in standard mode)\n\n**Reasoning Models:**\n- A subset/newer generation of models trained with reinforcement learning to produce extended chains of thought before answering\n- They \"think\" through problems step-by-step, often generating internal reasoning (chain-of-thought) before producing a final answer\n- Examples: OpenAI's o1/o3, DeepSeek R1, Claude with extended thinking\n- Better at math, logic, coding, complex multi-step problems\n- Trade-off: slower, more compute-intensive, sometimes overkill for simple tasks\n\nKey distinction to capture:\n1. LLMs generate responses directly from learned patterns (next-token prediction)\n2. Reasoning models are trained/optimized to deliberate—producing internal chains of thought—before answering, which improves performance on complex problems requiring logic, math, planning, etc.\n\nThe constraint is exactly two sentences. I should be precise and informative within that limit. Let me draft:\n\nDraft 1:\n\"A large language model generates responses directly by predicting the next token based on patterns learned from training data, producing answers in a single pass. A reasoning model, by contrast, is trained to produce extended chains of thought—working through problems step-by-step internally—before delivering a final answer, which improves performance on complex tasks like math, logic, and coding at the cost of slower, more compute-intensive responses.\"\n\nThat's two sentences and covers the essentials. Let me refine for clarity and accuracy.\n\nActually, I should be careful: reasoning models are still LLMs technically—they're LLMs fine-tuned (often with RL) to reason. But the user is asking about the distinction in common usage, which is valid. I could note that reasoning models are a type of LLM, but with only two sentences, I should prioritize the functional distinction. Maybe I can hint at it.\n\nDraft 2:\n\"A standard large language model generates answers directly, predicting text based on patterns learned during training, which works well for fluent conversation but can struggle with multi-step problems. Reasoning models (which are typically LLMs further trained with reinforcement learning) deliberately generate internal chains of thought—working through a problem step-by-step before answering—trading slower, more expensive responses for significantly better performance on math, logic, and complex planning.\"\n\nThat's good. Two sentences, accurate, captures the key distinction. Let me check length—each sentence is a bit long but that's fine for a technical explanation compressed into two sentences.\n\nFormat: Just two sentences of prose, no headers or lists needed. The user explicitly asked for two sentences, so I should honor that precisely. No preamble, no follow-up questions—just the answer.",
+                        "role": "assistant"
+                      }
+                    }
+                  ],
+                  "created": 1797340494,
+                  "id": "5b8dd362-8dd8-45bb-9cfb-3fc701676b53",
+                  "model": "GLM-5.3",
+                  "object": "chat.completion",
+                  "system_fingerprint": "fastcoe",
+                  "usage": {
+                    "completion_tokens": 720,
+                    "completion_tokens_after_first_per_sec": 75.91848083919085,
+                    "completion_tokens_after_first_per_sec_first_ten": 296.6832828860037,
+                    "completion_tokens_after_first_per_sec_graph": 296.6832828860037,
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 632
+                    },
+                    "completion_tokens_per_sec": 74.91296545982387,
+                    "end_time": 1797340494.8168116,
+                    "is_last_response": true,
+                    "prompt_tokens": 30,
+                    "prompt_tokens_details": {
+                      "cache_creation_tokens": 0,
+                      "cached_tokens": 0
+                    },
+                    "start_time": 1797340485.2056582,
+                    "stop_reason": "stop",
+                    "time_to_first_token": 0.14046859741210938,
+                    "total_latency": 9.611153364181519,
+                    "total_tokens": 750,
+                    "total_tokens_per_sec": 78.03433902064985
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -302,7 +319,7 @@
                 }
               },
               "example": {
-                "model": "gpt-oss-120b",
+                "model": "GLM-5.3",
                 "messages": [
                   {
                     "role": "user",
@@ -314,24 +331,11 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "gptOss120b",
+        "x-fern-sdk-method-name": "gLM53",
         "x-fern-sdk-group-name": [
           "Chat"
         ]
       }
     }
-  },
-  "components": {
-    "securitySchemes": {
-      "BearerAuth": {
-        "type": "http",
-        "scheme": "bearer"
-      }
-    }
-  },
-  "security": [
-    {
-      "BearerAuth": []
-    }
-  ]
+  }
 }

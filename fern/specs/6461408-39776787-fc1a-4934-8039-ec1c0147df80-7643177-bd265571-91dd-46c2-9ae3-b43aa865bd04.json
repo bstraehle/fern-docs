@@ -7,265 +7,10 @@
   },
   "servers": [
     {
-      "url": "https://iam.cloud.ibm.com"
-    },
-    {
-      "url": "https://us-south.ml.cloud.ibm.com"
-    },
-    {
-      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
-    },
-    {
-      "url": "https://bedrock-mantle.us-west-2.api.aws"
-    },
-    {
-      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
-    },
-    {
-      "url": "https://api.example.com"
-    },
-    {
-      "url": "https://api.groq.com/openai/v1"
-    },
-    {
-      "url": "https://generativelanguage.googleapis.com/v1beta"
-    },
-    {
-      "url": "https://aiplatform.googleapis.com"
-    },
-    {
-      "url": "https://us-central1-aiplatform.googleapis.com/v1"
-    },
-    {
-      "url": "https://api.mistral.ai/v1"
-    },
-    {
-      "url": "https://api.cohere.ai/v2"
-    },
-    {
       "url": "https://api.cohere.ai/v1"
     },
     {
-      "url": "https://api.anthropic.com/v1"
-    },
-    {
-      "url": "https://api.stability.ai"
-    },
-    {
-      "url": "https://api.deepgram.com/v1"
-    },
-    {
-      "url": "https://api.together.xyz/v1"
-    },
-    {
-      "url": "https://api.together.ai"
-    },
-    {
-      "url": "https://integrate.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://ai.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/openai"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/inference"
-    },
-    {
-      "url": "https://api.perplexity.ai"
-    },
-    {
-      "url": "https://api.fireworks.ai/inference/v1"
-    },
-    {
-      "url": "https://api.fireworks.ai/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/cerebras/v1"
-    },
-    {
-      "url": "https://router.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-openai-assistants.hf.space"
-    },
-    {
-      "url": "https://bstraehle-gaia.hf.space"
-    },
-    {
-      "url": "https://api-inference.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-advanced-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/fireworks-ai/v1"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/groq/openai/v1"
-    },
-    {
-      "url": "https://bstraehle-agentic-ai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/nebius/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/novita/v3/openai"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/together/v1"
-    },
-    {
-      "url": "https://api.openai.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com"
-    },
-    {
-      "url": "http://localhost:11434/api"
-    },
-    {
-      "url": "https://ollama.com/api"
-    },
-    {
-      "url": "https://ollama.com"
-    },
-    {
-      "url": "https://api.x.ai/v1"
-    },
-    {
-      "url": "https://api.deepseek.com/v1"
-    },
-    {
-      "url": "https://api.cerebras.ai/v1"
-    },
-    {
-      "url": "https://api.sambanova.ai/v1"
-    },
-    {
-      "url": "https://api.novita.ai/v3/openai"
-    },
-    {
-      "url": "https://api.novita.ai/v3"
-    },
-    {
-      "url": "https://api.novita.ai/v3beta"
-    },
-    {
-      "url": "https://queue.fal.run/fal-ai"
-    },
-    {
-      "url": "https://queue.fal.run"
-    },
-    {
-      "url": "https://openrouter.ai/api/v1"
-    },
-    {
-      "url": "https://openrouter.ai"
-    },
-    {
-      "url": "https://api.studio.nebius.ai/v1"
-    },
-    {
-      "url": "https://api.edenai.run/v2"
-    },
-    {
-      "url": "https://api.reka.ai/v1"
-    },
-    {
-      "url": "http://localhost:12434/engines/llama.cpp/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
-    },
-    {
-      "url": "https://api.voyageai.com/v1"
-    },
-    {
-      "url": "https://api.meta.ai/v1"
-    },
-    {
-      "url": "https://api.typesafe.ai/v1"
-    },
-    {
-      "url": "https://api.z.ai/api/paas/v4"
-    },
-    {
-      "url": "https://api.xiaomimimo.com/v1"
-    },
-    {
-      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
-    },
-    {
-      "url": "https://api.stepfun.ai/v1"
-    },
-    {
-      "url": "https://api.moonshot.ai/v1"
-    },
-    {
-      "url": "https://api.minimax.io"
-    },
-    {
-      "url": "https://api.bfl.ai/v1"
-    },
-    {
-      "url": "https://api.dev.runwayml.com/v1"
-    },
-    {
-      "url": "https://agents.lumalabs.ai/v1"
-    },
-    {
-      "url": "https://api.assemblyai.com/v2"
-    },
-    {
-      "url": "https://api.cartesia.ai"
-    },
-    {
-      "url": "https://api.ant-ling.com/v1"
-    },
-    {
-      "url": "https://api.reflection.ai/openai/v1"
-    },
-    {
-      "url": "https://api.upstage.ai/v1"
-    },
-    {
-      "url": "https://inference.celeris.ai"
-    },
-    {
-      "url": "https://api.siliconflow.com/v1"
-    },
-    {
-      "url": "https://api.elevenlabs.io/v1"
+      "url": "https://api.cohere.ai/v2"
     }
   ],
   "paths": {
@@ -287,6 +32,12 @@
                   "type": "string"
                 },
                 "example": "no-cache, no-store, no-transform, must-revalidate, private, max-age=0"
+              },
+              "content-type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
               },
               "expires": {
                 "schema": {
@@ -558,6 +309,12 @@
                 },
                 "example": "no-cache, no-store, no-transform, must-revalidate, private, max-age=0"
               },
+              "content-type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
               "expires": {
                 "schema": {
                   "type": "string"
@@ -691,8 +448,7 @@
                           "type": "object",
                           "properties": {
                             "version": {
-                              "type": "string",
-                              "format": "utc-millisec"
+                              "type": "string"
                             }
                           }
                         },
@@ -1012,7 +768,7 @@
                       0.01405005,
                       0.012639402,
                       0.03814391,
-                      0.000013665648,
+                      1.3665648e-05,
                       0.037918206,
                       0.010946625,
                       -0.03362984,
@@ -1250,7 +1006,7 @@
                       -0.0156864,
                       -0.0015869784,
                       0.026407322,
-                      -0.000057307556,
+                      -5.7307556e-05,
                       -0.0021159714,
                       0.033855543,
                       0.0015305526,
@@ -1580,7 +1336,7 @@
                       -0.029567173,
                       -0.019749066,
                       -0.029341469,
-                      -0.000028212951,
+                      -2.8212951e-05,
                       0.056425903,
                       0.019297658,
                       0.037918206,
@@ -1677,7 +1433,7 @@
                       -0.006940386,
                       0.045817833,
                       0.005332248,
-                      0.00008728381,
+                      8.728381e-05,
                       0.0009874533,
                       -0.019861918,
                       -0.043560795,
@@ -2091,7 +1847,7 @@
                       -0.035886873,
                       -0.010833773,
                       0.027310137,
-                      0.000097863674,
+                      9.7863674e-05,
                       -0.016024956,
                       -0.041529465,
                       0.009253848,
@@ -2149,7 +1905,7 @@
                       0.02753584,
                       0.026520174,
                       -0.012131569,
-                      -0.000037249913,
+                      -3.7249913e-05,
                       -0.030921394,
                       0.019071955,
                       -0.016024956,
@@ -2176,7 +1932,7 @@
                       0.004542285,
                       -0.014557882,
                       -0.005332248,
-                      0,
+                      0.0,
                       0.020877583,
                       0.0029200404,
                       0.02065188,
@@ -2280,7 +2036,7 @@
                       0.031598505,
                       0.035886873,
                       0.01625066,
-                      -0.00009169209,
+                      -9.169209e-05,
                       0.025955915,
                       -0.0019466936,
                       -0.012639402,
@@ -2481,7 +2237,7 @@
                       -0.030469988,
                       -0.001749203,
                       0.00688396,
-                      0,
+                      0.0,
                       -0.016589215,
                       0.0049372665,
                       0.04333509,
@@ -2509,7 +2265,7 @@
                       -0.041078057,
                       -0.0004902,
                       0.004796202,
-                      0.00009918615,
+                      9.918615e-05,
                       0.014219327,
                       0.026633026,
                       0.018394845,
@@ -2568,7 +2324,7 @@
                       -0.022118954,
                       0.0036394706,
                       -0.015234994,
-                      -0.000056866727,
+                      -5.6866727e-05,
                       -0.00068063743,
                       -0.01004381,
                       -0.03362984,
@@ -3016,7 +2772,7 @@
                       -0.008966173,
                       -0.034956727,
                       -0.013959992,
-                      0.000078915094,
+                      7.8915094e-05,
                       -0.03631868,
                       0.013506008,
                       0.012541293,
@@ -3153,7 +2909,7 @@
                       -0.016910885,
                       -0.04085851,
                       -0.026444538,
-                      0,
+                      0.0,
                       0.03790762,
                       -0.008568938,
                       0.0047952,
@@ -3635,7 +3391,7 @@
                       0.021904701,
                       0.008058206,
                       -0.0010356498,
-                      -0.00008955533,
+                      -8.955533e-05,
                       0.008001459,
                       -0.023493644,
                       0.010214628,
@@ -4509,7 +4265,7 @@
                       -0.011406335,
                       0.00879593,
                       -0.03541071,
-                      0.00005120614,
+                      5.120614e-05,
                       -0.01702438,
                       0.03132486,
                       -0.01208731,
@@ -4616,7 +4372,7 @@
                       -0.02281267,
                       -0.0008831397,
                       -0.013506008,
-                      -0.00009886554,
+                      -9.886554e-05,
                       -0.021337222,
                       0.0063557685,
                       0.019294297,
@@ -4893,6 +4649,12 @@
                 },
                 "example": "no-cache, no-store, no-transform, must-revalidate, private, max-age=0"
               },
+              "content-type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
               "expires": {
                 "schema": {
                   "type": "string"
@@ -5013,8 +4775,7 @@
                           "type": "object",
                           "properties": {
                             "version": {
-                              "type": "string",
-                              "format": "utc-millisec"
+                              "type": "string"
                             }
                           }
                         },
@@ -5134,7 +4895,8 @@
                     "format": "binary"
                   }
                 }
-              }
+              },
+              "example": {}
             }
           }
         },
@@ -5171,17 +4933,6 @@
           "Dataset"
         ]
       },
-      "parameters": [
-        {
-          "name": "dataset",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": ""
-        }
-      ],
       "delete": {
         "summary": "Delete Dataset",
         "responses": {},
@@ -5279,18 +5030,7 @@
         "x-fern-sdk-group-name": [
           "Embed Job"
         ]
-      },
-      "parameters": [
-        {
-          "name": "embed-job",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": ""
-        }
-      ]
+      }
     },
     "/embed-jobs/{embed-job}/cancel": {
       "post": {
@@ -5300,18 +5040,7 @@
         "x-fern-sdk-group-name": [
           "Embed Job"
         ]
-      },
-      "parameters": [
-        {
-          "name": "embed-job",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": ""
-        }
-      ]
+      }
     },
     "/finetuning/finetuned-models": {
       "post": {
@@ -5340,17 +5069,6 @@
           "Fine-Tuning"
         ]
       },
-      "parameters": [
-        {
-          "name": "finetuned-model",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": ""
-        }
-      ],
       "patch": {
         "summary": "Update fine-tuned model",
         "responses": {},
@@ -5391,7 +5109,492 @@
     "/models": {
       "get": {
         "summary": "Models",
-        "responses": {},
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "X-Debug-Trace-ID"
+              },
+              "cache-control": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-cache, no-store, no-transform, must-revalidate, private, max-age=0"
+              },
+              "content-type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "expires": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Thu, 01 Jan 1970 00:00:00 GMT"
+              },
+              "pragma": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-cache"
+              },
+              "vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Origin"
+              },
+              "x-accel-expires": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 0
+              },
+              "x-debug-trace-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "179ef1d217696704d1511bf58c9a54b5"
+              },
+              "x-endpoint-monthly-call-limit": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1000
+              },
+              "x-trial-endpoint-call-limit": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 40
+              },
+              "x-trial-endpoint-call-remaining": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 38
+              },
+              "date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:41:46 GMT"
+              },
+              "x-envoy-upstream-service-time": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 16
+              },
+              "server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "envoy"
+              },
+              "Via": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1.1 google"
+              },
+              "Alt-Svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Transfer-Encoding": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chunked"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "models": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "endpoints": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "finetuned": {
+                            "type": "boolean"
+                          },
+                          "context_length": {
+                            "type": "integer"
+                          },
+                          "tokenizer_url": {
+                            "type": "string"
+                          },
+                          "features": {},
+                          "default_endpoints": {
+                            "type": "array",
+                            "items": {}
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "models": [
+                    {
+                      "name": "c4ai-aya-expanse-32b",
+                      "endpoints": [
+                        "generate",
+                        "chat"
+                      ],
+                      "finetuned": false,
+                      "context_length": 128000,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/c4ai-aya-expanse-32b.json",
+                      "features": null,
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "c4ai-aya-vision-32b",
+                      "endpoints": [
+                        "chat"
+                      ],
+                      "finetuned": false,
+                      "context_length": 16384,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/c4ai-aya-vision-32b.json",
+                      "features": [
+                        "logprobs",
+                        "vision",
+                        "citations"
+                      ],
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "cohere-transcribe-03-2026",
+                      "endpoints": [
+                        "transcriptions"
+                      ],
+                      "finetuned": false,
+                      "context_length": 32768,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/cohere-transcribe-03-2026.json",
+                      "features": null,
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "cohere-transcribe-2.0",
+                      "endpoints": [
+                        "transcriptions"
+                      ],
+                      "finetuned": false,
+                      "context_length": 0,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/cohere-transcribe-2.0.json",
+                      "features": [
+                        "vad",
+                        "transcript_mode"
+                      ],
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "cohere-transcribe-2.0-nano",
+                      "endpoints": [
+                        "transcriptions"
+                      ],
+                      "finetuned": false,
+                      "context_length": 0,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/cohere-transcribe-2.0-nano.json",
+                      "features": [
+                        "vad",
+                        "transcript_mode"
+                      ],
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "command-a-03-2025",
+                      "endpoints": [
+                        "chat"
+                      ],
+                      "finetuned": false,
+                      "context_length": 288000,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/command-a-03-2025.json",
+                      "features": [
+                        "json_mode",
+                        "json_schema",
+                        "strict_tools",
+                        "safety_modes",
+                        "tools",
+                        "tool_choice",
+                        "citations"
+                      ],
+                      "default_endpoints": [
+                        "chat",
+                        "generate"
+                      ]
+                    },
+                    {
+                      "name": "command-a-plus-05-2026",
+                      "endpoints": [
+                        "generate",
+                        "chat"
+                      ],
+                      "finetuned": false,
+                      "context_length": 436000,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/command-a-plus-05-2026.json",
+                      "features": [
+                        "logprobs",
+                        "json_mode",
+                        "json_schema",
+                        "strict_tools",
+                        "safety_modes",
+                        "tools",
+                        "reasoning",
+                        "vision",
+                        "tool_images",
+                        "citations"
+                      ],
+                      "default_endpoints": [],
+                      "sampling_defaults": {
+                        "temperature": 0.6,
+                        "p": 0.95
+                      }
+                    },
+                    {
+                      "name": "command-a-reasoning-08-2025",
+                      "endpoints": [
+                        "chat"
+                      ],
+                      "finetuned": false,
+                      "context_length": 288768,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/command-a-reasoning-08-2025.json",
+                      "features": [
+                        "json_mode",
+                        "json_schema",
+                        "strict_tools",
+                        "safety_modes",
+                        "tools",
+                        "reasoning",
+                        "citations"
+                      ],
+                      "default_endpoints": [],
+                      "sampling_defaults": {
+                        "temperature": 0.6,
+                        "p": 0.95
+                      }
+                    },
+                    {
+                      "name": "command-a-translate-08-2025",
+                      "endpoints": [
+                        "chat"
+                      ],
+                      "finetuned": false,
+                      "context_length": 8992,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/command-a-translate-08-2025.json",
+                      "features": [
+                        "json_mode",
+                        "json_schema",
+                        "safety_modes",
+                        "tools",
+                        "tool_choice",
+                        "citations"
+                      ],
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "command-a-vision-07-2025",
+                      "endpoints": [
+                        "chat"
+                      ],
+                      "finetuned": false,
+                      "context_length": 128000,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/command-a-vision-07-2025.json",
+                      "features": [
+                        "vision",
+                        "logprobs",
+                        "json_mode",
+                        "json_schema",
+                        "strict_tools",
+                        "safety_modes",
+                        "citations"
+                      ],
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "command-r-08-2024",
+                      "endpoints": [
+                        "generate",
+                        "chat",
+                        "summarize"
+                      ],
+                      "finetuned": false,
+                      "context_length": 128000,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/command-r-08-2024.json",
+                      "features": [
+                        "logprobs",
+                        "json_mode",
+                        "json_schema",
+                        "strict_tools",
+                        "safety_modes",
+                        "tools",
+                        "tool_choice",
+                        "citations"
+                      ],
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "command-r-plus-08-2024",
+                      "endpoints": [
+                        "generate",
+                        "chat",
+                        "summarize"
+                      ],
+                      "finetuned": false,
+                      "context_length": 128000,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/command-r-plus-08-2024.json",
+                      "features": [
+                        "logprobs",
+                        "json_mode",
+                        "json_schema",
+                        "strict_tools",
+                        "safety_modes",
+                        "tools",
+                        "tool_choice",
+                        "citations"
+                      ],
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "command-r7b-12-2024",
+                      "endpoints": [
+                        "generate",
+                        "chat"
+                      ],
+                      "finetuned": false,
+                      "context_length": 132000,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/command-r7b-12-2024.json",
+                      "features": [
+                        "logprobs",
+                        "json_mode",
+                        "json_schema",
+                        "strict_tools",
+                        "safety_modes",
+                        "tools",
+                        "tool_choice",
+                        "citations"
+                      ],
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "command-r7b-arabic-02-2025",
+                      "endpoints": [
+                        "generate",
+                        "chat"
+                      ],
+                      "finetuned": false,
+                      "context_length": 128000,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/command-r7b-arabic-02-2025.json",
+                      "features": [
+                        "logprobs",
+                        "json_mode",
+                        "json_schema",
+                        "strict_tools",
+                        "safety_modes",
+                        "tools",
+                        "tool_choice",
+                        "citations"
+                      ],
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "embed-english-light-v3.0",
+                      "endpoints": [
+                        "embed"
+                      ],
+                      "finetuned": false,
+                      "context_length": 512,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/embed-english-light-v3.0.json",
+                      "features": null,
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "embed-english-light-v3.0-image",
+                      "endpoints": [
+                        "embed_image"
+                      ],
+                      "finetuned": false,
+                      "context_length": 0,
+                      "tokenizer_url": null,
+                      "features": null,
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "embed-english-v3.0",
+                      "endpoints": [
+                        "embed"
+                      ],
+                      "finetuned": false,
+                      "context_length": 512,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/embed-english-v3.0.json",
+                      "features": null,
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "embed-english-v3.0-image",
+                      "endpoints": [
+                        "embed_image"
+                      ],
+                      "finetuned": false,
+                      "context_length": 0,
+                      "tokenizer_url": null,
+                      "features": null,
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "embed-multilingual-light-v3.0",
+                      "endpoints": [
+                        "embed"
+                      ],
+                      "finetuned": false,
+                      "context_length": 512,
+                      "tokenizer_url": "https://storage.googleapis.com/cohere-public/tokenizers/embed-multilingual-light-v3.0.json",
+                      "features": null,
+                      "default_endpoints": []
+                    },
+                    {
+                      "name": "embed-multilingual-light-v3.0-image",
+                      "endpoints": [
+                        "embed_image"
+                      ],
+                      "finetuned": false,
+                      "context_length": 0,
+                      "tokenizer_url": null,
+                      "features": null,
+                      "default_endpoints": []
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
         "x-fern-sdk-method-name": "models",
         "x-fern-sdk-group-name": [
           "Models"
@@ -5429,18 +5632,5 @@
         ]
       }
     }
-  },
-  "components": {
-    "securitySchemes": {
-      "BearerAuth": {
-        "type": "http",
-        "scheme": "bearer"
-      }
-    }
-  },
-  "security": [
-    {
-      "BearerAuth": []
-    }
-  ]
+  }
 }

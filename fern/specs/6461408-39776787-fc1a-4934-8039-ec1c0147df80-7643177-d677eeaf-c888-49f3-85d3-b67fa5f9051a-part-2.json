@@ -7,265 +7,13 @@
   },
   "servers": [
     {
-      "url": "https://iam.cloud.ibm.com"
-    },
-    {
-      "url": "https://us-south.ml.cloud.ibm.com"
-    },
-    {
-      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
-    },
-    {
-      "url": "https://bedrock-mantle.us-west-2.api.aws"
-    },
-    {
-      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
-    },
-    {
-      "url": "https://api.example.com"
-    },
-    {
-      "url": "https://api.groq.com/openai/v1"
-    },
-    {
-      "url": "https://generativelanguage.googleapis.com/v1beta"
-    },
-    {
-      "url": "https://aiplatform.googleapis.com"
-    },
-    {
-      "url": "https://us-central1-aiplatform.googleapis.com/v1"
-    },
-    {
-      "url": "https://api.mistral.ai/v1"
-    },
-    {
-      "url": "https://api.cohere.ai/v2"
-    },
-    {
-      "url": "https://api.cohere.ai/v1"
-    },
-    {
-      "url": "https://api.anthropic.com/v1"
-    },
-    {
-      "url": "https://api.stability.ai"
-    },
-    {
-      "url": "https://api.deepgram.com/v1"
-    },
-    {
-      "url": "https://api.together.xyz/v1"
-    },
-    {
-      "url": "https://api.together.ai"
-    },
-    {
-      "url": "https://integrate.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://ai.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/openai"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/inference"
-    },
-    {
-      "url": "https://api.perplexity.ai"
-    },
-    {
-      "url": "https://api.fireworks.ai/inference/v1"
-    },
-    {
-      "url": "https://api.fireworks.ai/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/cerebras/v1"
-    },
-    {
-      "url": "https://router.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-openai-assistants.hf.space"
-    },
-    {
-      "url": "https://bstraehle-gaia.hf.space"
-    },
-    {
-      "url": "https://api-inference.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-advanced-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/fireworks-ai/v1"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/groq/openai/v1"
-    },
-    {
-      "url": "https://bstraehle-agentic-ai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/nebius/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/novita/v3/openai"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/together/v1"
-    },
-    {
-      "url": "https://api.openai.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com"
-    },
-    {
-      "url": "http://localhost:11434/api"
-    },
-    {
-      "url": "https://ollama.com/api"
-    },
-    {
-      "url": "https://ollama.com"
-    },
-    {
-      "url": "https://api.x.ai/v1"
-    },
-    {
-      "url": "https://api.deepseek.com/v1"
-    },
-    {
-      "url": "https://api.cerebras.ai/v1"
-    },
-    {
-      "url": "https://api.sambanova.ai/v1"
-    },
-    {
-      "url": "https://api.novita.ai/v3/openai"
-    },
-    {
-      "url": "https://api.novita.ai/v3"
-    },
-    {
-      "url": "https://api.novita.ai/v3beta"
-    },
-    {
-      "url": "https://queue.fal.run/fal-ai"
-    },
-    {
-      "url": "https://queue.fal.run"
-    },
-    {
-      "url": "https://openrouter.ai/api/v1"
-    },
-    {
-      "url": "https://openrouter.ai"
-    },
-    {
-      "url": "https://api.studio.nebius.ai/v1"
-    },
-    {
-      "url": "https://api.edenai.run/v2"
-    },
-    {
-      "url": "https://api.reka.ai/v1"
-    },
-    {
-      "url": "http://localhost:12434/engines/llama.cpp/v1"
-    },
-    {
       "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
     },
     {
       "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
     },
     {
-      "url": "https://api.voyageai.com/v1"
-    },
-    {
-      "url": "https://api.meta.ai/v1"
-    },
-    {
-      "url": "https://api.typesafe.ai/v1"
-    },
-    {
-      "url": "https://api.z.ai/api/paas/v4"
-    },
-    {
-      "url": "https://api.xiaomimimo.com/v1"
-    },
-    {
-      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
-    },
-    {
-      "url": "https://api.stepfun.ai/v1"
-    },
-    {
-      "url": "https://api.moonshot.ai/v1"
-    },
-    {
-      "url": "https://api.minimax.io"
-    },
-    {
-      "url": "https://api.bfl.ai/v1"
-    },
-    {
-      "url": "https://api.dev.runwayml.com/v1"
-    },
-    {
-      "url": "https://agents.lumalabs.ai/v1"
-    },
-    {
-      "url": "https://api.assemblyai.com/v2"
-    },
-    {
-      "url": "https://api.cartesia.ai"
-    },
-    {
-      "url": "https://api.ant-ling.com/v1"
-    },
-    {
-      "url": "https://api.reflection.ai/openai/v1"
-    },
-    {
-      "url": "https://api.upstage.ai/v1"
-    },
-    {
-      "url": "https://inference.celeris.ai"
-    },
-    {
-      "url": "https://api.siliconflow.com/v1"
-    },
-    {
-      "url": "https://api.elevenlabs.io/v1"
+      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
     }
   ],
   "paths": {
@@ -320,6 +68,329 @@
         ]
       }
     },
+    "/services/aigc/multimodal-generation/generation": {
+      "post": {
+        "summary": "qwen-image-3.0",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "content-type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "x-envoy-upstream-service-time": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 67698
+              },
+              "x-dashscope-uid": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "5438053847456635"
+              },
+              "x-dashscope-inference-platform-key": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "official-default"
+              },
+              "x-dashscope-apikeyid": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 24808
+              },
+              "x-dashscope-requestid": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "4d3e40d4-d66c-964b-bb03-d44e5dbd2283"
+              },
+              "x-dashscope-bwid": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "llm-zvy3x7ah4j0j01kt"
+              },
+              "x-dashscope-subuid": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": ""
+              },
+              "x-dashscope-workspace": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "llm-zvy3x7ah4j0j01kt"
+              },
+              "x-dashscope-apikeyloc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "header"
+              },
+              "x-dashscope-service-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "v-226aa65d"
+              },
+              "x-dashscope-timeout": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 3600
+              },
+              "x-dashscope-finished": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "true"
+              },
+              "date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:48:55 GMT"
+              },
+              "server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "istio-envoy"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "4d3e40d4-d66c-964b-bb03-d44e5dbd2283"
+              },
+              "req-cost-time": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 67706
+              },
+              "req-arrive-time": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1797367668170
+              },
+              "resp-start-time": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1797367735877
+              },
+              "vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Accept-Encoding"
+              },
+              "connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "transfer-encoding": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chunked"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "request_id": {
+                      "type": "string"
+                    },
+                    "output": {
+                      "type": "object",
+                      "properties": {
+                        "choices": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "message": {
+                                "type": "object",
+                                "properties": {
+                                  "content": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "type": {
+                                          "type": "string"
+                                        },
+                                        "image": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "role": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "finish_reason": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "rewrite_status": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "output_height": {
+                          "type": "integer"
+                        },
+                        "output_width": {
+                          "type": "integer"
+                        },
+                        "input_image_count": {
+                          "type": "integer"
+                        },
+                        "input_image_type": {
+                          "type": "string"
+                        },
+                        "output_image_count": {
+                          "type": "integer"
+                        },
+                        "output_image_type": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "request_id": "4d3e40d4-d66c-964b-bb03-d44e5dbd2283",
+                  "output": {
+                    "choices": [
+                      {
+                        "message": {
+                          "content": [
+                            {
+                              "type": "image",
+                              "image": "https://dashscope-463f.oss-accelerate.aliyuncs.com/1d/2c/20261216/03525a40/4d3e40d4-d66c-964b-bb03-d44e5dbd2283_qwen_image3_serving_output_0.png?Expires=1797454134&OSSAccessKeyId={{alibaba_access_key_id}}&Signature=AyrT3tOoHSNyc%2FAWjwXGTeqdfyI%3D"
+                            }
+                          ],
+                          "role": "assistant"
+                        },
+                        "finish_reason": "stop"
+                      }
+                    ],
+                    "rewrite_status": "success"
+                  },
+                  "usage": {
+                    "output_height": 1792,
+                    "output_width": 2400,
+                    "input_image_count": 0,
+                    "input_image_type": "qima_input_2k",
+                    "output_image_count": 1,
+                    "output_image_type": "qima_output_2k"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "object",
+                    "properties": {
+                      "messages": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "role": {
+                              "type": "string"
+                            },
+                            "content": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "text": {
+                                    "type": "string"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "parameters": {
+                    "type": "object",
+                    "properties": {
+                      "n": {
+                        "type": "integer"
+                      },
+                      "watermark": {
+                        "type": "boolean"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "model": "qwen-image-3.0",
+                "input": {
+                  "messages": [
+                    {
+                      "role": "user",
+                      "content": [
+                        {
+                          "text": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "parameters": {
+                  "n": 1,
+                  "watermark": false
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "qwenImage30",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    },
     "/responses": {
       "post": {
         "summary": "qwen3.7-max",
@@ -355,18 +426,5 @@
         ]
       }
     }
-  },
-  "components": {
-    "securitySchemes": {
-      "BearerAuth": {
-        "type": "http",
-        "scheme": "bearer"
-      }
-    }
-  },
-  "security": [
-    {
-      "BearerAuth": []
-    }
-  ]
+  }
 }

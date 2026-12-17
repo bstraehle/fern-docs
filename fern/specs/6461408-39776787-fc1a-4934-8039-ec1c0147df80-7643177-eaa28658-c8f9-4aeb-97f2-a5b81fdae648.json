@@ -7,265 +7,7 @@
   },
   "servers": [
     {
-      "url": "https://iam.cloud.ibm.com"
-    },
-    {
-      "url": "https://us-south.ml.cloud.ibm.com"
-    },
-    {
-      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
-    },
-    {
-      "url": "https://bedrock-mantle.us-west-2.api.aws"
-    },
-    {
-      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
-    },
-    {
-      "url": "https://api.example.com"
-    },
-    {
-      "url": "https://api.groq.com/openai/v1"
-    },
-    {
-      "url": "https://generativelanguage.googleapis.com/v1beta"
-    },
-    {
-      "url": "https://aiplatform.googleapis.com"
-    },
-    {
-      "url": "https://us-central1-aiplatform.googleapis.com/v1"
-    },
-    {
-      "url": "https://api.mistral.ai/v1"
-    },
-    {
-      "url": "https://api.cohere.ai/v2"
-    },
-    {
-      "url": "https://api.cohere.ai/v1"
-    },
-    {
-      "url": "https://api.anthropic.com/v1"
-    },
-    {
-      "url": "https://api.stability.ai"
-    },
-    {
-      "url": "https://api.deepgram.com/v1"
-    },
-    {
-      "url": "https://api.together.xyz/v1"
-    },
-    {
-      "url": "https://api.together.ai"
-    },
-    {
-      "url": "https://integrate.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://ai.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/openai"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/inference"
-    },
-    {
-      "url": "https://api.perplexity.ai"
-    },
-    {
-      "url": "https://api.fireworks.ai/inference/v1"
-    },
-    {
-      "url": "https://api.fireworks.ai/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/cerebras/v1"
-    },
-    {
-      "url": "https://router.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-openai-assistants.hf.space"
-    },
-    {
-      "url": "https://bstraehle-gaia.hf.space"
-    },
-    {
-      "url": "https://api-inference.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-advanced-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/fireworks-ai/v1"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/groq/openai/v1"
-    },
-    {
-      "url": "https://bstraehle-agentic-ai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/nebius/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/novita/v3/openai"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/together/v1"
-    },
-    {
-      "url": "https://api.openai.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com"
-    },
-    {
-      "url": "http://localhost:11434/api"
-    },
-    {
-      "url": "https://ollama.com/api"
-    },
-    {
-      "url": "https://ollama.com"
-    },
-    {
-      "url": "https://api.x.ai/v1"
-    },
-    {
-      "url": "https://api.deepseek.com/v1"
-    },
-    {
-      "url": "https://api.cerebras.ai/v1"
-    },
-    {
-      "url": "https://api.sambanova.ai/v1"
-    },
-    {
-      "url": "https://api.novita.ai/v3/openai"
-    },
-    {
-      "url": "https://api.novita.ai/v3"
-    },
-    {
-      "url": "https://api.novita.ai/v3beta"
-    },
-    {
-      "url": "https://queue.fal.run/fal-ai"
-    },
-    {
-      "url": "https://queue.fal.run"
-    },
-    {
-      "url": "https://openrouter.ai/api/v1"
-    },
-    {
-      "url": "https://openrouter.ai"
-    },
-    {
-      "url": "https://api.studio.nebius.ai/v1"
-    },
-    {
-      "url": "https://api.edenai.run/v2"
-    },
-    {
-      "url": "https://api.reka.ai/v1"
-    },
-    {
-      "url": "http://localhost:12434/engines/llama.cpp/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
-    },
-    {
-      "url": "https://api.voyageai.com/v1"
-    },
-    {
-      "url": "https://api.meta.ai/v1"
-    },
-    {
-      "url": "https://api.typesafe.ai/v1"
-    },
-    {
-      "url": "https://api.z.ai/api/paas/v4"
-    },
-    {
-      "url": "https://api.xiaomimimo.com/v1"
-    },
-    {
-      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
-    },
-    {
-      "url": "https://api.stepfun.ai/v1"
-    },
-    {
-      "url": "https://api.moonshot.ai/v1"
-    },
-    {
-      "url": "https://api.minimax.io"
-    },
-    {
-      "url": "https://api.bfl.ai/v1"
-    },
-    {
-      "url": "https://api.dev.runwayml.com/v1"
-    },
-    {
-      "url": "https://agents.lumalabs.ai/v1"
-    },
-    {
       "url": "https://api.assemblyai.com/v2"
-    },
-    {
-      "url": "https://api.cartesia.ai"
-    },
-    {
-      "url": "https://api.ant-ling.com/v1"
-    },
-    {
-      "url": "https://api.reflection.ai/openai/v1"
-    },
-    {
-      "url": "https://api.upstage.ai/v1"
-    },
-    {
-      "url": "https://inference.celeris.ai"
-    },
-    {
-      "url": "https://api.siliconflow.com/v1"
-    },
-    {
-      "url": "https://api.elevenlabs.io/v1"
     }
   ],
   "paths": {
@@ -281,6 +23,12 @@
                   "type": "string"
                 },
                 "example": "Sat, 17 Oct 2026 18:01:25 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json; charset=UTF-8"
               },
               "Content-Length": {
                 "schema": {
@@ -339,82 +87,48 @@
                     "acoustic_model": {
                       "type": "string"
                     },
-                    "language_code": {
-                      "type": "null"
-                    },
-                    "speech_understanding": {
-                      "type": "null"
-                    },
-                    "translated_texts": {
-                      "type": "null"
-                    },
+                    "language_code": {},
+                    "speech_understanding": {},
+                    "translated_texts": {},
                     "status": {
                       "type": "string"
                     },
                     "audio_url": {
-                      "type": "string",
-                      "format": "uri"
+                      "type": "string"
                     },
-                    "text": {
-                      "type": "null"
-                    },
-                    "words": {
-                      "type": "null"
-                    },
-                    "utterances": {
-                      "type": "null"
-                    },
-                    "confidence": {
-                      "type": "null"
-                    },
-                    "audio_duration": {
-                      "type": "null"
-                    },
+                    "text": {},
+                    "words": {},
+                    "utterances": {},
+                    "confidence": {},
+                    "audio_duration": {},
                     "punctuate": {
                       "type": "boolean"
                     },
                     "format_text": {
                       "type": "boolean"
                     },
-                    "webhook_url": {
-                      "type": "null"
-                    },
-                    "webhook_status_code": {
-                      "type": "null"
-                    },
+                    "webhook_url": {},
+                    "webhook_status_code": {},
                     "webhook_auth": {
                       "type": "boolean"
                     },
-                    "webhook_auth_header_name": {
-                      "type": "null"
-                    },
+                    "webhook_auth_header_name": {},
                     "speed_boost": {
                       "type": "boolean"
                     },
-                    "auto_highlights_result": {
-                      "type": "null"
-                    },
+                    "auto_highlights_result": {},
                     "auto_highlights": {
                       "type": "boolean"
                     },
-                    "audio_start_from": {
-                      "type": "null"
-                    },
-                    "audio_end_at": {
-                      "type": "null"
-                    },
+                    "audio_start_from": {},
+                    "audio_end_at": {},
                     "word_boost": {
-                      "type": "array"
+                      "type": "array",
+                      "items": {}
                     },
-                    "boost_param": {
-                      "type": "null"
-                    },
-                    "prompt": {
-                      "type": "null"
-                    },
-                    "keyterms_prompt": {
-                      "type": "null"
-                    },
+                    "boost_param": {},
+                    "prompt": {},
+                    "keyterms_prompt": {},
                     "filter_profanity": {
                       "type": "boolean"
                     },
@@ -424,27 +138,15 @@
                     "redact_pii_audio": {
                       "type": "boolean"
                     },
-                    "redact_pii_audio_quality": {
-                      "type": "null"
-                    },
-                    "redact_pii_audio_options": {
-                      "type": "null"
-                    },
-                    "redact_pii_policies": {
-                      "type": "null"
-                    },
-                    "redact_pii_sub": {
-                      "type": "null"
-                    },
-                    "redact_static_entities": {
-                      "type": "null"
-                    },
+                    "redact_pii_audio_quality": {},
+                    "redact_pii_audio_options": {},
+                    "redact_pii_policies": {},
+                    "redact_pii_sub": {},
+                    "redact_static_entities": {},
                     "speaker_labels": {
                       "type": "boolean"
                     },
-                    "speaker_options": {
-                      "type": "null"
-                    },
+                    "speaker_options": {},
                     "content_safety": {
                       "type": "boolean"
                     },
@@ -452,10 +154,12 @@
                       "type": "boolean"
                     },
                     "content_safety_labels": {
-                      "type": "object"
+                      "type": "object",
+                      "properties": {}
                     },
                     "iab_categories_result": {
-                      "type": "object"
+                      "type": "object",
+                      "properties": {}
                     },
                     "language_detection": {
                       "type": "boolean"
@@ -463,47 +167,23 @@
                     "language_detection_options": {
                       "type": "object",
                       "properties": {
-                        "expected_languages": {
-                          "type": "null"
-                        },
-                        "fallback_language": {
-                          "type": "null"
-                        },
-                        "code_switching": {
-                          "type": "null"
-                        },
-                        "code_switching_confidence_threshold": {
-                          "type": "null"
-                        },
-                        "on_low_language_confidence": {
-                          "type": "null"
-                        },
+                        "expected_languages": {},
+                        "fallback_language": {},
+                        "code_switching": {},
+                        "code_switching_confidence_threshold": {},
+                        "on_low_language_confidence": {},
                         "on_no_speech_detected": {
                           "type": "string"
                         },
-                        "swiss_german": {
-                          "type": "null"
-                        },
-                        "language_detection_model": {
-                          "type": "null"
-                        },
-                        "localization": {
-                          "type": "null"
-                        }
+                        "swiss_german": {},
+                        "language_detection_model": {},
+                        "localization": {}
                       }
                     },
-                    "language_detection_results": {
-                      "type": "null"
-                    },
-                    "language_confidence_threshold": {
-                      "type": "null"
-                    },
-                    "language_confidence": {
-                      "type": "null"
-                    },
-                    "custom_spelling": {
-                      "type": "null"
-                    },
+                    "language_detection_results": {},
+                    "language_confidence_threshold": {},
+                    "language_confidence": {},
+                    "custom_spelling": {},
                     "throttled": {
                       "type": "boolean"
                     },
@@ -513,42 +193,29 @@
                     "summarization": {
                       "type": "boolean"
                     },
-                    "summary_type": {
-                      "type": "null"
-                    },
-                    "summary_model": {
-                      "type": "null"
-                    },
+                    "summary_type": {},
+                    "summary_model": {},
                     "custom_topics": {
                       "type": "boolean"
                     },
                     "topics": {
-                      "type": "array"
+                      "type": "array",
+                      "items": {}
                     },
-                    "speech_threshold": {
-                      "type": "null"
-                    },
-                    "speech_model": {
-                      "type": "null"
-                    },
+                    "speech_threshold": {},
+                    "speech_model": {},
                     "speech_models": {
                       "type": "array",
                       "items": {
                         "type": "string"
                       }
                     },
-                    "speech_model_used": {
-                      "type": "null"
-                    },
-                    "temperature": {
-                      "type": "null"
-                    },
+                    "speech_model_used": {},
+                    "temperature": {},
                     "remove_audio_tags": {
                       "type": "string"
                     },
-                    "chapters": {
-                      "type": "null"
-                    },
+                    "chapters": {},
                     "disfluencies": {
                       "type": "boolean"
                     },
@@ -558,27 +225,13 @@
                     "sentiment_analysis": {
                       "type": "boolean"
                     },
-                    "sentiment_analysis_results": {
-                      "type": "null"
-                    },
-                    "entities": {
-                      "type": "null"
-                    },
-                    "speakers_expected": {
-                      "type": "null"
-                    },
-                    "summary": {
-                      "type": "null"
-                    },
-                    "custom_topics_results": {
-                      "type": "null"
-                    },
-                    "is_deleted": {
-                      "type": "null"
-                    },
-                    "multichannel": {
-                      "type": "null"
-                    },
+                    "sentiment_analysis_results": {},
+                    "entities": {},
+                    "speakers_expected": {},
+                    "summary": {},
+                    "custom_topics_results": {},
+                    "is_deleted": {},
+                    "multichannel": {},
                     "project_id": {
                       "type": "integer"
                     },
@@ -686,8 +339,7 @@
                 "type": "object",
                 "properties": {
                   "audio_url": {
-                    "type": "string",
-                    "format": "uri"
+                    "type": "string"
                   },
                   "speech_models": {
                     "type": "array",
@@ -724,32 +376,7 @@
         "x-fern-sdk-group-name": [
           "Speech-to-Text"
         ]
-      },
-      "parameters": [
-        {
-          "name": "temp.transcript_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.transcript_id}}"
-        }
-      ]
-    }
-  },
-  "components": {
-    "securitySchemes": {
-      "ApiKeyAuth": {
-        "type": "apiKey",
-        "in": "header",
-        "name": "authorization"
       }
     }
-  },
-  "security": [
-    {
-      "ApiKeyAuth": []
-    }
-  ]
+  }
 }
