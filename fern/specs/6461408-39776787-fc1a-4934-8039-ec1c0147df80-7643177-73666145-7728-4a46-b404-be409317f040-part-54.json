@@ -1,0 +1,69 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 OpenRouter API",
+    "version": "1.0.0",
+    "description": "### About\n\n\"The unified interface for every model.\"\n\nOpenRouter routes one API to hundreds of models from many providers, with automatic routing and fallbacks. Model providers include OpenAI, Amazon, Anthropic, Google, Mistral, xAI and more. On the workspace overview it is listed under **Routers & aggregators**.\n\n### Prerequisites\n\n- Postman Account\n    \n- OpenRouter Account: [https://openrouter.ai/](https://openrouter.ai/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `openrouter_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:openrouter_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://openrouter.ai/docs/quickstart#using-the-openrouter-api-directly](https://openrouter.ai/docs/quickstart#using-the-openrouter-api-directly)\n    \n- Models: [https://openrouter.ai/models](https://openrouter.ai/models)"
+  },
+  "servers": [
+    {
+      "url": "https://openrouter.ai/api/v1"
+    },
+    {
+      "url": "https://openrouter.ai"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "tencent/hy4-preview",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "tencent/hy4-preview",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "tencentHy4Preview",
+        "x-fern-sdk-group-name": [
+          "Tencent"
+        ]
+      }
+    }
+  }
+}

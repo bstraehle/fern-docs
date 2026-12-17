@@ -7,265 +7,13 @@
   },
   "servers": [
     {
-      "url": "https://iam.cloud.ibm.com"
+      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
     },
     {
       "url": "https://us-south.ml.cloud.ibm.com"
     },
     {
-      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
-    },
-    {
-      "url": "https://bedrock-mantle.us-west-2.api.aws"
-    },
-    {
-      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
-    },
-    {
-      "url": "https://api.example.com"
-    },
-    {
-      "url": "https://api.groq.com/openai/v1"
-    },
-    {
-      "url": "https://generativelanguage.googleapis.com/v1beta"
-    },
-    {
-      "url": "https://aiplatform.googleapis.com"
-    },
-    {
-      "url": "https://us-central1-aiplatform.googleapis.com/v1"
-    },
-    {
-      "url": "https://api.mistral.ai/v1"
-    },
-    {
-      "url": "https://api.cohere.ai/v2"
-    },
-    {
-      "url": "https://api.cohere.ai/v1"
-    },
-    {
-      "url": "https://api.anthropic.com/v1"
-    },
-    {
-      "url": "https://api.stability.ai"
-    },
-    {
-      "url": "https://api.deepgram.com/v1"
-    },
-    {
-      "url": "https://api.together.xyz/v1"
-    },
-    {
-      "url": "https://api.together.ai"
-    },
-    {
-      "url": "https://integrate.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://ai.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/openai"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/inference"
-    },
-    {
-      "url": "https://api.perplexity.ai"
-    },
-    {
-      "url": "https://api.fireworks.ai/inference/v1"
-    },
-    {
-      "url": "https://api.fireworks.ai/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/cerebras/v1"
-    },
-    {
-      "url": "https://router.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-openai-assistants.hf.space"
-    },
-    {
-      "url": "https://bstraehle-gaia.hf.space"
-    },
-    {
-      "url": "https://api-inference.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-advanced-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/fireworks-ai/v1"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/groq/openai/v1"
-    },
-    {
-      "url": "https://bstraehle-agentic-ai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/nebius/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/novita/v3/openai"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/together/v1"
-    },
-    {
-      "url": "https://api.openai.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com"
-    },
-    {
-      "url": "http://localhost:11434/api"
-    },
-    {
-      "url": "https://ollama.com/api"
-    },
-    {
-      "url": "https://ollama.com"
-    },
-    {
-      "url": "https://api.x.ai/v1"
-    },
-    {
-      "url": "https://api.deepseek.com/v1"
-    },
-    {
-      "url": "https://api.cerebras.ai/v1"
-    },
-    {
-      "url": "https://api.sambanova.ai/v1"
-    },
-    {
-      "url": "https://api.novita.ai/v3/openai"
-    },
-    {
-      "url": "https://api.novita.ai/v3"
-    },
-    {
-      "url": "https://api.novita.ai/v3beta"
-    },
-    {
-      "url": "https://queue.fal.run/fal-ai"
-    },
-    {
-      "url": "https://queue.fal.run"
-    },
-    {
-      "url": "https://openrouter.ai/api/v1"
-    },
-    {
-      "url": "https://openrouter.ai"
-    },
-    {
-      "url": "https://api.studio.nebius.ai/v1"
-    },
-    {
-      "url": "https://api.edenai.run/v2"
-    },
-    {
-      "url": "https://api.reka.ai/v1"
-    },
-    {
-      "url": "http://localhost:12434/engines/llama.cpp/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
-    },
-    {
-      "url": "https://api.voyageai.com/v1"
-    },
-    {
-      "url": "https://api.meta.ai/v1"
-    },
-    {
-      "url": "https://api.typesafe.ai/v1"
-    },
-    {
-      "url": "https://api.z.ai/api/paas/v4"
-    },
-    {
-      "url": "https://api.xiaomimimo.com/v1"
-    },
-    {
-      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
-    },
-    {
-      "url": "https://api.stepfun.ai/v1"
-    },
-    {
-      "url": "https://api.moonshot.ai/v1"
-    },
-    {
-      "url": "https://api.minimax.io"
-    },
-    {
-      "url": "https://api.bfl.ai/v1"
-    },
-    {
-      "url": "https://api.dev.runwayml.com/v1"
-    },
-    {
-      "url": "https://agents.lumalabs.ai/v1"
-    },
-    {
-      "url": "https://api.assemblyai.com/v2"
-    },
-    {
-      "url": "https://api.cartesia.ai"
-    },
-    {
-      "url": "https://api.ant-ling.com/v1"
-    },
-    {
-      "url": "https://api.reflection.ai/openai/v1"
-    },
-    {
-      "url": "https://api.upstage.ai/v1"
-    },
-    {
-      "url": "https://inference.celeris.ai"
-    },
-    {
-      "url": "https://api.siliconflow.com/v1"
-    },
-    {
-      "url": "https://api.elevenlabs.io/v1"
+      "url": "https://iam.cloud.ibm.com"
     }
   ],
   "paths": {
@@ -324,6 +72,12 @@
                   "type": "string"
                 },
                 "example": "Sat, 17 Oct 2026 18:08:35 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
               },
               "Content-Length": {
                 "schema": {
@@ -458,8 +212,7 @@
                       "type": "string"
                     },
                     "created_at": {
-                      "type": "string",
-                      "format": "date-time"
+                      "type": "string"
                     },
                     "results": {
                       "type": "array",
@@ -657,7 +410,7 @@
                   "min_new_tokens": 0
                 },
                 "model_id": "ibm/granite-4-h-small",
-                "project_id": "",
+                "project_id": "{{projectId}}",
                 "moderations": {
                   "hap": {
                     "input": {
@@ -790,7 +543,7 @@
                   "A diffusion model generates an image by gradually removing noise."
                 ],
                 "model_id": "ibm/granite-embedding-278m-multilingual",
-                "project_id": "",
+                "project_id": "{{projectId}}",
                 "moderations": {
                   "hap": {
                     "input": {
@@ -839,7 +592,7 @@
               },
               "example": {
                 "name": "test",
-                "secrets_manager": ""
+                "secrets_manager": "{{secretsManagerUrl}}"
               }
             }
           }
@@ -854,8 +607,8 @@
     "/providers/watsonxai": {
       "post": {
         "summary": "IBM watsonx.ai",
-        "responses": {},
         "description": "## Add WatsonxAI Provider\n\nThis endpoint allows you to add a new WatsonxAI provider by sending a POST request to the specified URL.\n\n### Endpoint\n\n`POST {{modelGatewayUrl}}/providers/watsonxai`\n\n### Request Body\n\nThe request should include a JSON payload with the following parameters:\n\n- **name** (string): The name of the provider. For example, `\"watsonxai-provider\"`.\n    \n- **data** (object): An object containing the necessary configuration for the provider:\n    \n    - **apikey** (string): Your API key for authentication.\n        \n    - **project_id** (string): The ID of the project associated with the provider.\n        \n    - **base_url** (string): The base URL for the WatsonxAI service.\n        \n\n### Example Request\n\n``` json\n{\n  \"name\": \"watsonxai-provider\",\n  \"data\": {\n    \"apikey\": \"{{vault:ibm_watsonx_api_key}}\",\n    \"project_id\": \"{{projectId}}\",\n    \"base_url\": \"{{baseUrl}}\"\n  }\n}\n\n ```\n\n### Expected Response\n\nUpon a successful request, the response will return a JSON object with the following fields:\n\n- **uuid** (string): A unique identifier for the provider.\n    \n- **name** (string): The name of the provider that was added.\n    \n- **type** (string): The type of the provider.\n    \n\n### Example Response\n\n``` json\n{\n  \"uuid\": \"\",\n  \"name\": \"\",\n  \"type\": \"\"\n}\n\n ```\n\nEnsure that all required parameters are included in the request body to successfully add the WatsonxAI provider.",
+        "responses": {},
         "requestBody": {
           "content": {
             "application/json": {
@@ -875,8 +628,7 @@
                         "type": "string"
                       },
                       "base_url": {
-                        "type": "string",
-                        "format": "uri"
+                        "type": "string"
                       }
                     }
                   }
@@ -886,8 +638,8 @@
                 "name": "watsonxai-provider",
                 "data": {
                   "apikey": "{{vault:ibm_watsonx_api_key}}",
-                  "project_id": "",
-                  "base_url": "https://us-south.ml.cloud.ibm.com"
+                  "project_id": "{{projectId}}",
+                  "base_url": "{{baseUrl}}"
                 }
               }
             }
@@ -1012,7 +764,7 @@
                 "data": {
                   "access_key_id": "{{vault:amazon_bedrock_access_key_id}}",
                   "secret_access_key": "{{vault:amazon_bedrock_secret_access_key}}",
-                  "region": "us-west-2"
+                  "region": "{{aws_Region}}"
                 }
               }
             }
@@ -1123,18 +875,71 @@
           "Model Gateway",
           "Providers"
         ]
+      }
+    },
+    "/models": {
+      "get": {
+        "summary": "Models",
+        "responses": {},
+        "x-fern-sdk-method-name": "models",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Models"
+        ]
+      }
+    },
+    "/models/{model_id}": {
+      "delete": {
+        "summary": "Model",
+        "responses": {},
+        "x-fern-sdk-method-name": "model",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Models"
+        ]
+      }
+    },
+    "/providers/{provider_id}/models": {
+      "get": {
+        "summary": "Provider Models",
+        "responses": {},
+        "x-fern-sdk-method-name": "providerModels",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Models"
+        ]
       },
-      "parameters": [
-        {
-          "name": "provider_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.watsonxai_provider_id}}"
-        }
-      ]
+      "post": {
+        "summary": "gpt-5-2025-08-07",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "alias": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "alias": "openai/gpt-5-2025-08-07",
+                "id": "gpt-5-2025-08-07"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "gpt520250807",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Models",
+          "OpenAI"
+        ]
+      }
     },
     "/providers/{temp.watsonxai_provider_id}/models": {
       "post": {
@@ -1167,60 +972,271 @@
           "Models",
           "IBM watsonx.ai"
         ]
-      },
-      "parameters": [
-        {
-          "name": "temp.watsonxai_provider_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "be32d48a-b2ad-4642-b7b9-c8bc528c2b81"
-        }
-      ],
-      "get": {
-        "summary": "Provider Models",
+      }
+    },
+    "/providers/{temp.openai_provider_id}/models": {
+      "post": {
+        "summary": "o4-mini",
         "responses": {},
-        "x-fern-sdk-method-name": "providerModels",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "alias": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "alias": "openai/o4-mini",
+                "id": "o4-mini"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "o4Mini",
         "x-fern-sdk-group-name": [
           "Model Gateway",
-          "Models"
+          "Models",
+          "OpenAI"
         ]
       }
     },
-    "/models": {
-      "get": {
-        "summary": "Models",
+    "/providers/{temp.gemini_provider_id}/models": {
+      "post": {
+        "summary": "gemini-2.5-pro",
         "responses": {},
-        "x-fern-sdk-method-name": "models",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "alias": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "alias": "gemini-2.5-pro",
+                "id": "gemini-2.5-pro"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "gemini25Pro",
         "x-fern-sdk-group-name": [
           "Model Gateway",
-          "Models"
+          "Models",
+          "Gemini (OpenAI Compatible)"
         ]
       }
     },
-    "/models/{model_id}": {
-      "delete": {
-        "summary": "Model",
+    "/providers/{temp.groq_provider_id}/models": {
+      "post": {
+        "summary": "llama-4-scout-17b-16e-instruct",
         "responses": {},
-        "x-fern-sdk-method-name": "model",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "alias": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "alias": "llama-4-scout-17b-16e-instruct",
+                "id": "meta-llama/llama-4-scout-17b-16e-instruct"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "llama4Scout17b16eInstruct",
         "x-fern-sdk-group-name": [
           "Model Gateway",
-          "Models"
+          "Models",
+          "Groq (OpenAI Compatible) ⚡"
         ]
-      },
-      "parameters": [
-        {
-          "name": "model_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.model_id}}"
-        }
-      ]
+      }
+    },
+    "/providers/{temp.xai_provider_id}/models": {
+      "post": {
+        "summary": "grok-4",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "alias": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "alias": "grok-4",
+                "id": "grok-4"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "grok4",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Models",
+          "xAI (OpenAI Compatible)"
+        ]
+      }
+    },
+    "/providers/{temp.anthropic_provider_id}/models": {
+      "post": {
+        "summary": "claude-opus-4",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "alias": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "alias": "anthropic/claude-opus-4",
+                "id": "claude-opus-4-20250514"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "claudeOpus4",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Models",
+          "Anthropic"
+        ]
+      }
+    },
+    "/providers/{temp.bedrock_provider_id}/models": {
+      "post": {
+        "summary": "claude-4-opus",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "alias": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "alias": "bedrock/claude-4-opus",
+                "id": "us.anthropic.claude-opus-4-20250514-v1:0"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "claude4Opus",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Models",
+          "Amazon Bedrock"
+        ]
+      }
+    },
+    "/providers/{temp.cerebras_provider_id}/models": {
+      "post": {
+        "summary": "llama-3.3-70b",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "alias": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "alias": "cerebras/llama-3.3-70b",
+                "id": "llama-3.3-70b"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "llama3370b",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Models",
+          "Cerebras ⚡"
+        ]
+      }
+    },
+    "/providers/{temp.nvidia_provider_id}/models": {
+      "post": {
+        "summary": "deepseek-r1",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "alias": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "alias": "deepseek-ai/deepseek-r1",
+                "id": "deepseek-ai/deepseek-r1"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "deepseekR1",
+        "x-fern-sdk-group-name": [
+          "Model Gateway",
+          "Models",
+          "NVIDIA AI"
+        ]
+      }
     },
     "/chat/completions": {
       "post": {
@@ -1406,7 +1422,7 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "project_id": "",
+                "project_id": "{{projectId}}",
                 "model_id": "mistralai/mistral-small-3-1-24b-instruct-2503",
                 "max_tokens": 4096
               }
@@ -1419,18 +1435,5 @@
         ]
       }
     }
-  },
-  "components": {
-    "securitySchemes": {
-      "BearerAuth": {
-        "type": "http",
-        "scheme": "bearer"
-      }
-    }
-  },
-  "security": [
-    {
-      "BearerAuth": []
-    }
-  ]
+  }
 }

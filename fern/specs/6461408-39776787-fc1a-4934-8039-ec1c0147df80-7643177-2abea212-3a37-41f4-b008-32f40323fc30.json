@@ -7,265 +7,7 @@
   },
   "servers": [
     {
-      "url": "https://iam.cloud.ibm.com"
-    },
-    {
-      "url": "https://us-south.ml.cloud.ibm.com"
-    },
-    {
-      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
-    },
-    {
-      "url": "https://bedrock-mantle.us-west-2.api.aws"
-    },
-    {
-      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
-    },
-    {
-      "url": "https://api.example.com"
-    },
-    {
-      "url": "https://api.groq.com/openai/v1"
-    },
-    {
-      "url": "https://generativelanguage.googleapis.com/v1beta"
-    },
-    {
-      "url": "https://aiplatform.googleapis.com"
-    },
-    {
-      "url": "https://us-central1-aiplatform.googleapis.com/v1"
-    },
-    {
-      "url": "https://api.mistral.ai/v1"
-    },
-    {
-      "url": "https://api.cohere.ai/v2"
-    },
-    {
-      "url": "https://api.cohere.ai/v1"
-    },
-    {
       "url": "https://api.anthropic.com/v1"
-    },
-    {
-      "url": "https://api.stability.ai"
-    },
-    {
-      "url": "https://api.deepgram.com/v1"
-    },
-    {
-      "url": "https://api.together.xyz/v1"
-    },
-    {
-      "url": "https://api.together.ai"
-    },
-    {
-      "url": "https://integrate.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://ai.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/openai"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/inference"
-    },
-    {
-      "url": "https://api.perplexity.ai"
-    },
-    {
-      "url": "https://api.fireworks.ai/inference/v1"
-    },
-    {
-      "url": "https://api.fireworks.ai/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/cerebras/v1"
-    },
-    {
-      "url": "https://router.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-openai-assistants.hf.space"
-    },
-    {
-      "url": "https://bstraehle-gaia.hf.space"
-    },
-    {
-      "url": "https://api-inference.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-advanced-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/fireworks-ai/v1"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/groq/openai/v1"
-    },
-    {
-      "url": "https://bstraehle-agentic-ai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/nebius/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/novita/v3/openai"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/together/v1"
-    },
-    {
-      "url": "https://api.openai.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com"
-    },
-    {
-      "url": "http://localhost:11434/api"
-    },
-    {
-      "url": "https://ollama.com/api"
-    },
-    {
-      "url": "https://ollama.com"
-    },
-    {
-      "url": "https://api.x.ai/v1"
-    },
-    {
-      "url": "https://api.deepseek.com/v1"
-    },
-    {
-      "url": "https://api.cerebras.ai/v1"
-    },
-    {
-      "url": "https://api.sambanova.ai/v1"
-    },
-    {
-      "url": "https://api.novita.ai/v3/openai"
-    },
-    {
-      "url": "https://api.novita.ai/v3"
-    },
-    {
-      "url": "https://api.novita.ai/v3beta"
-    },
-    {
-      "url": "https://queue.fal.run/fal-ai"
-    },
-    {
-      "url": "https://queue.fal.run"
-    },
-    {
-      "url": "https://openrouter.ai/api/v1"
-    },
-    {
-      "url": "https://openrouter.ai"
-    },
-    {
-      "url": "https://api.studio.nebius.ai/v1"
-    },
-    {
-      "url": "https://api.edenai.run/v2"
-    },
-    {
-      "url": "https://api.reka.ai/v1"
-    },
-    {
-      "url": "http://localhost:12434/engines/llama.cpp/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
-    },
-    {
-      "url": "https://api.voyageai.com/v1"
-    },
-    {
-      "url": "https://api.meta.ai/v1"
-    },
-    {
-      "url": "https://api.typesafe.ai/v1"
-    },
-    {
-      "url": "https://api.z.ai/api/paas/v4"
-    },
-    {
-      "url": "https://api.xiaomimimo.com/v1"
-    },
-    {
-      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
-    },
-    {
-      "url": "https://api.stepfun.ai/v1"
-    },
-    {
-      "url": "https://api.moonshot.ai/v1"
-    },
-    {
-      "url": "https://api.minimax.io"
-    },
-    {
-      "url": "https://api.bfl.ai/v1"
-    },
-    {
-      "url": "https://api.dev.runwayml.com/v1"
-    },
-    {
-      "url": "https://agents.lumalabs.ai/v1"
-    },
-    {
-      "url": "https://api.assemblyai.com/v2"
-    },
-    {
-      "url": "https://api.cartesia.ai"
-    },
-    {
-      "url": "https://api.ant-ling.com/v1"
-    },
-    {
-      "url": "https://api.reflection.ai/openai/v1"
-    },
-    {
-      "url": "https://api.upstage.ai/v1"
-    },
-    {
-      "url": "https://inference.celeris.ai"
-    },
-    {
-      "url": "https://api.siliconflow.com/v1"
-    },
-    {
-      "url": "https://api.elevenlabs.io/v1"
     }
   ],
   "paths": {
@@ -291,6 +33,12 @@
                   "type": "string"
                 },
                 "example": "Sat, 17 Oct 2026 18:01:22 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
               },
               "Transfer-Encoding": {
                 "schema": {
@@ -465,18 +213,12 @@
                         }
                       }
                     },
-                    "container": {
-                      "type": "null"
-                    },
+                    "container": {},
                     "stop_reason": {
                       "type": "string"
                     },
-                    "stop_sequence": {
-                      "type": "null"
-                    },
-                    "stop_details": {
-                      "type": "null"
-                    },
+                    "stop_sequence": {},
+                    "stop_details": {},
                     "usage": {
                       "type": "object",
                       "properties": {
@@ -522,9 +264,7 @@
                         }
                       }
                     },
-                    "diagnostics": {
-                      "type": "null"
-                    }
+                    "diagnostics": {}
                   }
                 },
                 "example": {
@@ -638,6 +378,12 @@
                   "type": "string"
                 },
                 "example": "Thu, 03 Dec 2026 01:40:02 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
               },
               "Transfer-Encoding": {
                 "schema": {
@@ -915,6 +661,12 @@
                 },
                 "example": "Thu, 03 Dec 2026 01:55:26 GMT"
               },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
               "Transfer-Encoding": {
                 "schema": {
                   "type": "string"
@@ -1028,26 +780,16 @@
                         }
                       }
                     },
-                    "ended_at": {
-                      "type": "null"
-                    },
+                    "ended_at": {},
                     "created_at": {
-                      "type": "string",
-                      "format": "date-time"
+                      "type": "string"
                     },
                     "expires_at": {
-                      "type": "string",
-                      "format": "date-time"
+                      "type": "string"
                     },
-                    "archived_at": {
-                      "type": "null"
-                    },
-                    "cancel_initiated_at": {
-                      "type": "null"
-                    },
-                    "results_url": {
-                      "type": "null"
-                    }
+                    "archived_at": {},
+                    "cancel_initiated_at": {},
+                    "results_url": {}
                   }
                 },
                 "example": {
@@ -1186,6 +928,12 @@
                 },
                 "example": "Thu, 03 Dec 2026 01:58:09 GMT"
               },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
               "Transfer-Encoding": {
                 "schema": {
                   "type": "string"
@@ -1294,26 +1042,18 @@
                       }
                     },
                     "ended_at": {
-                      "type": "string",
-                      "format": "date-time"
+                      "type": "string"
                     },
                     "created_at": {
-                      "type": "string",
-                      "format": "date-time"
+                      "type": "string"
                     },
                     "expires_at": {
-                      "type": "string",
-                      "format": "date-time"
+                      "type": "string"
                     },
-                    "archived_at": {
-                      "type": "null"
-                    },
-                    "cancel_initiated_at": {
-                      "type": "null"
-                    },
+                    "archived_at": {},
+                    "cancel_initiated_at": {},
                     "results_url": {
-                      "type": "string",
-                      "format": "uri"
+                      "type": "string"
                     }
                   }
                 },
@@ -1375,6 +1115,12 @@
                   "type": "string"
                 },
                 "example": "Thu, 03 Dec 2026 01:58:11 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/x-jsonl"
               },
               "Transfer-Encoding": {
                 "schema": {
@@ -1454,6 +1200,14 @@
                 },
                 "example": "a63ef6fd4d540abe-SEA"
               }
+            },
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "{\"custom_id\":\"my-first-request\",\"result\":{\"type\":\"succeeded\",\"message\":{\"model\":\"claude-opus-5-5\",\"id\":\"msg_011ChdxfCw25AbeQs79CuszM\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"Hello! 👋 That's a classic first line, whether it's the start of a program or just a friendly greeting.\\n\\nWhat can I help you with today?\"}],\"container\":null,\"stop_reason\":\"end_turn\",\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":13,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":0},\"output_tokens\":46,\"output_tokens_details\":{\"thinking_tokens\":0},\"service_tier\":\"batch\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null}}}\n{\"custom_id\":\"my-second-request\",\"result\":{\"type\":\"succeeded\",\"message\":{\"model\":\"claude-opus-5-5\",\"id\":\"msg_011ChdxfCtmvx6pEwsfhnEtH\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"CAQS0QUKEAgUGAI4AUIIdGhpbmtpbmcSDMNhy/ADtllrC/+HqBoMnCKSiuBOINWHbc6pIjCtyC8gV9BLhY5MjDV8el55sunFcXSKUsjeiPBOQRlPFAobw2jSSftzHqiB4erOvQMq7gQB/1yIx8y7paNPJzUOnwZDGZJlxcMukfk7FTMmCk0Dj2JeSFwf0kaFm0qBqns91cQhcbdcut6n7adX5m4TDZQbedeJ70MO/1vXqe/MmeD8+Nnyc/25mFcWi75px7ygS+PddIuYXORBA8MlsNHNJif2XtuhyioIGBKmqucyYvuxOqUr0rxAPmAT7QWirqH8EvExRTvlsX8I4Hrb5W0chvDBxA2HuN4MFBHuWH9QO+vf2PNC3eoVEQccNFhml7a1dnRTaVlhLNDO30UvXAOzJB9cVyzHNwXkT7Z2BKpgqJjWlQm70nQFUZrtTH20gBPJUBO0JQow9vzu1vvTo/M3J7ef+ArFXWUODtu+QltkoVg4UbQA/1xP8oaE42CZqV0N/Ud8FOz6/bQWkIqLm3YvH/14AgCbCeKXw2lTv1PzNrO24fBw8qU5ghrxJCeXqtFaP8ytdEUJFPZje0vf2jEdkpvY87ZS+69dwYlNHvPX+KBVtyAaHpdeD7j8uT/dtmqDBiHg9ibSO4xJWGYyLUW4Sck5CE/fPa+io55B0rQvTXme/j1l0Huuej9bNeSDua9lucG6dxw1KP8WxMfdH5n1evCUXQXkIyd/HVBbOFULj6M0BC8V3BYy2oDViQNjUckBvhK8/ZbQ7EYqhHxt5wQ1Xl9dJrzSlm6cci+iesepVZd6cLtD6hjq78I+Xe1sJGE4G/FzEdssGmHcjoq9sfEyGwhZWL0tLg2WQOGQTBDob8RLcdj3AqSgQa1ZLas8WgciHbkZPvIZ0Xdt2d0ATOGqUP10oUly3e/umMx3sSNenTfE+UsxHKXiM19NTXYPR4v+GAE=\"},{\"type\":\"text\",\"text\":\"Hi there, good to see you! I should mention that I don't have memory of past conversations, so I'm starting fresh on my end. But I'm happy to pick up wherever you'd like. What's on your mind today?\"}],\"container\":null,\"stop_reason\":\"end_turn\",\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":15,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":0},\"output_tokens\":115,\"output_tokens_details\":{\"thinking_tokens\":47},\"service_tier\":\"batch\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null}}}\n"
+              }
             }
           }
         },
@@ -1485,6 +1239,12 @@
                   "type": "string"
                 },
                 "example": "Thu, 03 Dec 2026 01:40:13 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
               },
               "Transfer-Encoding": {
                 "schema": {
@@ -1579,8 +1339,7 @@
                             "type": "string"
                           },
                           "created_at": {
-                            "type": "string",
-                            "format": "date-time"
+                            "type": "string"
                           },
                           "line": {
                             "type": "string"
@@ -1796,12 +1555,8 @@
                           "lifecycle": {
                             "type": "string"
                           },
-                          "deprecated_at": {
-                            "type": "null"
-                          },
-                          "retires_at": {
-                            "type": "null"
-                          }
+                          "deprecated_at": {},
+                          "retires_at": {}
                         }
                       }
                     },
@@ -3096,6 +2851,12 @@
                 },
                 "example": "Thu, 03 Dec 2026 01:40:15 GMT"
               },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
               "Transfer-Encoding": {
                 "schema": {
                   "type": "string"
@@ -3180,12 +2941,10 @@
                             "type": "string"
                           },
                           "created_at": {
-                            "type": "string",
-                            "format": "date-time"
+                            "type": "string"
                           },
                           "updated_at": {
-                            "type": "string",
-                            "format": "date-time"
+                            "type": "string"
                           },
                           "display_title": {
                             "type": "string"
@@ -3194,8 +2953,7 @@
                             "type": "string"
                           },
                           "latest_version": {
-                            "type": "string",
-                            "format": "utc-millisec"
+                            "type": "string"
                           }
                         }
                       }
@@ -3203,9 +2961,7 @@
                     "has_more": {
                       "type": "boolean"
                     },
-                    "next_page": {
-                      "type": "null"
-                    }
+                    "next_page": {}
                   }
                 },
                 "example": {

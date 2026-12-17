@@ -1,0 +1,369 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 OpenRouter API",
+    "version": "1.0.0",
+    "description": "### About\n\n\"The unified interface for every model.\"\n\nOpenRouter routes one API to hundreds of models from many providers, with automatic routing and fallbacks. Model providers include OpenAI, Amazon, Anthropic, Google, Mistral, xAI and more. On the workspace overview it is listed under **Routers & aggregators**.\n\n### Prerequisites\n\n- Postman Account\n    \n- OpenRouter Account: [https://openrouter.ai/](https://openrouter.ai/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `openrouter_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:openrouter_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://openrouter.ai/docs/quickstart#using-the-openrouter-api-directly](https://openrouter.ai/docs/quickstart#using-the-openrouter-api-directly)\n    \n- Models: [https://openrouter.ai/models](https://openrouter.ai/models)"
+  },
+  "servers": [
+    {
+      "url": "https://openrouter.ai/api/v1"
+    },
+    {
+      "url": "https://openrouter.ai"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "z-ai/glm-5-turbo",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:00:46 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Transfer-Encoding": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chunked"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Server-Timing": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cfEdge;dur=7,cfOrigin;dur=0,cfWorker;dur=3014"
+              },
+              "Access-Control-Allow-Origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "X-Generation-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "gen-1797364843-MFPe04g5iPwfnGRZ1i9e"
+              },
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "WWW-Authenticate,PAYMENT-REQUIRED,Payment-Receipt,PAYMENT-RESPONSE,Location,X-Generation-Id,X-Audio-Media-Type,x-openrouter-error-origin,x-openrouter-error-tool,X-Provider-Name,request-id,x-openrouter-subscription-passthrough,anthropic-ratelimit-unified-status,Retry-After,cf-ray,Accept-Ranges,Content-Range"
+              },
+              "x-openrouter-release": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "api;a8fea05a-b5fa-4e9f-a7de-3634430e2334"
+              },
+              "Permissions-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "payment=(self \"https://checkout.stripe.com\" \"https://connect-js.stripe.com\" \"https://js.stripe.com\" \"https://*.js.stripe.com\" \"https://hooks.stripe.com\")"
+              },
+              "Referrer-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-referrer, strict-origin-when-cross-origin"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=63072000; includeSubDomains"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "CF-RAY": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a6a8093fac25c47e-LAX"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "provider": {
+                      "type": "string"
+                    },
+                    "system_fingerprint": {},
+                    "service_tier": {},
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "logprobs": {},
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "native_finish_reason": {
+                            "type": "string"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "refusal": {},
+                              "reasoning": {
+                                "type": "string"
+                              },
+                              "reasoning_details": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "type": {
+                                      "type": "string"
+                                    },
+                                    "text": {
+                                      "type": "string"
+                                    },
+                                    "format": {
+                                      "type": "string"
+                                    },
+                                    "index": {
+                                      "type": "integer"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "cost": {
+                          "type": "number"
+                        },
+                        "is_byok": {
+                          "type": "boolean"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            },
+                            "video_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "cost_details": {
+                          "type": "object",
+                          "properties": {
+                            "upstream_inference_cost": {
+                              "type": "number"
+                            },
+                            "upstream_inference_prompt_cost": {
+                              "type": "number"
+                            },
+                            "upstream_inference_completions_cost": {
+                              "type": "number"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            },
+                            "image_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "gen-1797364843-MFPe04g5iPwfnGRZ1i9e",
+                  "object": "chat.completion",
+                  "created": 1797364843,
+                  "model": "z-ai/glm-5-turbo",
+                  "provider": "Z.AI",
+                  "system_fingerprint": null,
+                  "service_tier": null,
+                  "choices": [
+                    {
+                      "index": 0,
+                      "logprobs": null,
+                      "finish_reason": "stop",
+                      "native_finish_reason": "stop",
+                      "message": {
+                        "role": "assistant",
+                        "content": "A standard large language model generates human-like text by predicting the next word based on statistical patterns learned from vast training data. In contrast, a reasoning model is explicitly designed to pause, plan, and work through sequential logical steps to solve complex problems and self-correct before providing a final answer.",
+                        "refusal": null,
+                        "reasoning": "1.  **Analyze the Request:**\n    *   Topic: Difference between a Large Language Model (LLM) and a reasoning model.\n    *   Constraint: Exactly two sentences.\n\n2.  **Define the Concepts:**\n    *   **Large Language Model (LLM):** A broad category of AI trained on massive amounts of text to understand, generate, and predict language based on statistical patterns. (e.g., GPT-3, standard Claude). It predicts the next token.\n    *   **Reasoning Model:** A specialized type of model (often built on top of an LLM, like OpenAI's o1) designed to pause, plan, work through logical steps, and self-correct before generating a final answer. It focuses on multi-step logic, math, coding, and complex problem-solving rather than just fluid text generation.\n\n3.  **Drafting the Sentences (Iterative Process):**\n    *   *Draft 1:* A large language model predicts the next word based on statistical patterns learned from vast amounts of text, making it excellent for conversational fluency. In contrast, a reasoning model is specifically designed to pause, plan, and logically work through multi-step problems to verify its own logic before providing an answer.\n    *   *Critique 1:* Fits the two-sentence constraint. Accurately distinguishes between the general pattern-matching of LLMs and the step-by-step logical processing of reasoning models.\n    *   *Draft 2:* A large language model primarily generates text by predicting the next word based on statistical patterns learned from vast datasets. In contrast, a reasoning model is explicitly trained to break down complex problems into sequential logical steps, allowing it to pause, self-correct, and deduce answers before responding.\n    *   *Critique 2:* Very clear, distinct contrast. Let's check sentence length and flow.\n    *   *Sentence 1:* A large language model primarily generates text by predicting the next word based on statistical patterns learned from vast datasets. (20 words)\n    *   *Sentence 2:* In contrast, a reasoning model is explicitly trained to break down complex problems into sequential logical steps, allowing it to pause, self-correct, and deduce answers before responding. (26 words)\n\n4.  **Refining for Maximum Clarity and Conciseness:**\n    *   A standard large language model generates human-like text by predicting the next word based on statistical patterns learned from vast amounts of training data.\n    *   A reasoning model, however, is specifically designed to pause, plan, and work through sequential logical steps to solve complex problems before generating a final answer.\n\n5.  **Final Polish:**\n    \"A standard large language model generates human-like text by predicting the next word based on statistical patterns learned from vast training data. In contrast, a reasoning model is explicitly designed to pause, plan, and work through sequential logical steps to solve complex problems and self-correct before answering.\" (2 sentences. Clear distinction between statistical text generation and deliberate logical step-by-step processing.)\n\n6.  **Verify Constraints:**\n    *   Two sentences? Yes.\n    *   Difference explained? Yes.\n    *   Accurate? Yes (LLM = pattern-matching text generation; Reasoning model = step-by-step logic/deduction).",
+                        "reasoning_details": [
+                          {
+                            "type": "reasoning.text",
+                            "text": "1.  **Analyze the Request:**\n    *   Topic: Difference between a Large Language Model (LLM) and a reasoning model.\n    *   Constraint: Exactly two sentences.\n\n2.  **Define the Concepts:**\n    *   **Large Language Model (LLM):** A broad category of AI trained on massive amounts of text to understand, generate, and predict language based on statistical patterns. (e.g., GPT-3, standard Claude). It predicts the next token.\n    *   **Reasoning Model:** A specialized type of model (often built on top of an LLM, like OpenAI's o1) designed to pause, plan, work through logical steps, and self-correct before generating a final answer. It focuses on multi-step logic, math, coding, and complex problem-solving rather than just fluid text generation.\n\n3.  **Drafting the Sentences (Iterative Process):**\n    *   *Draft 1:* A large language model predicts the next word based on statistical patterns learned from vast amounts of text, making it excellent for conversational fluency. In contrast, a reasoning model is specifically designed to pause, plan, and logically work through multi-step problems to verify its own logic before providing an answer.\n    *   *Critique 1:* Fits the two-sentence constraint. Accurately distinguishes between the general pattern-matching of LLMs and the step-by-step logical processing of reasoning models.\n    *   *Draft 2:* A large language model primarily generates text by predicting the next word based on statistical patterns learned from vast datasets. In contrast, a reasoning model is explicitly trained to break down complex problems into sequential logical steps, allowing it to pause, self-correct, and deduce answers before responding.\n    *   *Critique 2:* Very clear, distinct contrast. Let's check sentence length and flow.\n    *   *Sentence 1:* A large language model primarily generates text by predicting the next word based on statistical patterns learned from vast datasets. (20 words)\n    *   *Sentence 2:* In contrast, a reasoning model is explicitly trained to break down complex problems into sequential logical steps, allowing it to pause, self-correct, and deduce answers before responding. (26 words)\n\n4.  **Refining for Maximum Clarity and Conciseness:**\n    *   A standard large language model generates human-like text by predicting the next word based on statistical patterns learned from vast amounts of training data.\n    *   A reasoning model, however, is specifically designed to pause, plan, and work through sequential logical steps to solve complex problems before generating a final answer.\n\n5.  **Final Polish:**\n    \"A standard large language model generates human-like text by predicting the next word based on statistical patterns learned from vast training data. In contrast, a reasoning model is explicitly designed to pause, plan, and work through sequential logical steps to solve complex problems and self-correct before answering.\" (2 sentences. Clear distinction between statistical text generation and deliberate logical step-by-step processing.)\n\n6.  **Verify Constraints:**\n    *   Two sentences? Yes.\n    *   Difference explained? Yes.\n    *   Accurate? Yes (LLM = pattern-matching text generation; Reasoning model = step-by-step logic/deduction).",
+                            "format": "unknown",
+                            "index": 0
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 30,
+                    "completion_tokens": 739,
+                    "total_tokens": 769,
+                    "cost": 0.002992,
+                    "is_byok": false,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "audio_tokens": 0,
+                      "video_tokens": 0
+                    },
+                    "cost_details": {
+                      "upstream_inference_cost": 0.002992,
+                      "upstream_inference_prompt_cost": 3.6e-05,
+                      "upstream_inference_completions_cost": 0.002956
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 680,
+                      "image_tokens": 0,
+                      "audio_tokens": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "z-ai/glm-5-turbo",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "zAiGlm5Turbo",
+        "x-fern-sdk-group-name": [
+          "Z.ai"
+        ]
+      }
+    }
+  }
+}

@@ -26,7 +26,9 @@ navigation:
           - "alibaba-cloud-api-aliyun.chat":
               - "alibaba-cloud-api-aliyun.chat.deepseekV41Flash"
               - "alibaba-cloud-api-aliyun.chat.deepseekV41Flash1017"
+              - "alibaba-cloud-api-aliyun.chat.deepseekV41Flash1214"
               - "alibaba-cloud-api-aliyun.chat.glm53"
+              - "alibaba-cloud-api-aliyun.chat.glm54"
               - "alibaba-cloud-api-aliyun.chat.qwen306b"
               - "alibaba-cloud-api-aliyun.chat.qwen317b"
               - "alibaba-cloud-api-aliyun.chat.qwen34b"
@@ -40,6 +42,8 @@ navigation:
               - "alibaba-cloud-api-aliyun.chat.qwen38OmniFlash"
               - "alibaba-cloud-api-aliyun.chat.qwen435bA3b"
               - "alibaba-cloud-api-aliyun.chat.kimiK31Pro"
+              - "alibaba-cloud-api-aliyun.chat.qwenImage30"
+              - "alibaba-cloud-api-aliyun.chat.qwenImage30Pro"
               - "alibaba-cloud-api-aliyun.chat.qwenMax"
               - "alibaba-cloud-api-aliyun.chat.qwenMtPlus"
               - "alibaba-cloud-api-aliyun.chat.qwenPlus"
@@ -129,11 +133,15 @@ navigation:
                   - "amazon-bedrock-api.openAi.mantleApi.openaiGpt6Astra"
                   - "amazon-bedrock-api.openAi.mantleApi.openaiGpt56Luna"
                   - "amazon-bedrock-api.openAi.mantleApi.googleGemma431b"
+                  - "amazon-bedrock-api.openAi.mantleApi.googleGemma426bA4b"
                   - "amazon-bedrock-api.openAi.mantleApi.xaiGrok43"
               - "amazon-bedrock-api.openAi.openaiGptOss20b10"
               - "amazon-bedrock-api.openAi.openaiGptOss120b10"
           - "amazon-bedrock-api.xAi":
+              - "amazon-bedrock-api.xAi.xaiGrok46"
               - "amazon-bedrock-api.xAi.xaiGrok43"
+          - "amazon-bedrock-api.zAi":
+              - "amazon-bedrock-api.zAi.zaiGlm5"
       - section: "📌 Anthropic API"
         collapsed: true
         slug: anthropic-api
@@ -250,6 +258,7 @@ navigation:
               - "cerebras-api.🚀GetStarted.chatGptOss120b"
           - "cerebras-api.chat":
               - "cerebras-api.chat.gptOss120b"
+              - "cerebras-api.chat.inkling2Small"
               - "cerebras-api.chat.qwen3827b"
           - "cerebras-api.models":
               - "cerebras-api.models.model"
@@ -275,6 +284,10 @@ navigation:
               - "cohere-api.chat.commandR7b122024"
               - "cohere-api.chat.northMiniCode10"
               - "cohere-api.chat.northSmallTranslate10"
+              - "cohere-api.chat.tinyAyaEarth"
+              - "cohere-api.chat.tinyAyaFire"
+              - "cohere-api.chat.tinyAyaGlobal"
+              - "cohere-api.chat.tinyAyaWater"
           - "cohere-api.dataset":
               - "cohere-api.dataset.createDataset"
               - "cohere-api.dataset.getDatasets"
@@ -380,6 +393,7 @@ navigation:
               - "deepinfra-api.chat.deepseekAiDeepSeekV41Flash"
               - "deepinfra-api.chat.googleGemma34bIt"
               - "deepinfra-api.chat.deepseekAiDeepSeekV41Flash1017"
+              - "deepinfra-api.chat.deepseekAiDeepSeekV41Flash1214"
               - "deepinfra-api.chat.googleGemma312bIt"
               - "deepinfra-api.chat.googleGemma327bIt"
               - "deepinfra-api.chat.googleGemma426BA4BIt"
@@ -437,7 +451,10 @@ navigation:
               - "deepinfra-api.chat.qwenQwen3Reranker8B"
               - "deepinfra-api.chat.qwenQwen3824TA95B"
               - "deepinfra-api.chat.qwenQwen3827B"
+              - "deepinfra-api.chat.qwenQwen435BA3B"
+              - "deepinfra-api.chat.qwenQwen4Max"
               - "deepinfra-api.chat.tencentHy4Preview"
+              - "deepinfra-api.chat.thinkingmachinesInkling2Mini"
               - "deepinfra-api.chat.thinkingmachinesInkling2Small"
               - "deepinfra-api.chat.xiaomiMiMoMiMoV26Pro"
               - "deepinfra-api.chat.zaiOrgGLM51"
@@ -581,23 +598,32 @@ navigation:
           - "fireworks-ai-api.chat":
               - "fireworks-ai-api.chat.deepseekV4p1Flash"
               - "fireworks-ai-api.chat.deepseekV4p1Flash1017"
+              - "fireworks-ai-api.chat.deepseekV4p1Flash1214"
               - "fireworks-ai-api.chat.ember1"
               - "fireworks-ai-api.chat.glm5p3"
               - "fireworks-ai-api.chat.glm5p3Flash"
               - "fireworks-ai-api.chat.gptOss120b"
+              - "fireworks-ai-api.chat.hy4Flash"
+              - "fireworks-ai-api.chat.inkling2Mini"
+              - "fireworks-ai-api.chat.inkling2Small"
               - "fireworks-ai-api.chat.kimiK3"
               - "fireworks-ai-api.chat.kimiK3p1Pro"
               - "fireworks-ai-api.chat.minimaxM3"
               - "fireworks-ai-api.chat.minimaxM3p1Flash"
               - "fireworks-ai-api.chat.museSparkOpen"
+              - "fireworks-ai-api.chat.nemotronLightning3p530bA3b"
               - "fireworks-ai-api.chat.qwen3p82p4tA95b"
+              - "fireworks-ai-api.chat.qwen4Max"
           - "fireworks-ai-api.embeddings":
               - "fireworks-ai-api.embeddings.nomicAiNomicEmbedTextV15"
+              - "fireworks-ai-api.embeddings.qwen3Embedding8b"
           - "fireworks-ai-api.responses":
               - "fireworks-ai-api.responses.deepseekV4p1Flash"
               - "fireworks-ai-api.responses.glm5p3"
           - "fireworks-ai-api.systemOne":
               - "fireworks-ai-api.systemOne.accountsFireworksModelsRune"
+          - "fireworks-ai-api.rerank":
+              - "fireworks-ai-api.rerank.qwen3Reranker8b"
       - section: "📌 Google Gemini API & Vertex AI API"
         collapsed: true
         slug: google-gemini-api-vertex-ai-api
@@ -710,6 +736,8 @@ navigation:
           - "groq-api.speechToText":
               - "groq-api.speechToText.whisperLargeV3"
               - "groq-api.speechToText.whisperLargeV3Turbo"
+          - "groq-api.textToSpeech":
+              - "groq-api.textToSpeech.canopylabsOrpheusV1English"
       - section: "📌 Hugging Face API"
         collapsed: true
         slug: hugging-face-api
@@ -721,11 +749,13 @@ navigation:
               - "hugging-face-api.🚀GetStarted.chatGptOss120bViaCerebras"
           - "hugging-face-api.chat":
               - "hugging-face-api.chat.deepseekAiDeepSeekV41Flash1017"
+              - "hugging-face-api.chat.deepseekAiDeepSeekV41Flash1214"
               - "hugging-face-api.chat.inclusionAILing31Flash"
               - "hugging-face-api.chat.metaModelsMuseSparkOpen816BA42B"
               - "hugging-face-api.chat.miniMaxAIMiniMaxM31Flash"
               - "hugging-face-api.chat.moonshotaiKimiK31Pro"
               - "hugging-face-api.chat.qwenQwen38FlashNextFP8"
+              - "hugging-face-api.chat.qwenQwen435BA3B"
               - "hugging-face-api.chat.reflectionBeam10501BA23B"
               - "hugging-face-api.chat.thinkingmachinesInkling2Small"
           - "hugging-face-api.huggingFaceSpaces":
@@ -1048,6 +1078,10 @@ navigation:
               - "mistral-ai-api.agents.handoffs"
               - "mistral-ai-api.agents.updateAgent"
               - "mistral-ai-api.agents.conversation"
+          - "mistral-ai-api.audio":
+              - "mistral-ai-api.audio.voxtralMiniTranscribe3"
+              - "mistral-ai-api.audio.voxtralMiniTts3"
+              - "mistral-ai-api.audio.voxtralSmallTranscribe3"
           - "mistral-ai-api.batch":
               - "mistral-ai-api.batch.getBatchJobs"
               - "mistral-ai-api.batch.createBatchJob"
@@ -1056,6 +1090,7 @@ navigation:
           - "mistral-ai-api.chat":
               - "mistral-ai-api.chat.codestral2508"
               - "mistral-ai-api.chat.codestralLatest"
+              - "mistral-ai-api.chat.deepseekV41Flash1017"
               - "mistral-ai-api.chat.devstral2512"
               - "mistral-ai-api.chat.labsLeanstral15"
               - "mistral-ai-api.chat.ministral3bLatest"
@@ -1086,6 +1121,7 @@ navigation:
               - "mistral-ai-api.chat.voxtralMiniLatest"
               - "mistral-ai-api.chat.voxtralSmallLatest"
               - "mistral-ai-api.chat.zaiGlm53"
+              - "mistral-ai-api.chat.zaiGlm53Flash"
               - "mistral-ai-api.chat.zaiGlm54"
           - "mistral-ai-api.classifiers":
               - "mistral-ai-api.classifiers.moderations"
@@ -1108,6 +1144,7 @@ navigation:
               - "mistral-ai-api.models.unarchiveFineTunedModel"
           - "mistral-ai-api.ocr":
               - "mistral-ai-api.ocr.mistralOcrLatest"
+              - "mistral-ai-api.ocr.mistralOcr41"
       - section: "📌 Moonshot AI API (Kimi)"
         collapsed: true
         slug: moonshot-ai-api-kimi
@@ -1147,16 +1184,21 @@ navigation:
               - "nebius-ai-api.chat.moonshotaiKimiK31Pro"
               - "nebius-ai-api.chat.nvidiaNemotron3Ultra550bA55b"
               - "nebius-ai-api.chat.nvidiaNemotron35SuperVL"
+              - "nebius-ai-api.chat.nvidiaNemotron35Lightning"
               - "nebius-ai-api.chat.nvidiaNVIDIANemotron3Nano30BA3B"
               - "nebius-ai-api.chat.openaiGptOss120b"
+              - "nebius-ai-api.chat.qwenQwen3827B"
               - "nebius-ai-api.chat.reflectionBeam"
               - "nebius-ai-api.chat.thinkingmachinesInkling2Small"
               - "nebius-ai-api.chat.zaiOrgGLM53"
+              - "nebius-ai-api.chat.zaiOrgGLM53Flash"
               - "nebius-ai-api.chat.zaiOrgGLM54"
           - "nebius-ai-api.models":
               - "nebius-ai-api.models.models"
           - "nebius-ai-api.responses":
               - "nebius-ai-api.responses.deepseekAiDeepSeekV41Flash1017"
+          - "nebius-ai-api.embeddings":
+              - "nebius-ai-api.embeddings.qwenQwen3Embedding8B"
       - section: "📌 Novita API"
         collapsed: true
         slug: novita-api
@@ -1177,6 +1219,7 @@ navigation:
           - "novita-api.chat":
               - "novita-api.chat.deepseekDeepseekV41Flash"
               - "novita-api.chat.deepseekDeepseekV41Flash1017"
+              - "novita-api.chat.deepseekDeepseekV41Flash1214"
               - "novita-api.chat.deepseekDeepseekV3"
               - "novita-api.chat.metaLlamaLlama318bInstruct"
               - "novita-api.chat.metaLlamaLlama3370bInstruct"
@@ -1187,7 +1230,10 @@ navigation:
               - "novita-api.chat.minimaxaiMinimaxM180k"
               - "novita-api.chat.moonshotaiKimiK3"
               - "novita-api.chat.moonshotaiKimiK31Pro"
+              - "novita-api.chat.moonshotaiKimiK31ProHighspeed"
               - "novita-api.chat.openaiGptOss120b"
+              - "novita-api.chat.qwenQwen435bA3b"
+              - "novita-api.chat.qwenQwen4Max"
               - "novita-api.chat.stepfunStep5Preview"
               - "novita-api.chat.tencentHy4"
               - "novita-api.chat.tencentHy4Preview"
@@ -1210,7 +1256,7 @@ navigation:
           - nvidia-ai-api
         contents:
           - "nvidia-ai-api.🚀GetStarted":
-              - "nvidia-ai-api.🚀GetStarted.chatNvidiaNemotron3Super120bA12b"
+              - "nvidia-ai-api.🚀GetStarted.chatNvidiaNemotron35Lightning30bA3b"
           - "nvidia-ai-api.chat":
               - "nvidia-ai-api.chat.deepseekAiDeepseekV41Flash"
               - "nvidia-ai-api.chat.googleCodegemma7b"
@@ -1222,15 +1268,17 @@ navigation:
               - "nvidia-ai-api.chat.minimaxaiMinimaxM31Flash"
               - "nvidia-ai-api.chat.mistralaiMistralLarge"
               - "nvidia-ai-api.chat.mistralaiMistralLarge41tA52b"
+              - "nvidia-ai-api.chat.moonshotaiKimiK31Pro"
               - "nvidia-ai-api.chat.nvMistralaiMistralNemo12bInstruct"
               - "nvidia-ai-api.chat.nvidiaLlama31NemotronUltra253bV1"
-              - "nvidia-ai-api.chat.nvidiaNemotron3Super120bA12b"
               - "nvidia-ai-api.chat.nvidiaNemotron3Ultra550bA55b"
               - "nvidia-ai-api.chat.nvidiaNemotron35BoltE4b"
               - "nvidia-ai-api.chat.nvidiaNemotron35Lightning30bA3b"
               - "nvidia-ai-api.chat.nvidiaNemotron4340bInstruct"
               - "nvidia-ai-api.chat.openaiGptOss20b"
+              - "nvidia-ai-api.chat.qwenQwen435bA3b"
               - "nvidia-ai-api.chat.stepfunAiStep5Preview"
+              - "nvidia-ai-api.chat.thinkingmachinesInkling2Small"
           - "nvidia-ai-api.imageGeneration":
               - "nvidia-ai-api.imageGeneration.stabilityaiSdxlTurbo"
           - "nvidia-ai-api.videoGeneration":
@@ -1344,6 +1392,7 @@ navigation:
                   - "openai-api.chat.gptModels.gpt61Terra"
                   - "openai-api.chat.gptModels.gpt62Astra"
                   - "openai-api.chat.gptModels.gpt62Sol"
+                  - "openai-api.chat.gptModels.gpt63Astra"
           - "openai-api.embeddings":
               - "openai-api.embeddings.textEmbedding3Large"
               - "openai-api.embeddings.textEmbedding3Small"
@@ -1377,6 +1426,7 @@ navigation:
           - "openai-api.moderations":
               - "openai-api.moderations.moderations"
           - "openai-api.responses":
+              - "openai-api.responses.gpt63Astra"
               - "openai-api.responses.gpt62Astra"
               - "openai-api.responses.gpt62Sol"
               - "openai-api.responses.gpt6Astra"
@@ -1450,6 +1500,7 @@ navigation:
               - "openrouter-api.deepSeek.deepseekDeepseekChat"
               - "openrouter-api.deepSeek.deepseekDeepseekV41Flash"
               - "openrouter-api.deepSeek.deepseekDeepseekV41Flash1017"
+              - "openrouter-api.deepSeek.deepseekDeepseekV41Flash1214"
           - "openrouter-api.embeddings":
               - "openrouter-api.embeddings.baaiBgeBaseEnV15"
               - "openrouter-api.embeddings.baaiBgeLargeEnV15"
@@ -1486,6 +1537,7 @@ navigation:
               - "openrouter-api.gpt.openaiGpt61Terra"
               - "openrouter-api.gpt.openaiGpt61TerraPro"
               - "openrouter-api.gpt.openaiGptOss120b"
+              - "openrouter-api.gpt.openaiGpt63Astra"
           - "openrouter-api.grok":
               - "openrouter-api.grok.xAiGrok47"
           - "openrouter-api.llama":
@@ -1501,6 +1553,7 @@ navigation:
           - "openrouter-api.miniMax":
               - "openrouter-api.miniMax.minimaxMinimaxM3"
               - "openrouter-api.miniMax.minimaxMinimaxM31Flash"
+              - "openrouter-api.miniMax.minimaxMinimaxM4"
           - "openrouter-api.mistral":
               - "openrouter-api.mistral.mistralaiMistralLarge"
               - "openrouter-api.mistral.mistralaiMistralLarge40"
@@ -1516,6 +1569,8 @@ navigation:
               - "openrouter-api.nvidia.nvidiaNemotron3Ultra550bA55bFree"
               - "openrouter-api.nvidia.nvidiaNemotron35SuperVl"
           - "openrouter-api.qwen":
+              - "openrouter-api.qwen.qwenQwen4Max"
+              - "openrouter-api.qwen.qwenQwen435bA3b"
               - "openrouter-api.qwen.qwenQwen38Max0902"
               - "openrouter-api.qwen.qwenQwen2572bInstruct"
               - "openrouter-api.qwen.qwenQwen25Coder32bInstruct"
@@ -1532,12 +1587,15 @@ navigation:
               - "openrouter-api.tencent.tencentHy4"
               - "openrouter-api.tencent.tencentHy4Preview"
           - "openrouter-api.thinkingMachines":
+              - "openrouter-api.thinkingMachines.thinkingmachinesInkling2Mini"
               - "openrouter-api.thinkingMachines.thinkingmachinesInkling2Small"
           - "openrouter-api.xiaomi":
               - "openrouter-api.xiaomi.xiaomiMimoV26Pro"
           - "openrouter-api.zAi":
               - "openrouter-api.zAi.zAiGlm46Exacto"
+              - "openrouter-api.zAi.zAiGlm5Turbo"
               - "openrouter-api.zAi.zAiGlm53"
+              - "openrouter-api.zAi.zAiGlm54"
       - section: "📌 Perplexity AI API"
         collapsed: true
         slug: perplexity-ai-api
@@ -1579,6 +1637,11 @@ navigation:
               - "reka-ai-api.🚀GetStarted.chatRekaEdge2603"
           - "reka-ai-api.chat":
               - "reka-ai-api.chat.deepseek41Flash20261017"
+              - "reka-ai-api.chat.ergo"
+              - "reka-ai-api.chat.glm53"
+              - "reka-ai-api.chat.inkling2Small"
+              - "reka-ai-api.chat.kimiK31Pro"
+              - "reka-ai-api.chat.qwen3827b"
               - "reka-ai-api.chat.rekaEdge2603"
               - "reka-ai-api.chat.rekaFlash"
               - "reka-ai-api.chat.rekaFlash3"
@@ -1644,6 +1707,7 @@ navigation:
               - "sambanova-api.🚀GetStarted.chatMiniMaxM31Flash"
           - "sambanova-api.chat":
               - "sambanova-api.chat.gemma431BIt"
+              - "sambanova-api.chat.gLM53"
               - "sambanova-api.chat.gptOss120b"
               - "sambanova-api.chat.miniMaxM31Flash"
       - section: "📌 SiliconFlow API"
@@ -1722,6 +1786,10 @@ navigation:
         contents:
           - "stepfun-api.🚀GetStarted":
               - "stepfun-api.🚀GetStarted.chatStep5Preview"
+          - "stepfun-api.audio":
+              - "stepfun-api.audio.stepaudio3Tts"
+              - "stepfun-api.audio.stepaudio3MusicPreviewSubmit"
+              - "stepfun-api.audio.stepaudio3MusicPreviewQuery"
           - "stepfun-api.chat":
               - "stepfun-api.chat.step35Flash"
               - "stepfun-api.chat.step37Flash"
@@ -1952,6 +2020,8 @@ navigation:
         contents:
           - "xiaomi-mimo-api.🚀GetStarted":
               - "xiaomi-mimo-api.🚀GetStarted.chatMimoV26Pro"
+          - "xiaomi-mimo-api.audio":
+              - "xiaomi-mimo-api.audio.mimoV25Tts"
           - "xiaomi-mimo-api.chat":
               - "xiaomi-mimo-api.chat.mimoV25"
               - "xiaomi-mimo-api.chat.mimoV25Pro"
@@ -1969,6 +2039,7 @@ navigation:
               - "z-ai-api-glm.🚀GetStarted.chatGlm53"
           - "z-ai-api-glm.chat":
               - "z-ai-api-glm.chat.glm5"
+              - "z-ai-api-glm.chat.glm5Turbo"
               - "z-ai-api-glm.chat.glm51"
               - "z-ai-api-glm.chat.glm52"
               - "z-ai-api-glm.chat.glm53"

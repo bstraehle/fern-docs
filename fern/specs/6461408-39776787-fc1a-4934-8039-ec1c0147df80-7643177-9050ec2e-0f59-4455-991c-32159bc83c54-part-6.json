@@ -1,0 +1,335 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Reka AI API",
+    "version": "1.0.0",
+    "description": "### About Reka AI\n\n\"Reka AI builds natively multimodal models (Spark, Edge, Flash, Core) for video, image, audio, and text.\"\n\nReka builds its own multimodal models and serves them through an OpenAI-compatible API. On the workspace overview it is listed under **Model makers**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Reka AI Account: [https://platform.reka.ai/](https://platform.reka.ai/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `reka_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:reka_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://docs.reka.ai/chat/overview](https://docs.reka.ai/chat/overview)\n    \n- Models: [https://docs.reka.ai/chat/models](https://docs.reka.ai/chat/models)\n    \n"
+  },
+  "servers": [
+    {
+      "url": "https://api.reka.ai/v1"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "kimi-k3.1-pro",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:00:32 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1314
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "67565329-b58e-43f0-878a-fff153fb7206"
+              },
+              "ratelimit-limit": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 120
+              },
+              "ratelimit-remaining": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 29
+              },
+              "ratelimit-reset": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 0
+              },
+              "x-ratelimit-limit-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 120
+              },
+              "x-ratelimit-remaining-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 29
+              },
+              "x-ratelimit-reset-requests": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0s"
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-store, no-cache"
+              },
+              "x-trace-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "6b219c5f000000002dcfb7a9802112bd"
+              },
+              "vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Origin"
+              },
+              "cf-cache-status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "Server-Timing": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cfEdge;dur=35,cfOrigin;dur=965"
+              },
+              "CF-RAY": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a6a808f6fea66a2a-LAX"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "refusal": {},
+                              "audio": {},
+                              "function_call": {},
+                              "reasoning": {}
+                            }
+                          },
+                          "logprobs": {},
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "stop_reason": {
+                            "type": "integer"
+                          },
+                          "token_ids": {},
+                          "routed_experts": {},
+                          "weight_versions": {}
+                        }
+                      }
+                    },
+                    "service_tier": {},
+                    "system_fingerprint": {
+                      "type": "string"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "created_cache_tokens": {
+                              "type": "integer"
+                            },
+                            "multimodal_tokens": {}
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "reasoning_tokens": {
+                          "type": "integer"
+                        }
+                      }
+                    },
+                    "prompt_logprobs": {},
+                    "prompt_token_ids": {},
+                    "prompt_text": {},
+                    "kv_transfer_params": {},
+                    "ec_transfer_params": {},
+                    "metrics": {}
+                  }
+                },
+                "example": {
+                  "id": "chatcmpl-67565329-b58e-43f0-878a-fff153fb7206",
+                  "object": "chat.completion",
+                  "created": 1797364832,
+                  "model": "kimi-k3.1-pro",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model (LLM) is a type of AI system trained on vast amounts of text data to predict and generate human-like language, enabling it to answer questions, write content, and perform language-based tasks. A reasoning model, while often built on an LLM foundation, is specifically optimized or trained to break down complex problems into logical steps and perform more deliberate, multi-step thinking to solve tasks requiring advanced logic, mathematics, or planning.",
+                        "refusal": null,
+                        "audio": null,
+                        "function_call": null,
+                        "reasoning": null
+                      },
+                      "logprobs": null,
+                      "finish_reason": "stop",
+                      "stop_reason": 163586,
+                      "token_ids": null,
+                      "routed_experts": null,
+                      "weight_versions": null
+                    }
+                  ],
+                  "service_tier": null,
+                  "system_fingerprint": "vllm-0.1.dev24218+g78e9a0c28-tp8-bec8db60",
+                  "usage": {
+                    "prompt_tokens": 39,
+                    "total_tokens": 136,
+                    "completion_tokens": 97,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "created_cache_tokens": 0,
+                      "multimodal_tokens": null
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 0
+                    },
+                    "reasoning_tokens": 0
+                  },
+                  "prompt_logprobs": null,
+                  "prompt_token_ids": null,
+                  "prompt_text": null,
+                  "kv_transfer_params": null,
+                  "ec_transfer_params": null,
+                  "metrics": null
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "stream": {
+                    "type": "boolean"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "model": "kimi-k3.1-pro",
+                "stream": false,
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "kimiK31Pro",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    }
+  }
+}

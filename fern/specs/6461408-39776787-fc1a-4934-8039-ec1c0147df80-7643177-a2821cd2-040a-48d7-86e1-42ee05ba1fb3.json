@@ -7,265 +7,7 @@
   },
   "servers": [
     {
-      "url": "https://iam.cloud.ibm.com"
-    },
-    {
-      "url": "https://us-south.ml.cloud.ibm.com"
-    },
-    {
-      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
-    },
-    {
-      "url": "https://bedrock-mantle.us-west-2.api.aws"
-    },
-    {
-      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
-    },
-    {
-      "url": "https://api.example.com"
-    },
-    {
-      "url": "https://api.groq.com/openai/v1"
-    },
-    {
-      "url": "https://generativelanguage.googleapis.com/v1beta"
-    },
-    {
-      "url": "https://aiplatform.googleapis.com"
-    },
-    {
-      "url": "https://us-central1-aiplatform.googleapis.com/v1"
-    },
-    {
       "url": "https://api.mistral.ai/v1"
-    },
-    {
-      "url": "https://api.cohere.ai/v2"
-    },
-    {
-      "url": "https://api.cohere.ai/v1"
-    },
-    {
-      "url": "https://api.anthropic.com/v1"
-    },
-    {
-      "url": "https://api.stability.ai"
-    },
-    {
-      "url": "https://api.deepgram.com/v1"
-    },
-    {
-      "url": "https://api.together.xyz/v1"
-    },
-    {
-      "url": "https://api.together.ai"
-    },
-    {
-      "url": "https://integrate.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://ai.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/openai"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/inference"
-    },
-    {
-      "url": "https://api.perplexity.ai"
-    },
-    {
-      "url": "https://api.fireworks.ai/inference/v1"
-    },
-    {
-      "url": "https://api.fireworks.ai/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/cerebras/v1"
-    },
-    {
-      "url": "https://router.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-openai-assistants.hf.space"
-    },
-    {
-      "url": "https://bstraehle-gaia.hf.space"
-    },
-    {
-      "url": "https://api-inference.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-advanced-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/fireworks-ai/v1"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/groq/openai/v1"
-    },
-    {
-      "url": "https://bstraehle-agentic-ai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/nebius/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/novita/v3/openai"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/together/v1"
-    },
-    {
-      "url": "https://api.openai.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com"
-    },
-    {
-      "url": "http://localhost:11434/api"
-    },
-    {
-      "url": "https://ollama.com/api"
-    },
-    {
-      "url": "https://ollama.com"
-    },
-    {
-      "url": "https://api.x.ai/v1"
-    },
-    {
-      "url": "https://api.deepseek.com/v1"
-    },
-    {
-      "url": "https://api.cerebras.ai/v1"
-    },
-    {
-      "url": "https://api.sambanova.ai/v1"
-    },
-    {
-      "url": "https://api.novita.ai/v3/openai"
-    },
-    {
-      "url": "https://api.novita.ai/v3"
-    },
-    {
-      "url": "https://api.novita.ai/v3beta"
-    },
-    {
-      "url": "https://queue.fal.run/fal-ai"
-    },
-    {
-      "url": "https://queue.fal.run"
-    },
-    {
-      "url": "https://openrouter.ai/api/v1"
-    },
-    {
-      "url": "https://openrouter.ai"
-    },
-    {
-      "url": "https://api.studio.nebius.ai/v1"
-    },
-    {
-      "url": "https://api.edenai.run/v2"
-    },
-    {
-      "url": "https://api.reka.ai/v1"
-    },
-    {
-      "url": "http://localhost:12434/engines/llama.cpp/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
-    },
-    {
-      "url": "https://api.voyageai.com/v1"
-    },
-    {
-      "url": "https://api.meta.ai/v1"
-    },
-    {
-      "url": "https://api.typesafe.ai/v1"
-    },
-    {
-      "url": "https://api.z.ai/api/paas/v4"
-    },
-    {
-      "url": "https://api.xiaomimimo.com/v1"
-    },
-    {
-      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
-    },
-    {
-      "url": "https://api.stepfun.ai/v1"
-    },
-    {
-      "url": "https://api.moonshot.ai/v1"
-    },
-    {
-      "url": "https://api.minimax.io"
-    },
-    {
-      "url": "https://api.bfl.ai/v1"
-    },
-    {
-      "url": "https://api.dev.runwayml.com/v1"
-    },
-    {
-      "url": "https://agents.lumalabs.ai/v1"
-    },
-    {
-      "url": "https://api.assemblyai.com/v2"
-    },
-    {
-      "url": "https://api.cartesia.ai"
-    },
-    {
-      "url": "https://api.ant-ling.com/v1"
-    },
-    {
-      "url": "https://api.reflection.ai/openai/v1"
-    },
-    {
-      "url": "https://api.upstage.ai/v1"
-    },
-    {
-      "url": "https://inference.celeris.ai"
-    },
-    {
-      "url": "https://api.siliconflow.com/v1"
-    },
-    {
-      "url": "https://api.elevenlabs.io/v1"
     }
   ],
   "paths": {
@@ -281,6 +23,12 @@
                   "type": "string"
                 },
                 "example": "Sat, 17 Oct 2026 18:03:41 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
               },
               "Content-Length": {
                 "schema": {
@@ -308,9 +56,9 @@
               },
               "x-max-retry-attempts-reached": {
                 "schema": {
-                  "type": "boolean"
+                  "type": "string"
                 },
-                "example": false
+                "example": "false"
               },
               "x-ratelimit-limit-tokens-minute": {
                 "schema": {
@@ -470,9 +218,7 @@
                               "role": {
                                 "type": "string"
                               },
-                              "tool_calls": {
-                                "type": "null"
-                              },
+                              "tool_calls": {},
                               "content": {
                                 "type": "array",
                                 "items": {
@@ -503,12 +249,8 @@
                               }
                             }
                           },
-                          "logprobs": {
-                            "type": "null"
-                          },
-                          "prompt_logprobs": {
-                            "type": "null"
-                          }
+                          "logprobs": {},
+                          "prompt_logprobs": {}
                         }
                       }
                     }
@@ -677,18 +419,7 @@
         "x-fern-sdk-group-name": [
           "Agents"
         ]
-      },
-      "parameters": [
-        {
-          "name": "temp.agent_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.agent_id}}"
-        }
-      ]
+      }
     },
     "/conversations": {
       "post": {
@@ -722,6 +453,415 @@
         "x-fern-sdk-method-name": "conversation",
         "x-fern-sdk-group-name": [
           "Agents"
+        ]
+      }
+    },
+    "/audio/transcriptions": {
+      "post": {
+        "summary": "voxtral-mini-transcribe-3",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:46:16 GMT"
+              },
+              "content-type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "content-length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 5247
+              },
+              "mistral-correlation-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "01a27b74-a7d1-7afa-a2f9-613be997b92c"
+              },
+              "x-kong-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "01a27b74-a7d1-7afa-a2f9-613be997b92c"
+              },
+              "x-max-retry-attempts-reached": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "false"
+              },
+              "x-ratelimit-limit-audio-seconds-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 7200
+              },
+              "x-ratelimit-remaining-audio-seconds-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 6919
+              },
+              "x-ratelimit-audio-seconds-query-cost": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 281
+              },
+              "x-ratelimit-limit-req-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 360
+              },
+              "x-ratelimit-remaining-req-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 359
+              },
+              "x-envoy-upstream-service-time": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 4378
+              },
+              "server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "access-control-allow-origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "x-kong-upstream-latency": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 4380
+              },
+              "x-kong-proxy-latency": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 11
+              },
+              "cf-cache-status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "strict-transport-security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=15552000; includeSubDomains; preload"
+              },
+              "x-content-type-options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "cf-ray": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a6a84bdf1e398c16-LAX"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "model": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    },
+                    "language": {},
+                    "segments": {
+                      "type": "array",
+                      "items": {}
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_audio_seconds": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "service_tier": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "finish_reason": {}
+                  }
+                },
+                "example": {
+                  "model": "voxtral-mini-transcribe-3",
+                  "text": "Smoke from hundreds of wildfires in Canada is triggering air quality alerts throughout the U.S. Skylines from Maine to Maryland to Minnesota are gray and smoggy. And in some places, the air quality wa... (4,959 characters)",
+                  "language": null,
+                  "segments": [],
+                  "usage": {
+                    "prompt_audio_seconds": 281,
+                    "prompt_tokens": 3,
+                    "total_tokens": 4804,
+                    "completion_tokens": 1051,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "audio_tokens": 3750
+                    },
+                    "service_tier": "standard"
+                  },
+                  "finish_reason": null
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string",
+                    "example": "voxtral-mini-transcribe-3"
+                  },
+                  "file_url": {
+                    "type": "string",
+                    "example": "https://raw.githubusercontent.com/AssemblyAI-Community/audio-examples/main/20230607_me_canadian_wildfires.mp3"
+                  }
+                }
+              },
+              "example": {
+                "model": "voxtral-mini-transcribe-3",
+                "file_url": "https://raw.githubusercontent.com/AssemblyAI-Community/audio-examples/main/20230607_me_canadian_wildfires.mp3"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "voxtralMiniTranscribe3",
+        "x-fern-sdk-group-name": [
+          "Audio"
+        ]
+      }
+    },
+    "/audio/speech": {
+      "post": {
+        "summary": "voxtral-mini-tts-3",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:45:42 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 62169
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "mistral-correlation-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "01a27b74-2e46-7e6c-a2fe-8603e1309580"
+              },
+              "x-kong-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "01a27b74-2e46-7e6c-a2fe-8603e1309580"
+              },
+              "x-ratelimit-limit-input-characters-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 24000
+              },
+              "x-ratelimit-remaining-input-characters-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 23921
+              },
+              "x-ratelimit-input-characters-query-cost": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 79
+              },
+              "x-envoy-upstream-service-time": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1046
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "access-control-allow-origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "x-kong-upstream-latency": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1077
+              },
+              "x-kong-proxy-latency": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 15
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "cf-cache-status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=15552000; includeSubDomains; preload"
+              },
+              "CF-RAY": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a6a84b1cbbf9d9df-LAX"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "audio_data": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "example": {
+                  "audio_data": "SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYyLjEyLjEwMgAAAAAAAAAAAAAA//NwwAAAAAAAAAAAAFhpbmcAAAAPAAAA9AAAtekAAwUHCA0PEhQWGh0gIiUnKiwuMzQ2OTw+QkVJTU9SVVdYW15gY2RoaW1vcXV3eXt+gIOGiIyOj5CUlpicnqGjqautsLK2uLu9v8PG... (62,152 characters)"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "response_format": {
+                    "type": "string"
+                  },
+                  "voice_id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "model": "voxtral-mini-tts-3",
+                "input": "Generative AI turns a simple prompt into text, images, speech, music and video.",
+                "response_format": "mp3",
+                "voice_id": "en_paul_neutral"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "voxtralMiniTts3",
+        "x-fern-sdk-group-name": [
+          "Audio"
         ]
       }
     },
@@ -800,18 +940,7 @@
         "x-fern-sdk-group-name": [
           "Batch"
         ]
-      },
-      "parameters": [
-        {
-          "name": "job_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.id}}"
-        }
-      ]
+      }
     },
     "/batch/jobs/{job_id}/cancel": {
       "post": {
@@ -821,18 +950,7 @@
         "x-fern-sdk-group-name": [
           "Batch"
         ]
-      },
-      "parameters": [
-        {
-          "name": "job_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.id}}"
-        }
-      ]
+      }
     },
     "/ocr": {
       "post": {
@@ -854,8 +972,7 @@
                         "type": "string"
                       },
                       "document_url": {
-                        "type": "string",
-                        "format": "uri"
+                        "type": "string"
                       }
                     }
                   },
@@ -1015,7 +1132,8 @@
                     "format": "binary"
                   }
                 }
-              }
+              },
+              "example": {}
             }
           }
         },
@@ -1042,17 +1160,6 @@
           "Files"
         ]
       },
-      "parameters": [
-        {
-          "name": "file_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.file_id}}"
-        }
-      ],
       "delete": {
         "summary": "Delete File",
         "responses": {},
@@ -1114,7 +1221,8 @@
                               "type": "string"
                             },
                             "parameters": {
-                              "type": "object"
+                              "type": "object",
+                              "properties": {}
                             }
                           }
                         }
@@ -1185,18 +1293,7 @@
         "x-fern-sdk-group-name": [
           "Files"
         ]
-      },
-      "parameters": [
-        {
-          "name": "file_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "{{temp.file_id}}"
-        }
-      ]
+      }
     },
     "/models": {
       "get": {
@@ -1217,17 +1314,6 @@
           "Models"
         ]
       },
-      "parameters": [
-        {
-          "name": "model_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "TODO"
-        }
-      ],
       "delete": {
         "summary": "Delete Model",
         "responses": {},
@@ -1266,18 +1352,7 @@
         "x-fern-sdk-group-name": [
           "Models"
         ]
-      },
-      "parameters": [
-        {
-          "name": "model_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "TODO"
-        }
-      ]
+      }
     },
     "/fine_tuning/models/{model_id}/archive": {
       "post": {
@@ -1313,17 +1388,6 @@
           "Models"
         ]
       },
-      "parameters": [
-        {
-          "name": "model_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "TODO"
-        }
-      ],
       "delete": {
         "summary": "Unarchive Fine Tuned Model",
         "responses": {},
@@ -1333,18 +1397,5 @@
         ]
       }
     }
-  },
-  "components": {
-    "securitySchemes": {
-      "BearerAuth": {
-        "type": "http",
-        "scheme": "bearer"
-      }
-    }
-  },
-  "security": [
-    {
-      "BearerAuth": []
-    }
-  ]
+  }
 }

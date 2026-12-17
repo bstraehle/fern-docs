@@ -7,264 +7,6 @@
   },
   "servers": [
     {
-      "url": "https://iam.cloud.ibm.com"
-    },
-    {
-      "url": "https://us-south.ml.cloud.ibm.com"
-    },
-    {
-      "url": "https://ca-tor.ml.cloud.ibm.com/ml/gateway/v1"
-    },
-    {
-      "url": "https://bedrock-mantle.us-west-2.api.aws"
-    },
-    {
-      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
-    },
-    {
-      "url": "https://api.example.com"
-    },
-    {
-      "url": "https://api.groq.com/openai/v1"
-    },
-    {
-      "url": "https://generativelanguage.googleapis.com/v1beta"
-    },
-    {
-      "url": "https://aiplatform.googleapis.com"
-    },
-    {
-      "url": "https://us-central1-aiplatform.googleapis.com/v1"
-    },
-    {
-      "url": "https://api.mistral.ai/v1"
-    },
-    {
-      "url": "https://api.cohere.ai/v2"
-    },
-    {
-      "url": "https://api.cohere.ai/v1"
-    },
-    {
-      "url": "https://api.anthropic.com/v1"
-    },
-    {
-      "url": "https://api.stability.ai"
-    },
-    {
-      "url": "https://api.deepgram.com/v1"
-    },
-    {
-      "url": "https://api.together.xyz/v1"
-    },
-    {
-      "url": "https://api.together.ai"
-    },
-    {
-      "url": "https://integrate.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://ai.api.nvidia.com/v1"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/openai"
-    },
-    {
-      "url": "https://api.deepinfra.com/v1/inference"
-    },
-    {
-      "url": "https://api.perplexity.ai"
-    },
-    {
-      "url": "https://api.fireworks.ai/inference/v1"
-    },
-    {
-      "url": "https://api.fireworks.ai/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/cerebras/v1"
-    },
-    {
-      "url": "https://router.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-openai-assistants.hf.space"
-    },
-    {
-      "url": "https://bstraehle-gaia.hf.space"
-    },
-    {
-      "url": "https://api-inference.huggingface.co"
-    },
-    {
-      "url": "https://bstraehle-advanced-rag.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-crewai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/fireworks-ai/v1"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/groq/openai/v1"
-    },
-    {
-      "url": "https://bstraehle-agentic-ai.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/nebius/v1"
-    },
-    {
-      "url": "https://router.huggingface.co/novita/v3/openai"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-langgraph-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-chess.hf.space"
-    },
-    {
-      "url": "https://bstraehle-multi-agent-ai-autogen-coding.hf.space"
-    },
-    {
-      "url": "https://router.huggingface.co/together/v1"
-    },
-    {
-      "url": "https://api.openai.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com/v1"
-    },
-    {
-      "url": "https://api.replicate.com"
-    },
-    {
-      "url": "http://localhost:11434/api"
-    },
-    {
-      "url": "https://ollama.com/api"
-    },
-    {
-      "url": "https://ollama.com"
-    },
-    {
-      "url": "https://api.x.ai/v1"
-    },
-    {
-      "url": "https://api.deepseek.com/v1"
-    },
-    {
-      "url": "https://api.cerebras.ai/v1"
-    },
-    {
-      "url": "https://api.sambanova.ai/v1"
-    },
-    {
-      "url": "https://api.novita.ai/v3/openai"
-    },
-    {
-      "url": "https://api.novita.ai/v3"
-    },
-    {
-      "url": "https://api.novita.ai/v3beta"
-    },
-    {
-      "url": "https://queue.fal.run/fal-ai"
-    },
-    {
-      "url": "https://queue.fal.run"
-    },
-    {
-      "url": "https://openrouter.ai/api/v1"
-    },
-    {
-      "url": "https://openrouter.ai"
-    },
-    {
-      "url": "https://api.studio.nebius.ai/v1"
-    },
-    {
-      "url": "https://api.edenai.run/v2"
-    },
-    {
-      "url": "https://api.reka.ai/v1"
-    },
-    {
-      "url": "http://localhost:12434/engines/llama.cpp/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v1"
-    },
-    {
-      "url": "https://dashscope-intl.aliyuncs.com/api/v2/apps/protocols/compatible-mode/v1"
-    },
-    {
-      "url": "https://api.voyageai.com/v1"
-    },
-    {
-      "url": "https://api.meta.ai/v1"
-    },
-    {
-      "url": "https://api.typesafe.ai/v1"
-    },
-    {
-      "url": "https://api.z.ai/api/paas/v4"
-    },
-    {
-      "url": "https://api.xiaomimimo.com/v1"
-    },
-    {
-      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
-    },
-    {
-      "url": "https://api.stepfun.ai/v1"
-    },
-    {
-      "url": "https://api.moonshot.ai/v1"
-    },
-    {
-      "url": "https://api.minimax.io"
-    },
-    {
-      "url": "https://api.bfl.ai/v1"
-    },
-    {
-      "url": "https://api.dev.runwayml.com/v1"
-    },
-    {
-      "url": "https://agents.lumalabs.ai/v1"
-    },
-    {
-      "url": "https://api.assemblyai.com/v2"
-    },
-    {
-      "url": "https://api.cartesia.ai"
-    },
-    {
-      "url": "https://api.ant-ling.com/v1"
-    },
-    {
-      "url": "https://api.reflection.ai/openai/v1"
-    },
-    {
-      "url": "https://api.upstage.ai/v1"
-    },
-    {
-      "url": "https://inference.celeris.ai"
-    },
-    {
-      "url": "https://api.siliconflow.com/v1"
-    },
-    {
       "url": "https://api.elevenlabs.io/v1"
     }
   ],
@@ -325,6 +67,12 @@
                   "type": "integer"
                 },
                 "example": 25056
+              },
+              "content-type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
               },
               "access-control-allow-origin": {
                 "schema": {
@@ -425,7 +173,7 @@
                         "type": "boolean"
                       },
                       "token_cost_factor": {
-                        "type": "integer"
+                        "type": "number"
                       },
                       "description": {
                         "type": "string"
@@ -460,10 +208,10 @@
                         "type": "object",
                         "properties": {
                           "character_cost_multiplier": {
-                            "type": "integer"
+                            "type": "number"
                           },
                           "cost_discount_multiplier": {
-                            "type": "integer"
+                            "type": "number"
                           }
                         }
                       },
@@ -483,7 +231,7 @@
                     "can_use_style": false,
                     "can_use_speaker_boost": false,
                     "serves_pro_voices": false,
-                    "token_cost_factor": 1,
+                    "token_cost_factor": 1.0,
                     "description": "Our fastest and most emotive model. Supports 90+ languages.",
                     "requires_alpha_access": false,
                     "max_characters_request_free_user": 100000,
@@ -868,8 +616,8 @@
                       }
                     ],
                     "model_rates": {
-                      "character_cost_multiplier": 1,
-                      "cost_discount_multiplier": 1
+                      "character_cost_multiplier": 1.0,
+                      "cost_discount_multiplier": 1.0
                     },
                     "concurrency_group": "standard_eleven_v4"
                   },
@@ -882,7 +630,7 @@
                     "can_use_style": false,
                     "can_use_speaker_boost": false,
                     "serves_pro_voices": false,
-                    "token_cost_factor": 1,
+                    "token_cost_factor": 1.0,
                     "description": "Our fastest and most emotive model, optimized for low latency. Supports 90+ languages.",
                     "requires_alpha_access": false,
                     "max_characters_request_free_user": 100000,
@@ -1268,7 +1016,7 @@
                     ],
                     "model_rates": {
                       "character_cost_multiplier": 0.5,
-                      "cost_discount_multiplier": 1
+                      "cost_discount_multiplier": 1.0
                     },
                     "concurrency_group": "standard_eleven_v4"
                   },
@@ -1281,7 +1029,7 @@
                     "can_use_style": false,
                     "can_use_speaker_boost": false,
                     "serves_pro_voices": false,
-                    "token_cost_factor": 1,
+                    "token_cost_factor": 1.0,
                     "description": "Our highly expressive model. Supports 70+ languages. Requires more prompt engineering than our previous models.",
                     "requires_alpha_access": false,
                     "max_characters_request_free_user": 5000,
@@ -1586,8 +1334,8 @@
                       }
                     ],
                     "model_rates": {
-                      "character_cost_multiplier": 1,
-                      "cost_discount_multiplier": 1
+                      "character_cost_multiplier": 1.0,
+                      "cost_discount_multiplier": 1.0
                     },
                     "concurrency_group": "standard"
                   },
@@ -1600,7 +1348,7 @@
                     "can_use_style": false,
                     "can_use_speaker_boost": true,
                     "serves_pro_voices": false,
-                    "token_cost_factor": 1,
+                    "token_cost_factor": 1.0,
                     "description": "Our highly expressive model, optimized for natural dialogue in conversational agents. Supports 70+ languages. Requires more prompt engineering than our previous models.",
                     "requires_alpha_access": false,
                     "max_characters_request_free_user": 5000,
@@ -1906,7 +1654,7 @@
                     ],
                     "model_rates": {
                       "character_cost_multiplier": 0.5,
-                      "cost_discount_multiplier": 1
+                      "cost_discount_multiplier": 1.0
                     },
                     "concurrency_group": "standard_eleven_v3"
                   },
@@ -1919,7 +1667,7 @@
                     "can_use_style": true,
                     "can_use_speaker_boost": true,
                     "serves_pro_voices": false,
-                    "token_cost_factor": 1,
+                    "token_cost_factor": 1.0,
                     "description": "Our most life-like, emotionally rich mode in 29 languages. Best for voice overs, audiobooks, post-production, or any other content creation needs.",
                     "requires_alpha_access": false,
                     "max_characters_request_free_user": 10000,
@@ -2044,8 +1792,8 @@
                       }
                     ],
                     "model_rates": {
-                      "character_cost_multiplier": 1,
-                      "cost_discount_multiplier": 1
+                      "character_cost_multiplier": 1.0,
+                      "cost_discount_multiplier": 1.0
                     },
                     "concurrency_group": "standard"
                   },
@@ -2058,7 +1806,7 @@
                     "can_use_style": false,
                     "can_use_speaker_boost": false,
                     "serves_pro_voices": false,
-                    "token_cost_factor": 1,
+                    "token_cost_factor": 1.0,
                     "description": "Our ultra low latency model in 32 languages. Ideal for conversational use cases.",
                     "requires_alpha_access": false,
                     "max_characters_request_free_user": 40000,
@@ -2196,7 +1944,7 @@
                     ],
                     "model_rates": {
                       "character_cost_multiplier": 0.5,
-                      "cost_discount_multiplier": 1
+                      "cost_discount_multiplier": 1.0
                     },
                     "concurrency_group": "turbo"
                   },
@@ -2209,7 +1957,7 @@
                     "can_use_style": false,
                     "can_use_speaker_boost": false,
                     "serves_pro_voices": false,
-                    "token_cost_factor": 1,
+                    "token_cost_factor": 1.0,
                     "description": "Our high quality, low latency model in 32 languages. Best for developer use cases where speed matters and you need non-English languages.",
                     "requires_alpha_access": false,
                     "max_characters_request_free_user": 40000,
@@ -2347,7 +2095,7 @@
                     ],
                     "model_rates": {
                       "character_cost_multiplier": 0.5,
-                      "cost_discount_multiplier": 1
+                      "cost_discount_multiplier": 1.0
                     },
                     "concurrency_group": "turbo"
                   },
@@ -2360,7 +2108,7 @@
                     "can_use_style": false,
                     "can_use_speaker_boost": false,
                     "serves_pro_voices": false,
-                    "token_cost_factor": 1,
+                    "token_cost_factor": 1.0,
                     "description": "Our English-only, low latency model. Best for developer use cases where speed matters and you only need English. Performance is on par with Turbo v2.5.",
                     "requires_alpha_access": false,
                     "max_characters_request_free_user": 30000,
@@ -2374,7 +2122,7 @@
                     ],
                     "model_rates": {
                       "character_cost_multiplier": 0.5,
-                      "cost_discount_multiplier": 1
+                      "cost_discount_multiplier": 1.0
                     },
                     "concurrency_group": "turbo"
                   },
@@ -2387,7 +2135,7 @@
                     "can_use_style": false,
                     "can_use_speaker_boost": false,
                     "serves_pro_voices": false,
-                    "token_cost_factor": 1,
+                    "token_cost_factor": 1.0,
                     "description": "Our ultra low latency model in english. Ideal for conversational use cases.",
                     "requires_alpha_access": false,
                     "max_characters_request_free_user": 30000,
@@ -2401,7 +2149,7 @@
                     ],
                     "model_rates": {
                       "character_cost_multiplier": 0.5,
-                      "cost_discount_multiplier": 1
+                      "cost_discount_multiplier": 1.0
                     },
                     "concurrency_group": "turbo"
                   },
@@ -2414,7 +2162,7 @@
                     "can_use_style": true,
                     "can_use_speaker_boost": true,
                     "serves_pro_voices": false,
-                    "token_cost_factor": 1,
+                    "token_cost_factor": 1.0,
                     "description": "Our state-of-the-art speech to speech model suitable for scenarios where you need maximum control over the content and prosody of your generations.",
                     "requires_alpha_access": false,
                     "max_characters_request_free_user": 5000,
@@ -2427,8 +2175,8 @@
                       }
                     ],
                     "model_rates": {
-                      "character_cost_multiplier": 1,
-                      "cost_discount_multiplier": 1
+                      "character_cost_multiplier": 1.0,
+                      "cost_discount_multiplier": 1.0
                     },
                     "concurrency_group": "standard_eleven_english_sts_v2"
                   },
@@ -2441,7 +2189,7 @@
                     "can_use_style": true,
                     "can_use_speaker_boost": true,
                     "serves_pro_voices": false,
-                    "token_cost_factor": 1,
+                    "token_cost_factor": 1.0,
                     "description": "Our cutting-edge, multilingual speech-to-speech model is designed for situations that demand unparalleled control over both the content and the prosody of the generated speech across various languages.",
                     "requires_alpha_access": false,
                     "max_characters_request_free_user": 10000,
@@ -2566,8 +2314,8 @@
                       }
                     ],
                     "model_rates": {
-                      "character_cost_multiplier": 1,
-                      "cost_discount_multiplier": 1
+                      "character_cost_multiplier": 1.0,
+                      "cost_discount_multiplier": 1.0
                     },
                     "concurrency_group": "standard_eleven_multilingual_sts_v2"
                   }
@@ -2624,8 +2372,8 @@
     "/text-to-speech/{voice_id}": {
       "post": {
         "summary": "eleven_flash_v2_5",
-        "responses": {},
         "description": "1. Click send and download\n    \n2. Convert file format if needed",
+        "responses": {},
         "requestBody": {
           "content": {
             "application/json": {
@@ -2651,18 +2399,7 @@
         "x-fern-sdk-group-name": [
           "Text-to-Speech"
         ]
-      },
-      "parameters": [
-        {
-          "name": "voice_id",
-          "in": "path",
-          "required": true,
-          "schema": {
-            "type": "string"
-          },
-          "example": "pMsXgVXv3BLzUgSXRplE"
-        }
-      ]
+      }
     },
     "/voices": {
       "get": {
@@ -2688,6 +2425,12 @@
                   "type": "integer"
                 },
                 "example": 104215
+              },
+              "content-type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
               },
               "access-control-allow-origin": {
                 "schema": {
@@ -2772,9 +2515,7 @@
                           "name": {
                             "type": "string"
                           },
-                          "samples": {
-                            "type": "null"
-                          },
+                          "samples": {},
                           "category": {
                             "type": "string"
                           },
@@ -2811,7 +2552,8 @@
                                 }
                               },
                               "verification_failures": {
-                                "type": "array"
+                                "type": "array",
+                                "items": {}
                               },
                               "verification_attempts_count": {
                                 "type": "integer"
@@ -2826,16 +2568,16 @@
                                 "type": "object",
                                 "properties": {
                                   "eleven_flash_v2": {
-                                    "type": "integer"
+                                    "type": "number"
                                   },
                                   "eleven_flash_v2_5": {
-                                    "type": "integer"
+                                    "type": "number"
                                   },
                                   "eleven_v2_flash": {
-                                    "type": "integer"
+                                    "type": "number"
                                   },
                                   "eleven_v2_5_flash": {
-                                    "type": "integer"
+                                    "type": "number"
                                   }
                                 }
                               },
@@ -2856,18 +2598,10 @@
                                   }
                                 }
                               },
-                              "dataset_duration_seconds": {
-                                "type": "null"
-                              },
-                              "verification_attempts": {
-                                "type": "null"
-                              },
-                              "slice_ids": {
-                                "type": "null"
-                              },
-                              "manual_verification": {
-                                "type": "null"
-                              },
+                              "dataset_duration_seconds": {},
+                              "verification_attempts": {},
+                              "slice_ids": {},
+                              "manual_verification": {},
                               "max_verification_attempts": {
                                 "type": "integer"
                               },
@@ -2903,18 +2637,14 @@
                             "type": "string"
                           },
                           "preview_url": {
-                            "type": "string",
-                            "format": "uri"
+                            "type": "string"
                           },
                           "available_for_tiers": {
-                            "type": "array"
+                            "type": "array",
+                            "items": {}
                           },
-                          "settings": {
-                            "type": "null"
-                          },
-                          "sharing": {
-                            "type": "null"
-                          },
+                          "settings": {},
+                          "sharing": {},
                           "high_quality_base_model_ids": {
                             "type": "array",
                             "items": {
@@ -2939,18 +2669,16 @@
                                   "type": "string"
                                 },
                                 "preview_url": {
-                                  "type": "string",
-                                  "format": "uri"
+                                  "type": "string"
                                 }
                               }
                             }
                           },
                           "collection_ids": {
-                            "type": "array"
+                            "type": "array",
+                            "items": {}
                           },
-                          "safety_control": {
-                            "type": "null"
-                          },
+                          "safety_control": {},
                           "voice_verification": {
                             "type": "object",
                             "properties": {
@@ -2961,22 +2689,17 @@
                                 "type": "boolean"
                               },
                               "verification_failures": {
-                                "type": "array"
+                                "type": "array",
+                                "items": {}
                               },
                               "verification_attempts_count": {
                                 "type": "integer"
                               },
-                              "language": {
-                                "type": "null"
-                              },
-                              "verification_attempts": {
-                                "type": "null"
-                              }
+                              "language": {},
+                              "verification_attempts": {}
                             }
                           },
-                          "permission_on_resource": {
-                            "type": "null"
-                          },
+                          "permission_on_resource": {},
                           "is_owner": {
                             "type": "boolean"
                           },
@@ -2986,27 +2709,13 @@
                           "is_mixed": {
                             "type": "boolean"
                           },
-                          "favorited_at_unix": {
-                            "type": "null"
-                          },
-                          "created_at_unix": {
-                            "type": "null"
-                          },
-                          "is_bookmarked": {
-                            "type": "null"
-                          },
-                          "recording_quality": {
-                            "type": "null"
-                          },
-                          "labelling_status": {
-                            "type": "null"
-                          },
-                          "recording_quality_reason": {
-                            "type": "null"
-                          },
-                          "orb_thumbnail_signed_urls": {
-                            "type": "null"
-                          }
+                          "favorited_at_unix": {},
+                          "created_at_unix": {},
+                          "is_bookmarked": {},
+                          "recording_quality": {},
+                          "labelling_status": {},
+                          "recording_quality_reason": {},
+                          "orb_thumbnail_signed_urls": {}
                         }
                       }
                     }
@@ -3035,10 +2744,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
@@ -3314,10 +3023,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
@@ -3472,10 +3181,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
@@ -3637,8 +3346,8 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_v2_flash": "Done!",
@@ -3813,10 +3522,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
@@ -3968,10 +3677,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
@@ -4134,10 +3843,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2_5": "Done!",
@@ -4273,8 +3982,8 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_v2_flash": "Done!",
@@ -4450,10 +4159,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
@@ -4621,8 +4330,8 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_v2_flash": "Done!",
@@ -4793,10 +4502,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
@@ -4988,10 +4697,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
@@ -5169,10 +4878,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
@@ -5464,10 +5173,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
@@ -5630,10 +5339,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
@@ -5817,10 +5526,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
@@ -5970,10 +5679,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
@@ -6200,10 +5909,10 @@
                         "manual_verification_requested": false,
                         "language": "en",
                         "progress": {
-                          "eleven_flash_v2": 1,
-                          "eleven_flash_v2_5": 1,
-                          "eleven_v2_flash": 1,
-                          "eleven_v2_5_flash": 1
+                          "eleven_flash_v2": 1.0,
+                          "eleven_flash_v2_5": 1.0,
+                          "eleven_v2_flash": 1.0,
+                          "eleven_v2_5_flash": 1.0
                         },
                         "message": {
                           "eleven_flash_v2": "Done!",
