@@ -16,8 +16,280 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "anthropic/claude-sonnet-5.5",
-        "responses": {},
+        "summary": "anthropic/claude-opus-5.6",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Mon, 21 Dec 2026 23:31:27 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Transfer-Encoding": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chunked"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Server-Timing": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cfEdge;dur=5,cfOrigin;dur=0,cfWorker;dur=2625"
+              },
+              "Access-Control-Allow-Origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "X-Generation-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "gen-1797895884-j19ra7oQJ7FE9iG0X6HT"
+              },
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "WWW-Authenticate,PAYMENT-REQUIRED,Payment-Receipt,PAYMENT-RESPONSE,Location,X-Generation-Id,X-Audio-Media-Type,x-openrouter-error-origin,x-openrouter-error-tool,X-Provider-Name,request-id,x-openrouter-subscription-passthrough,anthropic-ratelimit-unified-status,Retry-After,cf-ray,Accept-Ranges,Content-Range"
+              },
+              "x-openrouter-release": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "api;63856bae-631d-47d4-920c-3cc0e31f17d7"
+              },
+              "Permissions-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "payment=(self \"https://checkout.stripe.com\" \"https://connect-js.stripe.com\" \"https://js.stripe.com\" \"https://*.js.stripe.com\" \"https://hooks.stripe.com\")"
+              },
+              "Referrer-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-referrer, strict-origin-when-cross-origin"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=63072000; includeSubDomains"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "CF-RAY": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a6daae206bebb024-PDX"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "provider": {
+                      "type": "string"
+                    },
+                    "system_fingerprint": {},
+                    "service_tier": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "logprobs": {},
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "native_finish_reason": {
+                            "type": "string"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "refusal": {},
+                              "reasoning": {}
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "cost": {
+                          "type": "number"
+                        },
+                        "is_byok": {
+                          "type": "boolean"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            },
+                            "video_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "cost_details": {
+                          "type": "object",
+                          "properties": {
+                            "upstream_inference_cost": {
+                              "type": "number"
+                            },
+                            "upstream_inference_prompt_cost": {
+                              "type": "number"
+                            },
+                            "upstream_inference_completions_cost": {
+                              "type": "number"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            },
+                            "image_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "gen-1797895884-j19ra7oQJ7FE9iG0X6HT",
+                  "object": "chat.completion",
+                  "created": 1797895884,
+                  "model": "anthropic/claude-opus-5.6",
+                  "provider": "Claude Platform on AWS",
+                  "system_fingerprint": null,
+                  "service_tier": "default",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "logprobs": null,
+                      "finish_reason": "stop",
+                      "native_finish_reason": "end_turn",
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model is a neural network trained on vast amounts of text to predict the next token, which lets it generate fluent answers directly from learned patterns. A reasoning model is typically a large language model further trained, often with reinforcement learning, to work through intermediate steps before giving its final answer, which tends to improve results on math, coding, and multi-step problems at the cost of more computation and slower responses.",
+                        "refusal": null,
+                        "reasoning": null
+                      }
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 32,
+                    "completion_tokens": 126,
+                    "total_tokens": 158,
+                    "cost": 0.002648,
+                    "is_byok": false,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "audio_tokens": 0,
+                      "video_tokens": 0
+                    },
+                    "cost_details": {
+                      "upstream_inference_cost": 0.002648,
+                      "upstream_inference_prompt_cost": 0.000128,
+                      "upstream_inference_completions_cost": 0.00252
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 0,
+                      "image_tokens": 0,
+                      "audio_tokens": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -47,7 +319,7 @@
                 }
               },
               "example": {
-                "model": "anthropic/claude-sonnet-5.5",
+                "model": "anthropic/claude-opus-5.6",
                 "messages": [
                   {
                     "role": "user",
@@ -59,7 +331,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "anthropicClaudeSonnet55",
+        "x-fern-sdk-method-name": "anthropicClaudeOpus56",
         "x-fern-sdk-group-name": [
           "Claude"
         ]

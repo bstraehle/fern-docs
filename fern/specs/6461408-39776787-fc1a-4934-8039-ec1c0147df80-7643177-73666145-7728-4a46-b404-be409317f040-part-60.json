@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "z-ai/glm-5.3",
+        "summary": "tencent/hy4-preview",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "z-ai/glm-5.3",
+                "model": "tencent/hy4-preview",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "zAiGlm53",
+        "x-fern-sdk-method-name": "tencentHy4Preview",
         "x-fern-sdk-group-name": [
-          "Z.ai"
+          "Tencent"
         ]
       }
     }

@@ -121,7 +121,7 @@
     },
     "/chat/completions": {
       "post": {
-        "summary": "labs-leanstral-1-5",
+        "summary": "ministral-3b-latest",
         "responses": {},
         "requestBody": {
           "content": {
@@ -152,7 +152,7 @@
                 }
               },
               "example": {
-                "model": "labs-leanstral-1-5",
+                "model": "ministral-3b-latest",
                 "messages": [
                   {
                     "role": "user",
@@ -164,7 +164,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "labsLeanstral15",
+        "x-fern-sdk-method-name": "ministral3bLatest",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

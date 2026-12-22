@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "Qwen/Qwen3-14B",
+        "summary": "Phind/Phind-CodeLlama-34B-v2",
         "responses": {},
         "requestBody": {
           "content": {
@@ -52,18 +52,22 @@
               "example": {
                 "messages": [
                   {
+                    "role": "system",
+                    "content": "You are a Python programming expert."
+                  },
+                  {
                     "role": "user",
-                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                    "content": "Write a Python function that streams a chat completion from an OpenAI-compatible API and prints each token as it arrives."
                   }
                 ],
-                "model": "Qwen/Qwen3-14B",
+                "model": "Phind/Phind-CodeLlama-34B-v2",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "qwenQwen314B",
+        "x-fern-sdk-method-name": "phindPhindCodeLlama34BV2",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

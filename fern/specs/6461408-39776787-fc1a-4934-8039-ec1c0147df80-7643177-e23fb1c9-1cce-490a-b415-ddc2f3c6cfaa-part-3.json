@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "step-3.7-flash",
+        "summary": "stepaudio-3-chat",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "step-3.7-flash",
+                "model": "stepaudio-3-chat",
                 "max_tokens": 4096,
                 "messages": [
                   {
@@ -56,9 +56,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "step37Flash",
+        "x-fern-sdk-method-name": "stepaudio3Chat",
         "x-fern-sdk-group-name": [
-          "Chat"
+          "Audio"
         ]
       }
     }

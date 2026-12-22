@@ -453,7 +453,7 @@
     },
     "/async/txt2video": {
       "post": {
-        "summary": "Video",
+        "summary": "Video - Submit",
         "responses": {},
         "requestBody": {
           "content": {
@@ -536,7 +536,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "video",
+        "x-fern-sdk-method-name": "videoSubmit",
         "x-fern-sdk-group-name": [
           "Video"
         ]

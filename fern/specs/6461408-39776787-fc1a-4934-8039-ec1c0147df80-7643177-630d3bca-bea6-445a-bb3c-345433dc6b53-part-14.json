@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "reflection/Beam-1.0-501B-A23B",
+        "summary": "Qwen/Qwen3.8-Flash",
         "responses": {},
         "requestBody": {
           "content": {
@@ -41,13 +41,16 @@
                       }
                     }
                   },
+                  "stream": {
+                    "type": "boolean"
+                  },
                   "max_tokens": {
                     "type": "integer"
                   }
                 }
               },
               "example": {
-                "model": "reflection/Beam-1.0-501B-A23B",
+                "model": "Qwen/Qwen3.8-Flash",
                 "messages": [
                   {
                     "role": "system",
@@ -58,12 +61,13 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
+                "stream": true,
                 "max_tokens": 4096
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "reflectionBeam10501BA23B",
+        "x-fern-sdk-method-name": "qwenQwen38Flash",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

@@ -49,6 +49,72 @@
           "Amazon"
         ]
       }
+    },
+    "/model/{model_identifier}/converse": {
+      "post": {
+        "summary": "zai.glm-5.4",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "inferenceConfig": {
+                    "type": "object",
+                    "properties": {
+                      "max_new_tokens": {
+                        "type": "integer"
+                      }
+                    }
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "text": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "inferenceConfig": {
+                  "max_new_tokens": 4096
+                },
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": [
+                      {
+                        "text": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "zaiGlm54",
+        "x-fern-sdk-group-name": [
+          "Z.ai"
+        ]
+      }
     }
   }
 }

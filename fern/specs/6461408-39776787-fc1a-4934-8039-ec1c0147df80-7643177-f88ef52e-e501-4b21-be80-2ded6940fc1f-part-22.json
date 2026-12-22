@@ -16,179 +16,8 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "thinkingmachines/inkling-2-small",
-        "responses": {
-          "200": {
-            "description": "OK",
-            "headers": {
-              "Date": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Tue, 15 Dec 2026 13:17:20 GMT"
-              },
-              "Content-Type": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "application/json"
-              },
-              "Transfer-Encoding": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "chunked"
-              },
-              "Connection": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "close"
-              },
-              "Access-Control-Expose-Headers": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "nvcf-reqid"
-              },
-              "Nvcf-Reqid": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "49d28e8b-abbb-40ad-950b-5d74ffa3512c"
-              },
-              "Nvcf-Status": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "fulfilled"
-              },
-              "Vary": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Origin"
-              },
-              "X-Request-Id": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "71129b3e-dc13-47e1-86aa-40be0dbaee5e"
-              }
-            },
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object",
-                  "properties": {
-                    "id": {
-                      "type": "string"
-                    },
-                    "choices": {
-                      "type": "array",
-                      "items": {
-                        "type": "object",
-                        "properties": {
-                          "index": {
-                            "type": "integer"
-                          },
-                          "message": {
-                            "type": "object",
-                            "properties": {
-                              "content": {
-                                "type": "string"
-                              },
-                              "refusal": {},
-                              "role": {
-                                "type": "string"
-                              },
-                              "reasoning_content": {
-                                "type": "string"
-                              }
-                            }
-                          },
-                          "finish_reason": {
-                            "type": "string"
-                          },
-                          "logprobs": {}
-                        }
-                      }
-                    },
-                    "created": {
-                      "type": "integer"
-                    },
-                    "model": {
-                      "type": "string"
-                    },
-                    "object": {
-                      "type": "string"
-                    },
-                    "usage": {
-                      "type": "object",
-                      "properties": {
-                        "prompt_tokens": {
-                          "type": "integer"
-                        },
-                        "completion_tokens": {
-                          "type": "integer"
-                        },
-                        "total_tokens": {
-                          "type": "integer"
-                        },
-                        "prompt_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "cached_tokens": {
-                              "type": "integer"
-                            }
-                          }
-                        },
-                        "completion_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "reasoning_tokens": {
-                              "type": "integer"
-                            }
-                          }
-                        }
-                      }
-                    }
-                  }
-                },
-                "example": {
-                  "id": "chatcmpl-99d4940a-dac3-46b4-8690-8ad1db23a853",
-                  "choices": [
-                    {
-                      "index": 0,
-                      "message": {
-                        "content": "A large language model is a broad class of model trained to predict/generate text and can answer directly from learned patterns. A reasoning model is usually an LLM configured or trained to spend extra inference-time compute on intermediate steps and self-checking for multi-step problems, trading speed/cost for better reliability.",
-                        "refusal": null,
-                        "role": "assistant",
-                        "reasoning_content": "The user asks: \"In two sentences, what is the difference between a large language model and a reasoning model?\" Need answer exactly two sentences likely. Need be accurate and concise. Need craft distinction: LLMs predict next tokens from patterns in text and may produce fluent answers; reasoning models are LLMs/systems trained or used to spend extra inference compute on intermediate steps/verification, optimized for multi-step logic/math/coding. Need note reasoning models are usually a kind of LLM, not separate mutually exclusive. Two sentences. Ensure exactly two sentences. Avoid overclaim \"tools\" maybe. Sentence 1: A large language model is a broad class of neural models trained to predict and generate text; everyday answers can be direct next-token predictions. Sentence 2: A reasoning model is typically an LLM (or LLM-based system) tuned/prompted to allocate more computation to explicit intermediate steps, self-checking, and deliberation for hard problems, trading speed/cost for reliability. That's two sentences. Need final only two sentences."
-                      },
-                      "finish_reason": "stop",
-                      "logprobs": null
-                    }
-                  ],
-                  "created": 1797340626,
-                  "model": "thinkingmachines/inkling-2-small",
-                  "object": "chat.completion",
-                  "usage": {
-                    "prompt_tokens": 33,
-                    "completion_tokens": 289,
-                    "total_tokens": 322,
-                    "prompt_tokens_details": {
-                      "cached_tokens": 0
-                    },
-                    "completion_tokens_details": {
-                      "reasoning_tokens": 223
-                    }
-                  }
-                }
-              }
-            }
-          }
-        },
+        "summary": "stepfun-ai/step-5-preview",
+        "responses": {},
         "requestBody": {
           "content": {
             "application/json": {
@@ -221,7 +50,7 @@
                 }
               },
               "example": {
-                "model": "thinkingmachines/inkling-2-small",
+                "model": "stepfun-ai/step-5-preview",
                 "messages": [
                   {
                     "role": "user",
@@ -234,7 +63,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "thinkingmachinesInkling2Small",
+        "x-fern-sdk-method-name": "stepfunAiStep5Preview",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

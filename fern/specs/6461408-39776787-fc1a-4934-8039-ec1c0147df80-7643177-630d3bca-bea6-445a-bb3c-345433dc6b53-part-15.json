@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "thinkingmachines/Inkling-2-Small",
+        "summary": "reflection/Beam-1.0-501B-A23B",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,11 +47,11 @@
                 }
               },
               "example": {
-                "model": "thinkingmachines/Inkling-2-Small",
+                "model": "reflection/Beam-1.0-501B-A23B",
                 "messages": [
                   {
                     "role": "system",
-                    "content": "You are an expert travel guide"
+                    "content": "You are a helpful, honest, and harmless assistant."
                   },
                   {
                     "role": "user",
@@ -63,7 +63,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "thinkingmachinesInkling2Small",
+        "x-fern-sdk-method-name": "reflectionBeam10501BA23B",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

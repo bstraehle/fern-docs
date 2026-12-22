@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "pixtral-12b-2409",
+        "summary": "open-mixtral-8x22b",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "pixtral-12b-2409",
+                "model": "open-mixtral-8x22b",
                 "messages": [
                   {
                     "role": "user",
@@ -56,7 +56,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "pixtral12b2409",
+        "x-fern-sdk-method-name": "openMixtral8x22b",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

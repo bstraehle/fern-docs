@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "amazon/nova-micro-v1",
+        "summary": "mistralai/mistral-nemo",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "amazon/nova-micro-v1",
+                "model": "mistralai/mistral-nemo",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "amazonNovaMicroV1",
+        "x-fern-sdk-method-name": "mistralaiMistralNemo",
         "x-fern-sdk-group-name": [
-          "Nova"
+          "Mistral"
         ]
       }
     }

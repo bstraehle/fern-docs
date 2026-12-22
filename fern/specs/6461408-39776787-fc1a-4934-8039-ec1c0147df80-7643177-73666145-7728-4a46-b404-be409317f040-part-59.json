@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "z-ai/glm-5-turbo",
+        "summary": "tencent/hy4-flash",
         "responses": {
           "200": {
             "description": "OK",
@@ -25,7 +25,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Tue, 15 Dec 2026 20:00:46 GMT"
+                "example": "Mon, 21 Dec 2026 23:31:43 GMT"
               },
               "Content-Type": {
                 "schema": {
@@ -49,7 +49,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "cfEdge;dur=7,cfOrigin;dur=0,cfWorker;dur=3014"
+                "example": "cfEdge;dur=4,cfOrigin;dur=0,cfWorker;dur=3002"
               },
               "Access-Control-Allow-Origin": {
                 "schema": {
@@ -61,7 +61,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "gen-1797364843-MFPe04g5iPwfnGRZ1i9e"
+                "example": "gen-1797895900-fOXt9zt0NdhOuDU3q6vW"
               },
               "access-control-expose-headers": {
                 "schema": {
@@ -73,7 +73,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "api;a8fea05a-b5fa-4e9f-a7de-3634430e2334"
+                "example": "api;63856bae-631d-47d4-920c-3cc0e31f17d7"
               },
               "Permissions-Policy": {
                 "schema": {
@@ -109,7 +109,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "a6a8093fac25c47e-LAX"
+                "example": "a6daae824f7c5509-PDX"
               },
               "alt-svc": {
                 "schema": {
@@ -261,11 +261,11 @@
                   }
                 },
                 "example": {
-                  "id": "gen-1797364843-MFPe04g5iPwfnGRZ1i9e",
+                  "id": "gen-1797895900-fOXt9zt0NdhOuDU3q6vW",
                   "object": "chat.completion",
-                  "created": 1797364843,
-                  "model": "z-ai/glm-5-turbo",
-                  "provider": "Z.AI",
+                  "created": 1797895900,
+                  "model": "tencent/hy4-flash",
+                  "provider": "Fireworks",
                   "system_fingerprint": null,
                   "service_tier": null,
                   "choices": [
@@ -276,13 +276,13 @@
                       "native_finish_reason": "stop",
                       "message": {
                         "role": "assistant",
-                        "content": "A standard large language model generates human-like text by predicting the next word based on statistical patterns learned from vast training data. In contrast, a reasoning model is explicitly designed to pause, plan, and work through sequential logical steps to solve complex problems and self-correct before providing a final answer.",
+                        "content": "A large language model (LLM) is a neural network trained on vast text data to predict and generate language across many tasks. A reasoning model is typically an LLM optimized—through training and inference techniques—to break problems into intermediate steps and use more computation before producing an answer.",
                         "refusal": null,
-                        "reasoning": "1.  **Analyze the Request:**\n    *   Topic: Difference between a Large Language Model (LLM) and a reasoning model.\n    *   Constraint: Exactly two sentences.\n\n2.  **Define the Concepts:**\n    *   **Large Language Model (LLM):** A broad category of AI trained on massive amounts of text to understand, generate, and predict language based on statistical patterns. (e.g., GPT-3, standard Claude). It predicts the next token.\n    *   **Reasoning Model:** A specialized type of model (often built on top of an LLM, like OpenAI's o1) designed to pause, plan, work through logical steps, and self-correct before generating a final answer. It focuses on multi-step logic, math, coding, and complex problem-solving rather than just fluid text generation.\n\n3.  **Drafting the Sentences (Iterative Process):**\n    *   *Draft 1:* A large language model predicts the next word based on statistical patterns learned from vast amounts of text, making it excellent for conversational fluency. In contrast, a reasoning model is specifically designed to pause, plan, and logically work through multi-step problems to verify its own logic before providing an answer.\n    *   *Critique 1:* Fits the two-sentence constraint. Accurately distinguishes between the general pattern-matching of LLMs and the step-by-step logical processing of reasoning models.\n    *   *Draft 2:* A large language model primarily generates text by predicting the next word based on statistical patterns learned from vast datasets. In contrast, a reasoning model is explicitly trained to break down complex problems into sequential logical steps, allowing it to pause, self-correct, and deduce answers before responding.\n    *   *Critique 2:* Very clear, distinct contrast. Let's check sentence length and flow.\n    *   *Sentence 1:* A large language model primarily generates text by predicting the next word based on statistical patterns learned from vast datasets. (20 words)\n    *   *Sentence 2:* In contrast, a reasoning model is explicitly trained to break down complex problems into sequential logical steps, allowing it to pause, self-correct, and deduce answers before responding. (26 words)\n\n4.  **Refining for Maximum Clarity and Conciseness:**\n    *   A standard large language model generates human-like text by predicting the next word based on statistical patterns learned from vast amounts of training data.\n    *   A reasoning model, however, is specifically designed to pause, plan, and work through sequential logical steps to solve complex problems before generating a final answer.\n\n5.  **Final Polish:**\n    \"A standard large language model generates human-like text by predicting the next word based on statistical patterns learned from vast training data. In contrast, a reasoning model is explicitly designed to pause, plan, and work through sequential logical steps to solve complex problems and self-correct before answering.\" (2 sentences. Clear distinction between statistical text generation and deliberate logical step-by-step processing.)\n\n6.  **Verify Constraints:**\n    *   Two sentences? Yes.\n    *   Difference explained? Yes.\n    *   Accurate? Yes (LLM = pattern-matching text generation; Reasoning model = step-by-step logic/deduction).",
+                        "reasoning": "We need answer user asks: \"In two sentences, what is the difference between a large language model and a reasoning model?\" Need produce exactly two sentences likely. Need be concise. Need think about definitions. LLM is broad class neural networks trained on text to predict/generate language; reasoning model is a type/configuration of LLM optimized to perform multi-step reasoning, often via reinforcement learning/inference-time search/chain-of-thought, before answer. Need answer in two sentences. Need maybe say all reasoning models are LLMs? Not necessarily reasoning model can be non-LLM symbolic? But current context: \"reasoning model\" often refers to LLM specialized for reasoning. Need handle: A large language model is trained to model and generate language; a reasoning model is built/tuned to solve problems through explicit intermediate steps. Need two sentences. Ensure two sentences; avoid semicolons? semicolon within sentence okay. Maybe sentence1: \"A large language model (LLM) is a neural network trained on vast text data to predict and generate language across many tasks.\" Sentence2: \"A reasoning model is typically an LLM optimized—through training and inference techniques—to break problems into intermediate steps and use more computation before producing an answer.\" That's two sentences. Good. Need final only. Ensure no extra. Count sentences: 2. Use em dash with commas. Good. Need maybe mention not mutually exclusive? The second says typically LLM optimized. Maybe \"The categories are not mutually exclusive...\" But user asks difference. Need maybe first sentence define broad; second define specialized. OK.",
                         "reasoning_details": [
                           {
                             "type": "reasoning.text",
-                            "text": "1.  **Analyze the Request:**\n    *   Topic: Difference between a Large Language Model (LLM) and a reasoning model.\n    *   Constraint: Exactly two sentences.\n\n2.  **Define the Concepts:**\n    *   **Large Language Model (LLM):** A broad category of AI trained on massive amounts of text to understand, generate, and predict language based on statistical patterns. (e.g., GPT-3, standard Claude). It predicts the next token.\n    *   **Reasoning Model:** A specialized type of model (often built on top of an LLM, like OpenAI's o1) designed to pause, plan, work through logical steps, and self-correct before generating a final answer. It focuses on multi-step logic, math, coding, and complex problem-solving rather than just fluid text generation.\n\n3.  **Drafting the Sentences (Iterative Process):**\n    *   *Draft 1:* A large language model predicts the next word based on statistical patterns learned from vast amounts of text, making it excellent for conversational fluency. In contrast, a reasoning model is specifically designed to pause, plan, and logically work through multi-step problems to verify its own logic before providing an answer.\n    *   *Critique 1:* Fits the two-sentence constraint. Accurately distinguishes between the general pattern-matching of LLMs and the step-by-step logical processing of reasoning models.\n    *   *Draft 2:* A large language model primarily generates text by predicting the next word based on statistical patterns learned from vast datasets. In contrast, a reasoning model is explicitly trained to break down complex problems into sequential logical steps, allowing it to pause, self-correct, and deduce answers before responding.\n    *   *Critique 2:* Very clear, distinct contrast. Let's check sentence length and flow.\n    *   *Sentence 1:* A large language model primarily generates text by predicting the next word based on statistical patterns learned from vast datasets. (20 words)\n    *   *Sentence 2:* In contrast, a reasoning model is explicitly trained to break down complex problems into sequential logical steps, allowing it to pause, self-correct, and deduce answers before responding. (26 words)\n\n4.  **Refining for Maximum Clarity and Conciseness:**\n    *   A standard large language model generates human-like text by predicting the next word based on statistical patterns learned from vast amounts of training data.\n    *   A reasoning model, however, is specifically designed to pause, plan, and work through sequential logical steps to solve complex problems before generating a final answer.\n\n5.  **Final Polish:**\n    \"A standard large language model generates human-like text by predicting the next word based on statistical patterns learned from vast training data. In contrast, a reasoning model is explicitly designed to pause, plan, and work through sequential logical steps to solve complex problems and self-correct before answering.\" (2 sentences. Clear distinction between statistical text generation and deliberate logical step-by-step processing.)\n\n6.  **Verify Constraints:**\n    *   Two sentences? Yes.\n    *   Difference explained? Yes.\n    *   Accurate? Yes (LLM = pattern-matching text generation; Reasoning model = step-by-step logic/deduction).",
+                            "text": "We need answer user asks: \"In two sentences, what is the difference between a large language model and a reasoning model?\" Need produce exactly two sentences likely. Need be concise. Need think about definitions. LLM is broad class neural networks trained on text to predict/generate language; reasoning model is a type/configuration of LLM optimized to perform multi-step reasoning, often via reinforcement learning/inference-time search/chain-of-thought, before answer. Need answer in two sentences. Need maybe say all reasoning models are LLMs? Not necessarily reasoning model can be non-LLM symbolic? But current context: \"reasoning model\" often refers to LLM specialized for reasoning. Need handle: A large language model is trained to model and generate language; a reasoning model is built/tuned to solve problems through explicit intermediate steps. Need two sentences. Ensure two sentences; avoid semicolons? semicolon within sentence okay. Maybe sentence1: \"A large language model (LLM) is a neural network trained on vast text data to predict and generate language across many tasks.\" Sentence2: \"A reasoning model is typically an LLM optimized—through training and inference techniques—to break problems into intermediate steps and use more computation before producing an answer.\" That's two sentences. Good. Need final only. Ensure no extra. Count sentences: 2. Use em dash with commas. Good. Need maybe mention not mutually exclusive? The second says typically LLM optimized. Maybe \"The categories are not mutually exclusive...\" But user asks difference. Need maybe first sentence define broad; second define specialized. OK.",
                             "format": "unknown",
                             "index": 0
                           }
@@ -291,10 +291,10 @@
                     }
                   ],
                   "usage": {
-                    "prompt_tokens": 30,
-                    "completion_tokens": 739,
-                    "total_tokens": 769,
-                    "cost": 0.002992,
+                    "prompt_tokens": 39,
+                    "completion_tokens": 372,
+                    "total_tokens": 411,
+                    "cost": 5.3631e-05,
                     "is_byok": false,
                     "prompt_tokens_details": {
                       "cached_tokens": 0,
@@ -303,12 +303,12 @@
                       "video_tokens": 0
                     },
                     "cost_details": {
-                      "upstream_inference_cost": 0.002992,
-                      "upstream_inference_prompt_cost": 3.6e-05,
-                      "upstream_inference_completions_cost": 0.002956
+                      "upstream_inference_cost": 5.3631e-05,
+                      "upstream_inference_prompt_cost": 1.365e-06,
+                      "upstream_inference_completions_cost": 5.2266e-05
                     },
                     "completion_tokens_details": {
-                      "reasoning_tokens": 680,
+                      "reasoning_tokens": 315,
                       "image_tokens": 0,
                       "audio_tokens": 0
                     }
@@ -347,7 +347,7 @@
                 }
               },
               "example": {
-                "model": "z-ai/glm-5-turbo",
+                "model": "tencent/hy4-flash",
                 "messages": [
                   {
                     "role": "user",
@@ -359,9 +359,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "zAiGlm5Turbo",
+        "x-fern-sdk-method-name": "tencentHy4Flash",
         "x-fern-sdk-group-name": [
-          "Z.ai"
+          "Tencent"
         ]
       }
     }

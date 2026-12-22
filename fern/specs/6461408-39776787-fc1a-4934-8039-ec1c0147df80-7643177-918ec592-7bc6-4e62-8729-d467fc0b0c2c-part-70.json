@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "Qwen/Qwen4-Max",
+        "summary": "Qwen/Qwen4-35B-A3B",
         "responses": {
           "200": {
             "description": "OK",
@@ -25,7 +25,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Tue, 15 Dec 2026 13:18:31 GMT"
+                "example": "Tue, 15 Dec 2026 20:01:07 GMT"
               },
               "Content-Type": {
                 "schema": {
@@ -37,7 +37,7 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 1365
+                "example": 1714
               },
               "Connection": {
                 "schema": {
@@ -73,7 +73,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "RFNJRiFHZt3chtZv3DRkId80"
+                "example": "RDC4aOsLeQLdXCey7Z87OQCw"
               }
             },
             "content": {
@@ -117,10 +117,7 @@
                                 "type": "string"
                               },
                               "name": {},
-                              "tool_calls": {
-                                "type": "array",
-                                "items": {}
-                              }
+                              "tool_calls": {}
                             }
                           },
                           "finish_reason": {
@@ -168,19 +165,19 @@
                 },
                 "example": {
                   "service_tier": "default",
-                  "id": "chatcmpl-RFNJRiFHZt3chtZv3DRkId80",
+                  "id": "chatcmpl-RDC4aOsLeQLdXCey7Z87OQCw",
                   "object": "chat.completion",
-                  "created": 1797340707,
-                  "model": "Qwen/Qwen4-Max",
+                  "created": 1797364867,
+                  "model": "Qwen/Qwen4-35B-A3B",
                   "choices": [
                     {
                       "index": 0,
                       "message": {
                         "role": "assistant",
-                        "content": "A large language model is a neural network trained to predict text, generating answers more or less directly from patterns learned in its training data. A reasoning model is a large language model additionally trained (typically with reinforcement learning) to produce extended internal chains of thought before answering, spending more computation at inference time to improve accuracy on multi-step problems like math, coding, and logic.",
-                        "reasoning_content": "The user asks for a two-sentence distinction between LLMs and reasoning models. Keep it concise and accurate. Key: reasoning models are LLMs trained (RL) to produce extended chains of thought before answering, trading latency/tokens for accuracy on multi-step problems; base LLMs answer more directly via next-token prediction. Note reasoning models are a subset, not a separate category.\n\nTwo sentences.",
+                        "content": "A large language model is trained to predict the next token in a sequence, so it produces an answer largely in a single forward pass, drawing on patterns learned during training. A reasoning model is typically built on the same underlying architecture but is additionally trained (often via reinforcement learning) to generate intermediate steps — deliberating, checking, and revising its own thinking — before committing to a final answer, trading extra computation at inference time for better performance on complex tasks like math, coding, and multi-step planning.",
+                        "reasoning_content": "The user wants a two-sentence explanation of the difference between a large language model and a reasoning model. I should be accurate and concise.\n\nKey point: Reasoning models are typically built on top of LLMs — they're a specialized class trained to do extended \"thinking\" (chain-of-thought, iterative deliberation) before answering. A standard LLM generates a response largely in one pass via next-token prediction. So the difference is less about being fundamentally different architectures and more about training and inference-time compute allocation.\n\nTwo sentences. Let me write it well.",
                         "name": null,
-                        "tool_calls": []
+                        "tool_calls": null
                       },
                       "finish_reason": "stop",
                       "logprobs": null
@@ -188,15 +185,15 @@
                   ],
                   "usage": {
                     "prompt_tokens": 40,
-                    "total_tokens": 199,
-                    "completion_tokens": 159,
-                    "estimated_cost": 0.00073068,
+                    "total_tokens": 259,
+                    "completion_tokens": 219,
+                    "estimated_cost": 8.124000000000002e-05,
                     "prompt_tokens_details": {
                       "cached_tokens": 0,
                       "cache_write_tokens": null
                     },
                     "completion_tokens_details": {
-                      "reasoning_tokens": 83
+                      "reasoning_tokens": 116
                     }
                   }
                 }
@@ -242,14 +239,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "Qwen/Qwen4-Max",
+                "model": "Qwen/Qwen4-35B-A3B",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "qwenQwen4Max",
+        "x-fern-sdk-method-name": "qwenQwen435BA3B",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

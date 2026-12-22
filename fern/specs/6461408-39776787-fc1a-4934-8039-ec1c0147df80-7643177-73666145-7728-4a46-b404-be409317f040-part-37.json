@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "mistralai/mistral-nemo",
+        "summary": "minimax/minimax-m3.1-flash",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "mistralai/mistral-nemo",
+                "model": "minimax/minimax-m3.1-flash",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "mistralaiMistralNemo",
+        "x-fern-sdk-method-name": "minimaxMinimaxM31Flash",
         "x-fern-sdk-group-name": [
-          "Mistral"
+          "MiniMax"
         ]
       }
     }

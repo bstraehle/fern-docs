@@ -16,8 +16,241 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "muse-spark-open",
-        "responses": {},
+        "summary": "minimax-m4",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Mon, 21 Dec 2026 23:32:09 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Transfer-Encoding": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chunked"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Fireworks-Backend-Server-Time-To-First-Token": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0.204"
+              },
+              "Fireworks-Prompt-Tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 172
+              },
+              "Fireworks-Server-Processing-Time": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1.266"
+              },
+              "Fireworks-Server-Time-To-First-Token": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0.354"
+              },
+              "Permissions-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "camera=(), microphone=(), geolocation=()"
+              },
+              "Referrer-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-referrer"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "istio-envoy"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=63072000"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Origin"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "X-Frame-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DENY"
+              },
+              "X-Model-Version": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "MiniMaxAI/MiniMax-M4-1209-NVFP4-private"
+              },
+              "X-Ratelimit-Over-Limit": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no"
+              },
+              "X-Request-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chatcmpl-4b10bd39c66d4894928759d01ff5a0ef"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "content": {
+                                "type": "string"
+                              },
+                              "role": {
+                                "type": "string"
+                              },
+                              "reasoning_content": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "logprobs": {},
+                          "raw_output": {}
+                        }
+                      }
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "service_tier": {},
+                    "system_fingerprint": {},
+                    "object": {
+                      "type": "string"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "accepted_prediction_tokens": {},
+                            "rejected_prediction_tokens": {},
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "chatcmpl-2b377085",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "content": "A large language model is a broad type of AI trained to generate and understand text by predicting likely sequences of tokens. A reasoning model is typically an LLM specialized or prompted to solve complex problems through explicit multi-step inference, planning, and verification rather than relying only on immediate pattern-based generation.",
+                        "role": "assistant",
+                        "reasoning_content": "We need answer exactly two sentences. Need distinguish. Could say LLM broad class predicts/generates text; reasoning model is specialized/configured to perform multi-step inference, planning, verification, perhaps using chain/test-time compute. Need careful: reasoning model is still often an LLM, distinction not mutually exclusive. Two sentences."
+                      },
+                      "finish_reason": "stop",
+                      "logprobs": null,
+                      "raw_output": null
+                    }
+                  ],
+                  "created": 1797895928,
+                  "model": "accounts/fireworks/models/minimax-m4",
+                  "service_tier": null,
+                  "system_fingerprint": null,
+                  "object": "chat.completion",
+                  "usage": {
+                    "prompt_tokens": 172,
+                    "completion_tokens": 125,
+                    "total_tokens": 297,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": null,
+                      "rejected_prediction_tokens": null,
+                      "reasoning_tokens": 64
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -56,14 +289,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "accounts/fireworks/models/muse-spark-open",
+                "model": "accounts/fireworks/models/minimax-m4",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "museSparkOpen",
+        "x-fern-sdk-method-name": "minimaxM4",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

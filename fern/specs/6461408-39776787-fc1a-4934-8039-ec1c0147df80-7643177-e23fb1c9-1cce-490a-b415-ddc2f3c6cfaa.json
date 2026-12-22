@@ -239,6 +239,37 @@
         ]
       }
     },
+    "/audio/asr/sse": {
+      "post": {
+        "summary": "stepaudio-3-asr-max",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "file_url": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "model": "stepaudio-3-asr-max",
+                "file_url": "https://raw.githubusercontent.com/AssemblyAI-Community/audio-examples/main/20230607_me_canadian_wildfires.mp3"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "stepaudio3AsrMax",
+        "x-fern-sdk-group-name": [
+          "Audio"
+        ]
+      }
+    },
     "/audio/speech": {
       "post": {
         "summary": "stepaudio-3-tts",

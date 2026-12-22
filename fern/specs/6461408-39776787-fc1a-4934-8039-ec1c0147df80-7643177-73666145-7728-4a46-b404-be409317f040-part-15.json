@@ -51,7 +51,7 @@
     },
     "/chat/completions": {
       "post": {
-        "summary": "google/gemini-4-hydrogen",
+        "summary": "google/gemini-4-argon",
         "responses": {},
         "requestBody": {
           "content": {
@@ -82,7 +82,7 @@
                 }
               },
               "example": {
-                "model": "google/gemini-4-hydrogen",
+                "model": "google/gemini-4-argon",
                 "messages": [
                   {
                     "role": "user",
@@ -94,7 +94,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "googleGemini4Hydrogen",
+        "x-fern-sdk-method-name": "googleGemini4Argon",
         "x-fern-sdk-group-name": [
           "Gemini"
         ]

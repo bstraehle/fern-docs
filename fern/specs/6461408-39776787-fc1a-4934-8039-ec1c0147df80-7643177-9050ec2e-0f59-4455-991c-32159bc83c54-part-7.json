@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "qwen3.8-27b",
+        "summary": "inkling-2-small",
         "responses": {
           "200": {
             "description": "OK",
@@ -22,7 +22,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Tue, 15 Dec 2026 20:00:35 GMT"
+                "example": "Tue, 15 Dec 2026 13:15:55 GMT"
               },
               "Content-Type": {
                 "schema": {
@@ -34,7 +34,7 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 1299
+                "example": 1524
               },
               "Connection": {
                 "schema": {
@@ -52,7 +52,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "fae1ecab-6b60-48f5-ba78-8e6a934a28f9"
+                "example": "5171087a-e0b0-4697-8b21-2dd52de209f5"
               },
               "ratelimit-limit": {
                 "schema": {
@@ -100,7 +100,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "6b219c6200000000a4064566333683ce"
+                "example": "6b213d8a0000000036edfa580c7eec2a"
               },
               "vary": {
                 "schema": {
@@ -118,13 +118,13 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "cfEdge;dur=10,cfOrigin;dur=928"
+                "example": "cfEdge;dur=7,cfOrigin;dur=1129"
               },
               "CF-RAY": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "a6a809087c1bb152-LAX"
+                "example": "a6a5b842aa28b332-PDX"
               }
             },
             "content": {
@@ -228,16 +228,16 @@
                   }
                 },
                 "example": {
-                  "id": "chatcmpl-fae1ecab-6b60-48f5-ba78-8e6a934a28f9",
+                  "id": "chatcmpl-5171087a-e0b0-4697-8b21-2dd52de209f5",
                   "object": "chat.completion",
-                  "created": 1797364835,
-                  "model": "qwen3.8-27b",
+                  "created": 1797340555,
+                  "model": "inkling-2-small",
                   "choices": [
                     {
                       "index": 0,
                       "message": {
                         "role": "assistant",
-                        "content": "A large language model (LLM) is trained primarily to predict the next token based on vast amounts of text, excelling at pattern recognition and generating fluent, contextually appropriate content. In contrast, a reasoning model is specifically optimized or fine-tuned to perform structured, step-by-step logical deduction, often by using chain-of-thought techniques or reinforcement learning to break down complex problems and verify intermediate steps before arriving at a final answer.",
+                        "content": "A large language model (LLM) is a system trained to predict the next token in a sequence, generating responses by drawing on patterns learned from vast amounts of text. A reasoning model is a specialized type of LLM that is additionally trained or prompted to break down problems into intermediate steps and work through them deliberately, rather than producing answers purely by pattern-matching on surface-level language.\n\nIn practice, the distinction is about process: an LLM generates fluent, plausible text, while a reasoning model is optimized to produce more reliable results on complex tasks by simulating structured, multi-step thinking before arriving at a final answer.",
                         "refusal": null,
                         "audio": null,
                         "function_call": null,
@@ -252,11 +252,11 @@
                     }
                   ],
                   "service_tier": null,
-                  "system_fingerprint": "vllm-0.34.0-13db77e6",
+                  "system_fingerprint": "vllm-0.34.1rc1.dev353+g94e09ea83-tp4-08fd7c48",
                   "usage": {
-                    "prompt_tokens": 30,
-                    "total_tokens": 118,
-                    "completion_tokens": 88,
+                    "prompt_tokens": 31,
+                    "total_tokens": 166,
+                    "completion_tokens": 135,
                     "prompt_tokens_details": {
                       "cached_tokens": 0,
                       "created_cache_tokens": 0,
@@ -316,14 +316,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "qwen3.8-27b",
+                "model": "inkling-2-small",
                 "stream": false,
                 "max_tokens": 4096
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "qwen3827b",
+        "x-fern-sdk-method-name": "inkling2Small",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

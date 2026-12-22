@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "deepseek/deepseek-v4-flash-vision-exp",
+        "summary": "deepseek/deepseek-flash",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,19 +44,19 @@
                 }
               },
               "example": {
-                "model": "deepseek/deepseek-v4-flash-vision-exp",
+                "model": "deepseek/deepseek-flash",
                 "max_tokens": 4096,
                 "messages": [
                   {
                     "role": "user",
-                    "content": "Describe this image in one sentence."
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ]
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "deepseekDeepseekV4FlashVisionExp",
+        "x-fern-sdk-method-name": "deepseekDeepseekFlash",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

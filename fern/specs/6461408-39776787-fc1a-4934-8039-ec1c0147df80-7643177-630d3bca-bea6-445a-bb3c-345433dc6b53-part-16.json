@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "virtueai/VirtueGuard [Safety]",
+        "summary": "tencent/Hy4",
         "responses": {
           "200": {
             "description": "OK",
@@ -25,7 +25,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Thu, 03 Dec 2026 05:16:49 GMT"
+                "example": "Mon, 21 Dec 2026 23:32:06 GMT"
               },
               "Content-Type": {
                 "schema": {
@@ -37,7 +37,7 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 2079
+                "example": 3862
               },
               "Connection": {
                 "schema": {
@@ -49,7 +49,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "a64019f27ebb5ddf-PDX"
+                "example": "a6daaeff1809f8cb-PDX"
               },
               "CF-Cache-Status": {
                 "schema": {
@@ -85,25 +85,37 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "00-7d163453325aae4a4eee53712bb1147d-9d559b32407610cd-01"
+                "example": "00-07c4c82a12dea4be8758952bd30b47fe-c61457db60dc66a7-01"
               },
               "x-api-received": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "2026-12-03T05:16:48.714Z"
+                "example": "2026-12-21T23:32:00.554Z"
               },
               "x-cluster": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "dep-agqwc3ebe56cpmtfmdfpsztbnq"
+                "example": "dep-agrefhnr2b6udibw6jvr7bt224"
               },
               "x-request-id": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "31201cd2d970423cb03d3051fb881d2b-aws_uw2"
+                "example": "28aa4b8287ca498789009dd8e0061f4f-aws_uw2"
+              },
+              "x-smg-parser": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "legacy"
+              },
+              "x-smg-routed-worker-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "grpc://localhost:8000"
               },
               "x-together-path-policy-mode": {
                 "schema": {
@@ -121,7 +133,7 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 256
+                "example": 296
               },
               "x-together-routing": {
                 "schema": {
@@ -133,7 +145,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "31201cd2d970423cb03d3051fb881d2b-aws_uw2/2075a1b0/6e0cf276/d64ce455"
+                "example": "28aa4b8287ca498789009dd8e0061f4f-aws_uw2/b45a28c4/09c17d9a/49b36aad"
               },
               "Strict-Transport-Security": {
                 "schema": {
@@ -182,11 +194,17 @@
                               "content": {
                                 "type": "string"
                               },
+                              "refusal": {},
+                              "annotations": {
+                                "type": "array",
+                                "items": {}
+                              },
                               "reasoning_content": {
                                 "type": "string"
                               }
                             }
                           },
+                          "logprobs": {},
                           "finish_reason": {
                             "type": "string"
                           },
@@ -213,6 +231,9 @@
                           "properties": {
                             "cached_tokens": {
                               "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
                             }
                           }
                         },
@@ -221,6 +242,15 @@
                           "properties": {
                             "reasoning_tokens": {
                               "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            },
+                            "accepted_prediction_tokens": {
+                              "type": "integer"
+                            },
+                            "rejected_prediction_tokens": {
+                              "type": "integer"
                             }
                           }
                         }
@@ -228,38 +258,49 @@
                     },
                     "system_fingerprint": {
                       "type": "string"
+                    },
+                    "service_tier": {
+                      "type": "string"
                     }
                   }
                 },
                 "example": {
-                  "id": "31201cd2d970423cb03d3051fb881d2b-aws_uw2",
+                  "id": "28aa4b8287ca498789009dd8e0061f4f-aws_uw2",
                   "object": "chat.completion",
-                  "created": 1796275008,
-                  "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+                  "created": 1797895920,
+                  "model": "tencent/Hy4",
                   "choices": [
                     {
                       "index": 0,
                       "message": {
                         "role": "assistant",
-                        "content": "A large language model is a neural network trained to predict and generate text, so it can answer directly but may struggle with multi-step logic. A reasoning model is typically an LLM specialized—often through reinforcement learning—to generate intermediate reasoning and spend more compute at inference time, improving performance on complex tasks.",
-                        "reasoning_content": "We need answer user asks: \"In two sentences, what is the difference between a large language model and a reasoning model?\" Need concise two sentences. Need explain difference. We need be accurate. Large language model is trained to predict next token, can generate text, may or may not reason. Reasoning model often is an LLM fine-tuned/optimized to spend more compute at inference, produce intermediate reasoning/chain-of-thought, better at multi-step tasks. Need two sentences. Maybe mention all reasoning models are LLMs? Or distinction: LLM broadly refers to architecture/training objective; reasoning model is a type of LLM trained/fine-tuned (e.g., RL) to deliberate, self-check, and allocate more inference-time compute before answering. Two sentences. Ensure no unsupported. Could say: A large language model is a neural network trained on vast text to predict/generate language, so it can answer directly but may struggle with multi-step logic. A reasoning model is typically an LLM specialized (often via reinforcement learning) to generate intermediate reasoning and spend more compute at inference, improving performance on complex tasks. That's two sentences. That should satisfy. Need maybe \"difference\" not overly technical. Final only."
+                        "content": "A large language model is trained primarily to predict the next token, so it generates fluent, knowledgeable text by matching statistical patterns, while a reasoning model is usually that same kind of model further optimized to lay out explicit intermediate steps, test them, and self-correct before committing to an answer. The first favors fast, broad recall and can confidently hallucinate; the second trades extra test-time compute for more reliable logic, planning, and verification on multi-step problems.",
+                        "refusal": null,
+                        "annotations": [],
+                        "reasoning_content": "User wants a concise, exactly two-sentence explanation of the difference between a large language model (LLM) and a reasoning model.\n\nNeed to be accurate. Let's think about the distinction:\n- LLM: primarily trained to predict next tokens / generate fluent, statistically likely text based on patterns in data; excels at knowledge recall, summarization, style, but can hallucinate and doesn't explicitly verify steps.\n- Reasoning model: built (often on top of an LLM) to explicitly work through multi-step logic, planning, verification, and self-correction—typically using techniques like chain-of-thought, reinforcement learning on verifiable rewards, or search/test-time compute—before producing an answer.\n\nNeed exactly two sentences. Sentence 1: contrast core objective/mechanism. Sentence 2: contrast behavior/trade-off (fluency/knowledge vs. deliberate step-by-step reliability, with extra compute).\n\nDraft:\n\"A large language model is trained mainly to predict the next token, so it produces fluent, knowledgeable text by matching patterns in its training data, whereas a reasoning model is optimized to break a problem into explicit intermediate steps, check them, and revise them before answering. In practice, the former prioritizes speed and breadth of recall, while the latter spends more test-time compute on logic, planning, and verification to reduce errors on math, code, and multi-hop questions.\"\n\nCheck: exactly two sentences? Yes. Period after \"answering.\" then \"In practice... questions.\" Good.\n\nIs \"reasoning model\" a distinct model or an LLM trained differently? Better to hedge slightly: \"is typically an LLM further trained/optimized...\" Let's refine to avoid implying entirely separate architecture.\n\nRefined:\n\"A large language model is trained primarily to predict the next token, so it generates fluent, knowledgeable text by matching statistical patterns, while a reasoning model is usually that same kind of model further optimized to lay out explicit intermediate steps, test them, and self-correct before committing to an answer. The first favors fast, broad recall and can confidently hallucinate; the second trades extra test-time compute for more reliable logic, planning, and verification on multi-step problems.\"\n\nTwo sentences. Accurate, mentions nuance (\"usually that same kind of model further optimized\"). Good.\n\nNeed no extra text. Just the two sentences. Ensure no bullet, no intro.\n\nLet's double-check sentence count: \n1. \"A large language model ... committing to an answer.\" (comma + while, one period at end)\n2. \"The first favors ... multi-step problems.\" (semicolon inside, one period at end)\nExactly two.\n\nTone helpful, honest. Good."
                       },
+                      "logprobs": null,
                       "finish_reason": "stop",
-                      "matched_stop": 1
+                      "matched_stop": 120025
                     }
                   ],
                   "usage": {
-                    "prompt_tokens": 48,
-                    "completion_tokens": 312,
-                    "total_tokens": 360,
+                    "prompt_tokens": 50,
+                    "completion_tokens": 636,
+                    "total_tokens": 686,
                     "prompt_tokens_details": {
-                      "cached_tokens": 0
+                      "cached_tokens": 0,
+                      "audio_tokens": 0
                     },
                     "completion_tokens_details": {
-                      "reasoning_tokens": 249
+                      "reasoning_tokens": 543,
+                      "audio_tokens": 0,
+                      "accepted_prediction_tokens": 0,
+                      "rejected_prediction_tokens": 0
                     }
                   },
-                  "system_fingerprint": "default"
+                  "system_fingerprint": "default",
+                  "service_tier": "default"
                 }
               }
             }
@@ -288,29 +329,29 @@
                       }
                     }
                   },
-                  "safety_model": {
-                    "type": "string"
-                  },
                   "max_tokens": {
                     "type": "integer"
                   }
                 }
               },
               "example": {
-                "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+                "model": "tencent/Hy4",
                 "messages": [
+                  {
+                    "role": "system",
+                    "content": "You are a helpful, honest, and harmless assistant."
+                  },
                   {
                     "role": "user",
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "safety_model": "Virtue-AI/VirtueGuard-Text-Lite",
                 "max_tokens": 4096
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "virtueaiVirtueGuardSafety",
+        "x-fern-sdk-method-name": "tencentHy4",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

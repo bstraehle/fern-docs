@@ -1,0 +1,106 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Google Gemini API & Vertex AI API",
+    "version": "1.0.0",
+    "description": "| Feature | Gemini API | Vertex AI API |\n| --- | --- | --- |\n| Authentication | API key | IAM access |\n| Use Case | Prototyping | Production |\n| Enterprise Support | No | Yes |\n| MLOps | No | Full MLOps tools |\n| Data Residency | No control | Customizable |\n\n### About\n\n\"Gemini platform is a comprehensive platform for developers to build, scale, govern and optimize agents.\"\n\nGoogle builds its own Gemini, Gemma, Nano Banana and Veo models. The Gemini API serves them directly, and Vertex AI on Google Cloud also hosts models from other labs. On the workspace overview it is listed under **Cloud platforms**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Google Account (Gemini): [https://aistudio.google.com/](https://aistudio.google.com/)\n    \n- Google Cloud Account (Vertex AI): [https://cloud.google.com/](https://cloud.google.com/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd these keys to your **Postman Vault** as `google_gemini_api_key`, `google_vertex_ai_access_token` (Vertex AI only) (Vault icon in the footer, then **Add secret**, using these exact names). Requests read them as `{{vault:google_gemini_api_key}}` and so on, so your key never leaves your device. Vertex AI requests also need your Google Cloud project in the `projectId` collection variable, and a Vertex access token from `gcloud auth print-access-token`.\n\n### Documentation\n\n- API (Gemini): [https://ai.google.dev/gemini-api/docs/quickstart?lang=rest](https://ai.google.dev/gemini-api/docs/quickstart?lang=rest)\n    \n- API (Vertex AI): [https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/overview](https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/overview)\n    \n- Models (Gemini): [https://ai.google/get-started/our-models/](https://ai.google/get-started/our-models/)\n    \n- Models (Vertex AI): [https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/inference#supported-models](https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/inference#supported-models)\n    \n- OpenAI Compatible: [https://ai.google.dev/gemini-api/docs/openai](https://ai.google.dev/gemini-api/docs/openai)"
+  },
+  "servers": [
+    {
+      "url": "https://generativelanguage.googleapis.com/v1beta"
+    },
+    {
+      "url": "https://aiplatform.googleapis.com"
+    },
+    {
+      "url": "https://us-central1-aiplatform.googleapis.com/v1"
+    },
+    {
+      "url": "{temp.uri}"
+    }
+  ],
+  "paths": {
+    "/interactions": {
+      "post": {
+        "summary": "gemini-3.1-flash-lite-image",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "{{vault:google_gemini_api_key}}"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "generation_config": {
+                    "type": "object",
+                    "properties": {
+                      "temperature": {
+                        "type": "integer"
+                      },
+                      "max_output_tokens": {
+                        "type": "integer"
+                      },
+                      "top_p": {
+                        "type": "number"
+                      },
+                      "image_config": {
+                        "type": "object",
+                        "properties": {
+                          "image_size": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "response_modalities": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "example": {
+                "model": "models/gemini-3.1-flash-lite-image",
+                "input": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text.",
+                "generation_config": {
+                  "temperature": 1,
+                  "max_output_tokens": 65536,
+                  "top_p": 0.95,
+                  "image_config": {
+                    "image_size": "1K"
+                  }
+                },
+                "response_modalities": [
+                  "image",
+                  "text"
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "gemini31FlashLiteImage",
+        "x-fern-sdk-group-name": [
+          "Gemini API",
+          "gemini-3.1"
+        ]
+      }
+    }
+  }
+}

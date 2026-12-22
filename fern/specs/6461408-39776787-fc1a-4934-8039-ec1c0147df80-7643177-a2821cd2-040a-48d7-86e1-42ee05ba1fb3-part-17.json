@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "mistral-medium-2312",
+        "summary": "mistral-medium-3.5",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "mistral-medium-2312",
+                "model": "mistral-medium-3.5",
                 "messages": [
                   {
                     "role": "user",
@@ -56,7 +56,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "mistralMedium2312",
+        "x-fern-sdk-method-name": "mistralMedium35",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

@@ -1,0 +1,72 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Novita API",
+    "version": "1.0.0",
+    "description": "### About\n\n\"Novita AI provides 200+ Model APIs, custom deployment, GPU Instances, and Serverless GPUs.\"\n\nNovita runs open models from other labs, such as DeepSeek, MiMo and GLM, through an OpenAI-compatible API, plus image, audio and video models. On the workspace overview it is listed under **Inference hosts**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Novita Account: [https://novita.ai/console](https://novita.ai/console)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `novita_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:novita_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://novita.ai/docs/api-reference/basic-authentication](https://novita.ai/docs/api-reference/basic-authentication)\n    \n- Models: [https://novita.ai/models-console](https://novita.ai/models-console)"
+  },
+  "servers": [
+    {
+      "url": "https://api.novita.ai/v3/openai"
+    },
+    {
+      "url": "https://api.novita.ai/v3"
+    },
+    {
+      "url": "https://api.novita.ai/v3beta"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "zai-org/glm-5.3-flashX",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "zai-org/glm-5.3-flashX",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "zaiOrgGlm53FlashX",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    }
+  }
+}

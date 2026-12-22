@@ -1151,7 +1151,7 @@
     },
     "/openai/v1/responses": {
       "post": {
-        "summary": "openai.gpt-6-astra",
+        "summary": "openai.gpt-6.3-astra",
         "responses": {},
         "requestBody": {
           "content": {
@@ -1171,14 +1171,14 @@
                 }
               },
               "example": {
-                "model": "openai.gpt-6-astra",
+                "model": "openai.gpt-6.3-astra",
                 "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
                 "max_output_tokens": 4096
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "openaiGpt6Astra",
+        "x-fern-sdk-method-name": "openaiGpt63Astra",
         "x-fern-sdk-group-name": [
           "OpenAI",
           "Mantle API"

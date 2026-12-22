@@ -16,8 +16,191 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "zai-org/GLM-5.1",
-        "responses": {},
+        "summary": "thinkingmachines/Inkling-2-Mini",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:01:11 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2605
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Accept-Encoding"
+              },
+              "server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "uvicorn"
+              },
+              "vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Origin"
+              },
+              "x-robots-tag": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "noindex"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "RQop2vvvz7V2QkqDSRpwTaqe"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "service_tier": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "reasoning_content": {
+                                "type": "string"
+                              },
+                              "name": {},
+                              "tool_calls": {}
+                            }
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "logprobs": {}
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "estimated_cost": {
+                          "type": "number"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens": {}
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "service_tier": "default",
+                  "id": "chatcmpl-RQop2vvvz7V2QkqDSRpwTaqe",
+                  "object": "chat.completion",
+                  "created": 1797364871,
+                  "model": "thinkingmachines/Inkling-2-Mini",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model is a broad class of systems trained on vast text to estimate language and generate plausible tokens, excelling at fluent, general-purpose text. A reasoning model is an LLM-style system explicitly optimized for multi-step inference—planning, decomposition, verification, and often explicit intermediate reasoning—so it aims to be right about complex problems rather than merely sound fluent.",
+                        "reasoning_content": "The user asks: \"In two sentences, what is the difference between a large language model and a reasoning model?\" Need answer in two sentences. Need ensure accuracy. Need formulate concise distinction.\n\nLet's reason content:\nLarge language model (LLM): a model trained on large text corpora to predict next tokens / generate human-like text; broadly a class of probabilistic language models, regardless of reasoning. Reasoning model: an LLM (or related) specifically optimized/trained/prompted to perform multi-step inference, planning, problem solving, and generating explicit intermediate reasoning (chain-of-thought), often with tool use/verification. Difference isn't mutually exclusive: reasoning models are typically large language models adapted/tuned for reasoning. Need exactly two sentences. Avoid saying LLM can't reason; say standard LLMs may produce reasoning text but are optimized for fluent prediction, while reasoning models are designed to improve compositional, multi-step inference and self-checking.\n\nNeed final with two sentences only. Ensure no bullet. Count sentences exactly two. Sentence 1: A large language model is a broad class of systems trained on vast text to estimate language and generate/predict plausible tokens, exceling at fluent, general-purpose text. Sentence 2: A reasoning model is an LLM-style system explicitly optimized for multi-step inference—planning, decomposition, verification, and often explicit intermediate reasoning—so it aims to be right about complex problems rather than merely sound fluent. That's two sentences. Good.\n\nNeed no extra. Ensure answer says difference. final only.",
+                        "name": null,
+                        "tool_calls": null
+                      },
+                      "finish_reason": "stop",
+                      "logprobs": null
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 33,
+                    "total_tokens": 455,
+                    "completion_tokens": 422,
+                    "estimated_cost": 0.000129075,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": null
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 337
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -56,14 +239,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "zai-org/GLM-5.1",
+                "model": "thinkingmachines/Inkling-2-Mini",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "zaiOrgGLM51",
+        "x-fern-sdk-method-name": "thinkingmachinesInkling2Mini",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

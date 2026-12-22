@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "deepseek/deepseek-v4.1-flash-1017",
+        "summary": "deepseek/deepseek-chat",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "deepseek/deepseek-v4.1-flash-1017",
+                "model": "deepseek/deepseek-chat",
                 "messages": [
                   {
                     "role": "user",
@@ -59,7 +59,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "deepseekDeepseekV41Flash1017",
+        "x-fern-sdk-method-name": "deepseekDeepseekChat",
         "x-fern-sdk-group-name": [
           "DeepSeek"
         ]

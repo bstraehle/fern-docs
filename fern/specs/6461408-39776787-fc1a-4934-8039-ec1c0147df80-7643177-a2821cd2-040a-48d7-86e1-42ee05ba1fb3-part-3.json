@@ -81,6 +81,39 @@
         ]
       }
     },
+    "/audio/transcriptions": {
+      "post": {
+        "summary": "voxtral-mini-transcribe-realtime-3-1",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string",
+                    "example": "voxtral-mini-transcribe-realtime-3-1"
+                  },
+                  "file_url": {
+                    "type": "string",
+                    "example": "https://raw.githubusercontent.com/AssemblyAI-Community/audio-examples/main/20230607_me_canadian_wildfires.mp3"
+                  }
+                }
+              },
+              "example": {
+                "model": "voxtral-mini-transcribe-realtime-3-1",
+                "file_url": "https://raw.githubusercontent.com/AssemblyAI-Community/audio-examples/main/20230607_me_canadian_wildfires.mp3"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "voxtralMiniTranscribeRealtime31",
+        "x-fern-sdk-group-name": [
+          "Audio"
+        ]
+      }
+    },
     "/chat/completions": {
       "post": {
         "summary": "codestral-latest",

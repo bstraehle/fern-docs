@@ -16,8 +16,183 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "thinkingmachines/Inkling-2-Small",
-        "responses": {},
+        "summary": "tencent/Hy4-flash",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Mon, 21 Dec 2026 23:31:56 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 925
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "uvicorn"
+              },
+              "vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Origin"
+              },
+              "x-robots-tag": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "noindex"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "RdMq6Hn1ElorfL8xKDLvwteJ"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "service_tier": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "reasoning_content": {},
+                              "name": {},
+                              "tool_calls": {}
+                            }
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "logprobs": {}
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "estimated_cost": {
+                          "type": "number"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens": {}
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "service_tier": "default",
+                  "id": "chatcmpl-RdMq6Hn1ElorfL8xKDLvwteJ",
+                  "object": "chat.completion",
+                  "created": 1797895916,
+                  "model": "tencent/Hy4-flash",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model (LLM) is trained to predict and generate human-like text by learning patterns from vast amounts of data, focusing on fluency and coherence. A reasoning model builds on this by incorporating structured methods—like logic, step-by-step inference, or symbolic rules—to solve problems, draw conclusions, or make decisions more reliably beyond mere pattern matching.",
+                        "reasoning_content": null,
+                        "name": null,
+                        "tool_calls": null
+                      },
+                      "finish_reason": "stop",
+                      "logprobs": null
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 42,
+                    "total_tokens": 114,
+                    "completion_tokens": 72,
+                    "estimated_cost": 2.3171999999999998e-05,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": null
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -56,14 +231,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "thinkingmachines/Inkling-2-Small",
+                "model": "tencent/Hy4-flash",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "thinkingmachinesInkling2Small",
+        "x-fern-sdk-method-name": "tencentHy4Flash",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

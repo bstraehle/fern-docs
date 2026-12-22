@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "moonshotai/Kimi-K3.1-Pro",
+        "summary": "moonshotai/Kimi-K3",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "moonshotai/Kimi-K3.1-Pro",
+                "model": "moonshotai/Kimi-K3",
                 "messages": [
                   {
                     "role": "system",
@@ -63,7 +63,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "moonshotaiKimiK31Pro",
+        "x-fern-sdk-method-name": "moonshotaiKimiK3",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

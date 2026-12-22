@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "zai-org/GLM-5.3",
+        "summary": "thinkingmachines/Inkling-2-Small",
         "responses": {},
         "requestBody": {
           "content": {
@@ -56,14 +56,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "zai-org/GLM-5.3",
+                "model": "thinkingmachines/Inkling-2-Small",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "zaiOrgGLM53",
+        "x-fern-sdk-method-name": "thinkingmachinesInkling2Small",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

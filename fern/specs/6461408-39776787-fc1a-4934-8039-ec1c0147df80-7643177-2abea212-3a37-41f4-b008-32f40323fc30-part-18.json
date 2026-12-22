@@ -13,7 +13,7 @@
   "paths": {
     "/messages": {
       "post": {
-        "summary": "claude-sonnet-5",
+        "summary": "claude-sonnet-4-6",
         "parameters": [
           {
             "name": "anthropic-version",
@@ -32,7 +32,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Thu, 03 Dec 2026 01:39:57 GMT"
+                "example": "Thu, 03 Dec 2026 01:39:53 GMT"
               },
               "Content-Type": {
                 "schema": {
@@ -68,7 +68,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "2026-12-03T01:39:56Z"
+                "example": "2026-12-03T01:39:51Z"
               },
               "anthropic-ratelimit-output-tokens-limit": {
                 "schema": {
@@ -86,7 +86,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "2026-12-03T01:39:57Z"
+                "example": "2026-12-03T01:39:53Z"
               },
               "anthropic-ratelimit-requests-limit": {
                 "schema": {
@@ -104,7 +104,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "2026-12-03T01:39:55Z"
+                "example": "2026-12-03T01:39:51Z"
               },
               "anthropic-ratelimit-tokens-limit": {
                 "schema": {
@@ -122,7 +122,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "2026-12-03T01:39:56Z"
+                "example": "2026-12-03T01:39:51Z"
               },
               "accept-encoding": {
                 "schema": {
@@ -140,13 +140,13 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "req_011ChdwTkUs4XFG4hR4drnYv"
+                "example": "req_011ChdwTUQjMQSiTnXv7vWWq"
               },
               "traceresponse": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "00-88329523f9e4bffd040527ac80e7ba95-23b72e1de680ff00-01"
+                "example": "00-b3c43b912822610ed0107e7316ebe729-94b27019ca9c81da-01"
               },
               "vary": {
                 "schema": {
@@ -154,17 +154,11 @@
                 },
                 "example": "Accept-Encoding"
               },
-              "Content-Security-Policy": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "default-src 'none'; frame-ancestors 'none'"
-              },
               "server-timing": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "x-originResponse;dur=2435"
+                "example": "x-originResponse;dur=2148"
               },
               "Server": {
                 "schema": {
@@ -172,23 +166,29 @@
                 },
                 "example": "cloudflare"
               },
-              "cf-cache-status": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "DYNAMIC"
-              },
               "X-Robots-Tag": {
                 "schema": {
                   "type": "string"
                 },
                 "example": "none"
               },
+              "Content-Security-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "default-src 'none'; frame-ancestors 'none'"
+              },
+              "cf-cache-status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
               "CF-RAY": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "a63edc3e293f95e1-SEA"
+                "example": "a63edc26ad9f595c-SEA"
               }
             },
             "content": {
@@ -254,14 +254,6 @@
                         "output_tokens": {
                           "type": "integer"
                         },
-                        "output_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "thinking_tokens": {
-                              "type": "integer"
-                            }
-                          }
-                        },
                         "service_tier": {
                           "type": "string"
                         },
@@ -277,14 +269,14 @@
                   }
                 },
                 "example": {
-                  "model": "claude-sonnet-5",
-                  "id": "msg_011ChdwTkcZEgFr8mwQvvgXA",
+                  "model": "claude-sonnet-4-6",
+                  "id": "msg_011ChdwTUZAMckgoJUfKsbPe",
                   "type": "message",
                   "role": "assistant",
                   "content": [
                     {
                       "type": "text",
-                      "text": "A large language model (LLM) is a broad class of AI systems trained on vast amounts of text to predict and generate human-like language, excelling at tasks like writing, summarization, and conversation by drawing on learned patterns. A reasoning model is typically a specialized type of LLM (or built on top of one) that is specifically optimized—often through additional training techniques like chain-of-thought prompting or reinforcement learning—to perform multi-step logical reasoning, problem-solving, and planning more reliably than a general-purpose LLM."
+                      "text": "A large language model (LLM) generates responses by predicting the next most likely token based on patterns learned during training, producing answers quickly but without explicit deliberation. A reasoning model, by contrast, is designed to work through problems step-by-step—often using techniques like chain-of-thought processing or search—before arriving at a final answer, making it better suited for complex logical, mathematical, or multi-step problems."
                     }
                   ],
                   "container": null,
@@ -292,17 +284,14 @@
                   "stop_sequence": null,
                   "stop_details": null,
                   "usage": {
-                    "input_tokens": 30,
+                    "input_tokens": 25,
                     "cache_creation_input_tokens": 0,
                     "cache_read_input_tokens": 0,
                     "cache_creation": {
                       "ephemeral_5m_input_tokens": 0,
                       "ephemeral_1h_input_tokens": 0
                     },
-                    "output_tokens": 173,
-                    "output_tokens_details": {
-                      "thinking_tokens": 0
-                    },
+                    "output_tokens": 93,
                     "service_tier": "standard",
                     "inference_geo": "global",
                     "speed": "standard"
@@ -342,7 +331,7 @@
                 }
               },
               "example": {
-                "model": "claude-sonnet-5",
+                "model": "claude-sonnet-4-6",
                 "max_tokens": 4096,
                 "messages": [
                   {
@@ -354,7 +343,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "claudeSonnet5",
+        "x-fern-sdk-method-name": "claudeSonnet46",
         "x-fern-sdk-group-name": [
           "Messages"
         ]

@@ -1,0 +1,401 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Nebius AI API",
+    "version": "1.0.0",
+    "description": "### About\n\n\"Build and scale faster on the purpose-built AI cloud, engineered from silicon to API.\"\n\nNebius runs open models from other labs, such as DeepSeek, Qwen and GLM, through OpenAI-compatible Chat and Responses APIs. On the workspace overview it is listed under **Inference hosts**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Nebius AI Account: [https://tokenfactory.nebius.com/](https://tokenfactory.nebius.com/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `nebius_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:nebius_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://docs.tokenfactory.nebius.com/quickstart](https://docs.tokenfactory.nebius.com/quickstart)\n    \n- Models: [https://tokenfactory.nebius.com/](https://tokenfactory.nebius.com/)"
+  },
+  "servers": [
+    {
+      "url": "https://api.studio.nebius.ai/v1"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "zai-org/GLM-5.3-Flash",
+        "description": "Create a text completion with the specified model from AI Studio using the chat format. You need to provide the list of messages, where each message is a dictionary with two keys: `role`, which is one of `system` / `user` / `assistant` , and `message` , which is a string - the content of the message.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:01:52 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 4624
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Accept-Encoding"
+              },
+              "vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Origin"
+              },
+              "x-ratelimit-limit-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1000
+              },
+              "x-ratelimit-limit-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2000000
+              },
+              "x-ratelimit-remaining-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 999
+              },
+              "x-ratelimit-remaining-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1999465
+              },
+              "x-ratelimit-reset-requests": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1s"
+              },
+              "x-ratelimit-reset-tokens": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1s"
+              },
+              "x-ratelimit-dynamic-scale-requests": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1.00"
+              },
+              "x-ratelimit-dynamic-scale-tokens": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1.00"
+              },
+              "x-ratelimit-dynamic-period-remaining": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "900s"
+              },
+              "x-ratelimit-dynamic-period-usage-requests": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0%"
+              },
+              "x-ratelimit-dynamic-period-usage-tokens": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0%"
+              },
+              "x-inference-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "9462f8e8002a497eb2b45c47af4da141"
+              },
+              "access-control-allow-origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "access-control-allow-credentials": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "true"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "691d1a1cd061e7bbbfdea4c2e7205d51"
+              },
+              "strict-transport-security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=31536000; includeSubDomains"
+              },
+              "x-trace-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "880ed1e8d174bfc7c3004930945a99f2"
+              },
+              "x-served-by": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "api.tokenfactory.us-north1.nebius.com"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "index": {
+                            "type": "integer"
+                          },
+                          "logprobs": {},
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "content": {
+                                "type": "string"
+                              },
+                              "refusal": {},
+                              "role": {
+                                "type": "string"
+                              },
+                              "annotations": {},
+                              "audio": {},
+                              "function_call": {},
+                              "tool_calls": {},
+                              "reasoning_content": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "matched_stop": {
+                            "type": "integer"
+                          }
+                        }
+                      }
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "moderation": {},
+                    "service_tier": {},
+                    "system_fingerprint": {},
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "accepted_prediction_tokens": {},
+                            "audio_tokens": {},
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            },
+                            "rejected_prediction_tokens": {}
+                          }
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "audio_tokens": {},
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "prompt_cache_hit_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_cache_miss_tokens": {
+                          "type": "integer"
+                        },
+                        "reasoning_tokens": {
+                          "type": "integer"
+                        }
+                      }
+                    },
+                    "metadata": {
+                      "type": "object",
+                      "properties": {
+                        "weight_version": {
+                          "type": "string"
+                        },
+                        "weight_versions": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "version": {
+                                "type": "string"
+                              },
+                              "start": {
+                                "type": "integer"
+                              },
+                              "end": {
+                                "type": "integer"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "9462f8e8002a497eb2b45c47af4da141",
+                  "choices": [
+                    {
+                      "finish_reason": "stop",
+                      "index": 0,
+                      "logprobs": null,
+                      "message": {
+                        "content": "A large language model (LLM) is a neural network trained on massive text datasets to predict the next token, typically generating responses directly based on learned patterns. A reasoning model is a type of LLM that has been additionally trained—often via reinforcement learning—to produce extended chains of internal \"thinking\" before giving its final answer, allowing it to work through complex problems step by step rather than responding immediately.",
+                        "refusal": null,
+                        "role": "assistant",
+                        "annotations": null,
+                        "audio": null,
+                        "function_call": null,
+                        "tool_calls": null,
+                        "reasoning_content": "The user is asking about the difference between a large language model (LLM) and a reasoning model, in two sentences. This is a factual/technical question about AI systems.\n\nLet me think about what the actual distinction is:\n\n**Large Language Model (LLM):**\n- A neural network trained on vast amounts of text data to predict the next token\n- The core architecture is typically a transformer\n- \"Large\" refers to the scale of parameters and training data\n- LLMs generate responses token by token, essentially pattern-matching based on learned statistical relationships\n\n**Reasoning Model:**\n- This is a newer category (like OpenAI's o1/o3, DeepSeek R1, Claude with extended thinking, etc.)\n- Reasoning models are still LLMs at their core, but they're trained (often via reinforcement learning) to produce extended chains of thought before giving a final answer\n- They generate intermediate reasoning steps—thinking tokens—before answering\n- This test-time compute allows them to work through problems step by step, improving performance on math, logic, coding, and complex problems\n- The key distinction is that they've been trained to deliberate and reason through problems rather than answering immediately\n\nSo the relationship is somewhat hierarchical: reasoning models ARE large language models, but they're a specialized type trained to engage in extended, deliberate chains of thought before producing answers, whereas standard LLMs typically generate responses directly token-by-token.\n\nThe distinction:\n1. Standard LLM: predicts next tokens based on patterns, produces answers immediately (or with minimal deliberation)\n2. Reasoning model: an LLM trained (often with RL) to produce long chains of internal reasoning/thinking before finalizing an answer, effectively spending more compute at inference time to work through problems\n\nThe user wants exactly two sentences. This is a format constraint I should honor. Let me draft:\n\nSentence 1: A large language model is a neural network trained on vast text data to predict and generate text, typically producing responses token-by-token based on learned patterns.\n\nSentence 2: A reasoning model is a type of large language model that has been additionally trained (often via reinforcement learning) to generate extended chains of internal \"thinking\" before answering, allowing it to work through complex problems step by step rather than responding immediately.\n\nThat captures the essence in two sentences. Let me refine for clarity and conciseness:\n\n\"A large language model (LLM) is a neural network trained on massive text datasets to predict the next word, generating responses directly based on patterns it learned. A reasoning model is a type of LLM that's been additionally trained—often through reinforcement learning—to produce extended chains of internal 'thinking' before giving its final answer, letting it work through complex problems step by step rather than responding immediately.\"\n\nThat's good. Two sentences, accurate, concise. The key insight that reasoning models are a subtype of LLMs is important to convey, since it's a common misconception that they're entirely different things.\n\nFormat: exactly two sentences, no headers or lists needed. Keep it tight."
+                      },
+                      "matched_stop": 154827
+                    }
+                  ],
+                  "created": 1797364912,
+                  "model": "zai-org/GLM-5.3-Flash",
+                  "object": "chat.completion",
+                  "moderation": null,
+                  "service_tier": null,
+                  "system_fingerprint": null,
+                  "usage": {
+                    "completion_tokens": 706,
+                    "prompt_tokens": 30,
+                    "total_tokens": 736,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": null,
+                      "audio_tokens": null,
+                      "reasoning_tokens": 624,
+                      "rejected_prediction_tokens": null
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": null,
+                      "cached_tokens": 0
+                    },
+                    "prompt_cache_hit_tokens": 0,
+                    "prompt_cache_miss_tokens": 30,
+                    "reasoning_tokens": 624
+                  },
+                  "metadata": {
+                    "weight_version": "default",
+                    "weight_versions": [
+                      {
+                        "version": "default",
+                        "start": 0,
+                        "end": 706
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "zai-org/GLM-5.3-Flash",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "zaiOrgGLM53Flash",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    }
+  }
+}

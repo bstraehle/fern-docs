@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "reka-flash-3",
+        "summary": "qwen3.6-27b",
         "responses": {},
         "requestBody": {
           "content": {
@@ -53,14 +53,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "reka-flash-3",
+                "model": "qwen3.6-27b",
                 "stream": false,
                 "max_tokens": 4096
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "rekaFlash3",
+        "x-fern-sdk-method-name": "qwen3627b",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

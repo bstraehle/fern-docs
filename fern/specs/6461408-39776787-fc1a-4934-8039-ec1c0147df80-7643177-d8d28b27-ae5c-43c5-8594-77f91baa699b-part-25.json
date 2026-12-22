@@ -19,7 +19,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "zai-org/glm-5.3-flashX",
+        "summary": "zai-org/glm-5.3",
         "responses": {},
         "requestBody": {
           "content": {
@@ -50,7 +50,7 @@
                 }
               },
               "example": {
-                "model": "zai-org/glm-5.3-flashX",
+                "model": "zai-org/glm-5.3",
                 "messages": [
                   {
                     "role": "user",
@@ -62,7 +62,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "zaiOrgGlm53FlashX",
+        "x-fern-sdk-method-name": "zaiOrgGlm53",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

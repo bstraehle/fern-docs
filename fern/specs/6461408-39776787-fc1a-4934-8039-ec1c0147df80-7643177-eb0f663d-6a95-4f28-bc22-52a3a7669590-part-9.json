@@ -13,8 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "nvidia/Nemotron-3-Ultra-550b-a55b",
-        "description": "Create a text completion with the specified model from AI Studio using the chat format. You need to provide the list of messages, where each message is a dictionary with two keys: `role`, which is one of `system` / `user` / `assistant` , and `message` , which is a string - the content of the message.",
+        "summary": "moonshotai/Kimi-K3.1-Pro",
         "responses": {},
         "requestBody": {
           "content": {
@@ -45,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "nvidia/Nemotron-3-Ultra-550b-a55b",
+                "model": "moonshotai/Kimi-K3.1-Pro",
                 "messages": [
                   {
                     "role": "user",
@@ -57,7 +56,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "nvidiaNemotron3Ultra550bA55b",
+        "x-fern-sdk-method-name": "moonshotaiKimiK31Pro",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

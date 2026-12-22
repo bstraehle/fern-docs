@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "summary": "moonshotai/kimi-k3.1-pro",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+                "model": "moonshotai/kimi-k3.1-pro",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "nvidiaNemotron3Ultra550bA55bFree",
+        "x-fern-sdk-method-name": "moonshotaiKimiK31Pro",
         "x-fern-sdk-group-name": [
-          "NVIDIA"
+          "Moonshot"
         ]
       }
     }

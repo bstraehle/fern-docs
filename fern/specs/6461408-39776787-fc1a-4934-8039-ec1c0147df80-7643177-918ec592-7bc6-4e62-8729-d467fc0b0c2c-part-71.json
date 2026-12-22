@@ -16,8 +16,194 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "tencent/Hy4-preview",
-        "responses": {},
+        "summary": "Qwen/Qwen4-Max",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 13:18:31 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1365
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Accept-Encoding"
+              },
+              "server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "uvicorn"
+              },
+              "vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Origin"
+              },
+              "x-robots-tag": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "noindex"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "RFNJRiFHZt3chtZv3DRkId80"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "service_tier": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "reasoning_content": {
+                                "type": "string"
+                              },
+                              "name": {},
+                              "tool_calls": {
+                                "type": "array",
+                                "items": {}
+                              }
+                            }
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "logprobs": {}
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "estimated_cost": {
+                          "type": "number"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens": {}
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "service_tier": "default",
+                  "id": "chatcmpl-RFNJRiFHZt3chtZv3DRkId80",
+                  "object": "chat.completion",
+                  "created": 1797340707,
+                  "model": "Qwen/Qwen4-Max",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model is a neural network trained to predict text, generating answers more or less directly from patterns learned in its training data. A reasoning model is a large language model additionally trained (typically with reinforcement learning) to produce extended internal chains of thought before answering, spending more computation at inference time to improve accuracy on multi-step problems like math, coding, and logic.",
+                        "reasoning_content": "The user asks for a two-sentence distinction between LLMs and reasoning models. Keep it concise and accurate. Key: reasoning models are LLMs trained (RL) to produce extended chains of thought before answering, trading latency/tokens for accuracy on multi-step problems; base LLMs answer more directly via next-token prediction. Note reasoning models are a subset, not a separate category.\n\nTwo sentences.",
+                        "name": null,
+                        "tool_calls": []
+                      },
+                      "finish_reason": "stop",
+                      "logprobs": null
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 40,
+                    "total_tokens": 199,
+                    "completion_tokens": 159,
+                    "estimated_cost": 0.00073068,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": null
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 83
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -56,14 +242,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "tencent/Hy4-preview",
+                "model": "Qwen/Qwen4-Max",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "tencentHy4Preview",
+        "x-fern-sdk-method-name": "qwenQwen4Max",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

@@ -16,191 +16,8 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "Qwen/Qwen4-35B-A3B",
-        "responses": {
-          "200": {
-            "description": "OK",
-            "headers": {
-              "Date": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Tue, 15 Dec 2026 20:01:07 GMT"
-              },
-              "Content-Type": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "application/json"
-              },
-              "Content-Length": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 1714
-              },
-              "Connection": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "close"
-              },
-              "Vary": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Accept-Encoding"
-              },
-              "server": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "uvicorn"
-              },
-              "vary": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Origin"
-              },
-              "x-robots-tag": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "noindex"
-              },
-              "x-request-id": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "RDC4aOsLeQLdXCey7Z87OQCw"
-              }
-            },
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object",
-                  "properties": {
-                    "service_tier": {
-                      "type": "string"
-                    },
-                    "id": {
-                      "type": "string"
-                    },
-                    "object": {
-                      "type": "string"
-                    },
-                    "created": {
-                      "type": "integer"
-                    },
-                    "model": {
-                      "type": "string"
-                    },
-                    "choices": {
-                      "type": "array",
-                      "items": {
-                        "type": "object",
-                        "properties": {
-                          "index": {
-                            "type": "integer"
-                          },
-                          "message": {
-                            "type": "object",
-                            "properties": {
-                              "role": {
-                                "type": "string"
-                              },
-                              "content": {
-                                "type": "string"
-                              },
-                              "reasoning_content": {
-                                "type": "string"
-                              },
-                              "name": {},
-                              "tool_calls": {}
-                            }
-                          },
-                          "finish_reason": {
-                            "type": "string"
-                          },
-                          "logprobs": {}
-                        }
-                      }
-                    },
-                    "usage": {
-                      "type": "object",
-                      "properties": {
-                        "prompt_tokens": {
-                          "type": "integer"
-                        },
-                        "total_tokens": {
-                          "type": "integer"
-                        },
-                        "completion_tokens": {
-                          "type": "integer"
-                        },
-                        "estimated_cost": {
-                          "type": "number"
-                        },
-                        "prompt_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "cached_tokens": {
-                              "type": "integer"
-                            },
-                            "cache_write_tokens": {}
-                          }
-                        },
-                        "completion_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "reasoning_tokens": {
-                              "type": "integer"
-                            }
-                          }
-                        }
-                      }
-                    }
-                  }
-                },
-                "example": {
-                  "service_tier": "default",
-                  "id": "chatcmpl-RDC4aOsLeQLdXCey7Z87OQCw",
-                  "object": "chat.completion",
-                  "created": 1797364867,
-                  "model": "Qwen/Qwen4-35B-A3B",
-                  "choices": [
-                    {
-                      "index": 0,
-                      "message": {
-                        "role": "assistant",
-                        "content": "A large language model is trained to predict the next token in a sequence, so it produces an answer largely in a single forward pass, drawing on patterns learned during training. A reasoning model is typically built on the same underlying architecture but is additionally trained (often via reinforcement learning) to generate intermediate steps — deliberating, checking, and revising its own thinking — before committing to a final answer, trading extra computation at inference time for better performance on complex tasks like math, coding, and multi-step planning.",
-                        "reasoning_content": "The user wants a two-sentence explanation of the difference between a large language model and a reasoning model. I should be accurate and concise.\n\nKey point: Reasoning models are typically built on top of LLMs — they're a specialized class trained to do extended \"thinking\" (chain-of-thought, iterative deliberation) before answering. A standard LLM generates a response largely in one pass via next-token prediction. So the difference is less about being fundamentally different architectures and more about training and inference-time compute allocation.\n\nTwo sentences. Let me write it well.",
-                        "name": null,
-                        "tool_calls": null
-                      },
-                      "finish_reason": "stop",
-                      "logprobs": null
-                    }
-                  ],
-                  "usage": {
-                    "prompt_tokens": 40,
-                    "total_tokens": 259,
-                    "completion_tokens": 219,
-                    "estimated_cost": 8.124000000000002e-05,
-                    "prompt_tokens_details": {
-                      "cached_tokens": 0,
-                      "cache_write_tokens": null
-                    },
-                    "completion_tokens_details": {
-                      "reasoning_tokens": 116
-                    }
-                  }
-                }
-              }
-            }
-          }
-        },
+        "summary": "Qwen/Qwen3.8-27B",
+        "responses": {},
         "requestBody": {
           "content": {
             "application/json": {
@@ -239,14 +56,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "Qwen/Qwen4-35B-A3B",
+                "model": "Qwen/Qwen3.8-27B",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "qwenQwen435BA3B",
+        "x-fern-sdk-method-name": "qwenQwen3827B",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

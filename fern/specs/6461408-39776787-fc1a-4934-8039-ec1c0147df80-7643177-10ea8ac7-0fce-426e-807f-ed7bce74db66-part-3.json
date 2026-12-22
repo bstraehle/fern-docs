@@ -13,8 +13,197 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "muse-spark-1.1",
-        "responses": {},
+        "summary": "muse-ember-1.1",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "x-ratelimit-limit-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 3000
+              },
+              "x-ratelimit-remaining-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2999
+              },
+              "x-ratelimit-limit-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 4000000
+              },
+              "x-ratelimit-remaining-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 4000000
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "99e3b9ec-a29c-4a0c-b270-f2247a7962df"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "access-control-request-headers"
+              },
+              "Access-Control-Allow-Origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Mon, 21 Dec 2026 23:30:05 GMT"
+              },
+              "x-route": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "model-api-rust"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 844
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "content": {
+                                "type": "string"
+                              },
+                              "refusal": {},
+                              "role": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "logprobs": {}
+                        }
+                      }
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "service_tier": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "chatcmpl-01a29af0-dad0-756b-a6d7-b00b6e378a5e",
+                  "choices": [
+                    {
+                      "finish_reason": "stop",
+                      "index": 0,
+                      "message": {
+                        "content": "A large language model is optimized to predict the next token fluently, so it usually answers directly and quickly but may err on multi-step problems. A reasoning model is a specialized LLM optimized to use extra test-time compute to deliberate step-by-step—decomposing the problem, exploring alternatives, and checking itself—before answering, trading speed for greater accuracy on complex tasks.",
+                        "refusal": null,
+                        "role": "assistant"
+                      },
+                      "logprobs": null
+                    }
+                  ],
+                  "created": 1797895805,
+                  "model": "muse-ember-1.1",
+                  "service_tier": "default",
+                  "object": "chat.completion",
+                  "usage": {
+                    "completion_tokens": 739,
+                    "prompt_tokens": 28,
+                    "total_tokens": 767,
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 658
+                    },
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -44,7 +233,7 @@
                 }
               },
               "example": {
-                "model": "muse-spark-1.1",
+                "model": "muse-ember-1.1",
                 "messages": [
                   {
                     "role": "user",
@@ -56,7 +245,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "museSpark11",
+        "x-fern-sdk-method-name": "museEmber11",
         "x-fern-sdk-group-name": [
           "Chat"
         ]
@@ -64,7 +253,7 @@
     },
     "/messages": {
       "post": {
-        "summary": "muse-spark-1.2",
+        "summary": "muse-spark-1.1",
         "responses": {},
         "requestBody": {
           "content": {
@@ -95,7 +284,7 @@
                 }
               },
               "example": {
-                "model": "muse-spark-1.2",
+                "model": "muse-spark-1.1",
                 "max_tokens": 4096,
                 "messages": [
                   {
@@ -107,7 +296,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "museSpark12",
+        "x-fern-sdk-method-name": "museSpark11",
         "x-fern-sdk-group-name": [
           "Messages"
         ]
@@ -115,7 +304,7 @@
     },
     "/responses": {
       "post": {
-        "summary": "muse-spark-1.1",
+        "summary": "muse-image-1.0",
         "responses": {},
         "requestBody": {
           "content": {
@@ -128,36 +317,17 @@
                   },
                   "input": {
                     "type": "string"
-                  },
-                  "stream": {
-                    "type": "boolean"
-                  },
-                  "max_output_tokens": {
-                    "type": "integer"
-                  },
-                  "reasoning": {
-                    "type": "object",
-                    "properties": {
-                      "effort": {
-                        "type": "string"
-                      }
-                    }
                   }
                 }
               },
               "example": {
-                "model": "muse-spark-1.1",
-                "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
-                "stream": false,
-                "max_output_tokens": 4096,
-                "reasoning": {
-                  "effort": "low"
-                }
+                "model": "muse-image-1.0",
+                "input": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text."
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "museSpark11",
+        "x-fern-sdk-method-name": "museImage10",
         "x-fern-sdk-group-name": [
           "Responses"
         ]

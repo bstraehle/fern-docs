@@ -25,7 +25,7 @@
   "paths": {
     "/model/{model_identifier}/invoke": {
       "post": {
-        "summary": "meta.llama3-1-8b-instruct-v1:0",
+        "summary": "cohere.embed-multilingual-v3",
         "responses": {},
         "requestBody": {
           "content": {
@@ -33,20 +33,29 @@
               "schema": {
                 "type": "object",
                 "properties": {
-                  "prompt": {
+                  "texts": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "input_type": {
                     "type": "string"
                   }
                 }
               },
               "example": {
-                "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                "texts": [
+                  "Retrieval-augmented generation grounds a model's answer in your own documents."
+                ],
+                "input_type": "search_document"
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "metaLlama318bInstructV10",
+        "x-fern-sdk-method-name": "cohereEmbedMultilingualV3",
         "x-fern-sdk-group-name": [
-          "Meta"
+          "Cohere"
         ]
       }
     }

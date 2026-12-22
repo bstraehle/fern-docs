@@ -51,7 +51,7 @@
     },
     "/chat/completions": {
       "post": {
-        "summary": "google/gemma-2-27b-it",
+        "summary": "google/gemini-4-carbon",
         "responses": {},
         "requestBody": {
           "content": {
@@ -82,7 +82,7 @@
                 }
               },
               "example": {
-                "model": "google/gemma-2-27b-it",
+                "model": "google/gemini-4-carbon",
                 "messages": [
                   {
                     "role": "user",
@@ -94,7 +94,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "googleGemma227bIt",
+        "x-fern-sdk-method-name": "googleGemini4Carbon",
         "x-fern-sdk-group-name": [
           "Gemini"
         ]

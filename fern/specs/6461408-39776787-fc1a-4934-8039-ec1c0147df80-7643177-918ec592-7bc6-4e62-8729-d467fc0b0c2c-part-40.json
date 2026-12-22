@@ -16,8 +16,191 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "microsoft/phi-4",
-        "responses": {},
+        "summary": "meta-models/Muse-Glimmer-1.5-30B",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Mon, 21 Dec 2026 23:31:49 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 7423
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Accept-Encoding"
+              },
+              "server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "uvicorn"
+              },
+              "vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Origin"
+              },
+              "x-robots-tag": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "noindex"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "R3LKn3SrvAMeSJcL4ecs3GsF"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "service_tier": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "reasoning_content": {
+                                "type": "string"
+                              },
+                              "name": {},
+                              "tool_calls": {}
+                            }
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "logprobs": {}
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "estimated_cost": {
+                          "type": "number"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens": {}
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "service_tier": "default",
+                  "id": "chatcmpl-R3LKn3SrvAMeSJcL4ecs3GsF",
+                  "object": "chat.completion",
+                  "created": 1797895909,
+                  "model": "meta-models/Muse-Glimmer-1.5-30B",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model generates text by predicting the most likely next token based on patterns learned during training, typically answering directly without explicit deliberation. A reasoning model is a type of large language model further trained and configured to generate step-by-step reasoning, use additional test-time computation, and check or revise its thinking before giving a final answer.",
+                        "reasoning_content": "We need to answer in two sentences, what is the difference between a large language model and a reasoning model?\n\nWe need to produce two sentences. Probably define LLM: predicts next token based on pa... (6,311 characters)",
+                        "name": null,
+                        "tool_calls": null
+                      },
+                      "finish_reason": "stop",
+                      "logprobs": null
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 170,
+                    "total_tokens": 1430,
+                    "completion_tokens": 1260,
+                    "estimated_cost": 0.001563,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": null
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 1188
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -56,14 +239,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "microsoft/phi-4",
+                "model": "meta-models/Muse-Glimmer-1.5-30B",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "microsoftPhi4",
+        "x-fern-sdk-method-name": "metaModelsMuseGlimmer1530B",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

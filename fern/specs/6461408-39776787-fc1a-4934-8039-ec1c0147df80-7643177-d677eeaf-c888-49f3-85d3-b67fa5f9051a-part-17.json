@@ -19,211 +19,8 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "qwen4-35b-a3b",
-        "responses": {
-          "200": {
-            "description": "OK",
-            "headers": {
-              "content-type": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "application/json"
-              },
-              "x-envoy-upstream-service-time": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 2022
-              },
-              "x-dashscope-traceresponse": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "00-68ed44e128102c848f0028512ed012bc-e7bfcc7a01b9eeb5-01"
-              },
-              "x-dashscope-timeout": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 3600
-              },
-              "x-dashscope-finished": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "true"
-              },
-              "date": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Tue, 08 Dec 2026 05:37:14 GMT"
-              },
-              "server": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "istio-envoy"
-              },
-              "x-request-id": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "18f9e3bf-0e77-95e2-a1f5-40d5542236eb"
-              },
-              "req-cost-time": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 2023
-              },
-              "req-arrive-time": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 1796708232287
-              },
-              "resp-start-time": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 1796708234310
-              },
-              "vary": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Accept-Encoding"
-              },
-              "connection": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "close"
-              },
-              "transfer-encoding": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "chunked"
-              }
-            },
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object",
-                  "properties": {
-                    "id": {
-                      "type": "string"
-                    },
-                    "object": {
-                      "type": "string"
-                    },
-                    "created": {
-                      "type": "integer"
-                    },
-                    "model": {
-                      "type": "string"
-                    },
-                    "choices": {
-                      "type": "array",
-                      "items": {
-                        "type": "object",
-                        "properties": {
-                          "index": {
-                            "type": "integer"
-                          },
-                          "message": {
-                            "type": "object",
-                            "properties": {
-                              "role": {
-                                "type": "string"
-                              },
-                              "reasoning_content": {
-                                "type": "string"
-                              },
-                              "content": {
-                                "type": "string"
-                              }
-                            }
-                          },
-                          "finish_reason": {
-                            "type": "string"
-                          },
-                          "logprobs": {}
-                        }
-                      }
-                    },
-                    "usage": {
-                      "type": "object",
-                      "properties": {
-                        "prompt_tokens": {
-                          "type": "integer"
-                        },
-                        "total_tokens": {
-                          "type": "integer"
-                        },
-                        "completion_tokens": {
-                          "type": "integer"
-                        },
-                        "prompt_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "cached_tokens": {
-                              "type": "integer"
-                            },
-                            "text_tokens": {
-                              "type": "integer"
-                            }
-                          }
-                        },
-                        "completion_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "reasoning_tokens": {
-                              "type": "integer"
-                            }
-                          }
-                        }
-                      }
-                    }
-                  }
-                },
-                "example": {
-                  "id": "chatcmpl-18f9e3bf-0e77-95e2-a1f5-40d5542236eb",
-                  "object": "chat.completion",
-                  "created": 1796708232,
-                  "model": "qwen4-35b-a3b",
-                  "choices": [
-                    {
-                      "index": 0,
-                      "message": {
-                        "role": "assistant",
-                        "reasoning_content": "The user wants a two-sentence explanation of the difference between a large language model and a reasoning model. Keep it accurate and concise.\n\nKey points: LLMs are trained to predict next tokens, producing answers quickly via pattern recognition (mostly single forward pass, no deliberation). Reasoning models are typically built on LLMs but trained (often with RL) to generate extended chain-of-thought — exploring, self-checking, revising — before committing to an answer, trading latency/compute for accuracy on complex tasks like math, coding, logic.\n\nTwo sentences exactly.",
-                        "content": "A large language model (LLM) is a general system trained to predict text, which typically produces an answer in one pass based on patterns it learned during training. A reasoning model is built on the same underlying technology but is additionally trained to generate intermediate steps — exploring, checking, and revising its own thinking — before committing to a final answer, which trades extra time and compute for greater accuracy on complex tasks like math, coding, and logic."
-                      },
-                      "finish_reason": "stop",
-                      "logprobs": null
-                    }
-                  ],
-                  "usage": {
-                    "prompt_tokens": 40,
-                    "total_tokens": 250,
-                    "completion_tokens": 210,
-                    "prompt_tokens_details": {
-                      "cached_tokens": 0,
-                      "text_tokens": 40
-                    },
-                    "completion_tokens_details": {
-                      "reasoning_tokens": 118
-                    }
-                  }
-                }
-              }
-            }
-          }
-        },
+        "summary": "qwen3.8-27b",
+        "responses": {},
         "requestBody": {
           "content": {
             "application/json": {
@@ -253,7 +50,7 @@
                 }
               },
               "example": {
-                "model": "qwen4-35b-a3b",
+                "model": "qwen3.8-27b",
                 "messages": [
                   {
                     "role": "user",
@@ -265,7 +62,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "qwen435bA3b",
+        "x-fern-sdk-method-name": "qwen3827b",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

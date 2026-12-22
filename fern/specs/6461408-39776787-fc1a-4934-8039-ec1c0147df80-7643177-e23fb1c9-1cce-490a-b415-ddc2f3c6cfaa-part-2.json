@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "step-3.5-flash",
+        "summary": "stepaudio-3-realtime",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "step-3.5-flash",
+                "model": "stepaudio-3-realtime",
                 "max_tokens": 4096,
                 "messages": [
                   {
@@ -56,9 +56,52 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "step35Flash",
+        "x-fern-sdk-method-name": "stepaudio3Realtime",
         "x-fern-sdk-group-name": [
-          "Chat"
+          "Audio"
+        ]
+      }
+    },
+    "/audio/speech": {
+      "post": {
+        "summary": "stepaudio-3-gen",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "voice": {
+                    "type": "string"
+                  },
+                  "response_format": {
+                    "type": "string"
+                  },
+                  "return_url": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "example": {
+                "model": "stepaudio-3-gen",
+                "input": "Generative AI turns a simple prompt into text, images, speech, music and video.",
+                "voice": "Ethan",
+                "response_format": "mp3",
+                "return_url": true
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "stepaudio3Gen",
+        "x-fern-sdk-group-name": [
+          "Audio"
         ]
       }
     }

@@ -16,8 +16,310 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "microsoft/phi-4",
-        "responses": {},
+        "summary": "meta/muse-ember-1.1",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Mon, 21 Dec 2026 23:31:36 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Transfer-Encoding": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chunked"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Server-Timing": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cfEdge;dur=3,cfOrigin;dur=0,cfWorker;dur=2896"
+              },
+              "Access-Control-Allow-Origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "X-Generation-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "gen-1797895893-TPzVe7qszRGVICJy4q7Y"
+              },
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "WWW-Authenticate,PAYMENT-REQUIRED,Payment-Receipt,PAYMENT-RESPONSE,Location,X-Generation-Id,X-Audio-Media-Type,x-openrouter-error-origin,x-openrouter-error-tool,X-Provider-Name,request-id,x-openrouter-subscription-passthrough,anthropic-ratelimit-unified-status,Retry-After,cf-ray,Accept-Ranges,Content-Range"
+              },
+              "x-openrouter-release": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "api;63856bae-631d-47d4-920c-3cc0e31f17d7"
+              },
+              "Permissions-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "payment=(self \"https://checkout.stripe.com\" \"https://connect-js.stripe.com\" \"https://js.stripe.com\" \"https://*.js.stripe.com\" \"https://hooks.stripe.com\")"
+              },
+              "Referrer-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-referrer, strict-origin-when-cross-origin"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=63072000; includeSubDomains"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "CF-RAY": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a6daae548db7fff0-PDX"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "provider": {
+                      "type": "string"
+                    },
+                    "system_fingerprint": {},
+                    "service_tier": {},
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "logprobs": {},
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "native_finish_reason": {
+                            "type": "string"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "refusal": {},
+                              "reasoning": {},
+                              "reasoning_details": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "type": {
+                                      "type": "string"
+                                    },
+                                    "data": {
+                                      "type": "string"
+                                    },
+                                    "format": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "index": {
+                                      "type": "integer"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "cost": {
+                          "type": "number"
+                        },
+                        "is_byok": {
+                          "type": "boolean"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            },
+                            "video_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "cost_details": {
+                          "type": "object",
+                          "properties": {
+                            "upstream_inference_cost": {
+                              "type": "number"
+                            },
+                            "upstream_inference_prompt_cost": {
+                              "type": "number"
+                            },
+                            "upstream_inference_completions_cost": {
+                              "type": "number"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            },
+                            "image_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "gen-1797895893-TPzVe7qszRGVICJy4q7Y",
+                  "object": "chat.completion",
+                  "created": 1797895893,
+                  "model": "meta/muse-ember-1.1",
+                  "provider": "Google",
+                  "system_fingerprint": null,
+                  "service_tier": null,
+                  "choices": [
+                    {
+                      "index": 0,
+                      "logprobs": null,
+                      "finish_reason": "stop",
+                      "native_finish_reason": "completed",
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model is trained on vast amounts of text to predict the next token, which makes it fast and fluent at generating plausible, general-purpose text. A reasoning model builds on that foundation but is trained to spend much more inference-time compute on explicit multi-step internal deliberation, verification, and revision before answering, making it slower yet much more accurate at hard logic, math, and coding problems.",
+                        "refusal": null,
+                        "reasoning": null,
+                        "reasoning_details": [
+                          {
+                            "type": "reasoning.encrypted",
+                            "data": "AAl7InYiOiIzIn0AigokAGoEUL3Aq9buTyNuXt8ftaIc0seHm-S2w0t9feR667J2IRCwEmIqYAoTCgx8XT8-FdwYcjWU4CMQ2KjDJxIvCihjnmGZsL3dPznx7xipHFeLxdsGHtfK_DBFACapiPJ9cjsZB__RV0NpEJC4320aGAoQ7teIqz-FhVVQSYUkIbZpVBDZu_mz... (11,255 characters)",
+                            "format": "google-vertex-meta-responses-v1",
+                            "id": "rs_adb386e23c06498f:rs_0",
+                            "index": 0
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 26,
+                    "completion_tokens": 1330,
+                    "total_tokens": 1356,
+                    "cost": 0.00046732,
+                    "is_byok": false,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "audio_tokens": 0,
+                      "video_tokens": 0
+                    },
+                    "cost_details": {
+                      "upstream_inference_cost": 0.00046732,
+                      "upstream_inference_prompt_cost": 1.82e-06,
+                      "upstream_inference_completions_cost": 0.0004655
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 1241,
+                      "image_tokens": 0,
+                      "audio_tokens": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -47,7 +349,7 @@
                 }
               },
               "example": {
-                "model": "microsoft/phi-4",
+                "model": "meta/muse-ember-1.1",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +361,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "microsoftPhi4",
+        "x-fern-sdk-method-name": "metaMuseEmber11",
         "x-fern-sdk-group-name": [
-          "Microsoft"
+          "Meta"
         ]
       }
     }

@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "Qwen/Qwen2.5-7B-Instruct-Turbo",
+        "summary": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,8 +47,12 @@
                 }
               },
               "example": {
-                "model": "Qwen/Qwen2.5-7B-Instruct-Turbo",
+                "model": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
                 "messages": [
+                  {
+                    "role": "system",
+                    "content": "You are a helpful, honest, and harmless assistant."
+                  },
                   {
                     "role": "user",
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
@@ -59,7 +63,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "qwenQwen257BInstructTurbo",
+        "x-fern-sdk-method-name": "nvidiaNVIDIANemotron35SuperVL",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

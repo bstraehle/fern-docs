@@ -2369,6 +2369,39 @@
         ]
       }
     },
+    "/speech-to-speech/{voice_id}": {
+      "post": {
+        "summary": "eleven_voice_changer_v2",
+        "description": "1. Click send and download\n    \n2. Convert file format if needed",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model_id": {
+                    "type": "string",
+                    "example": "eleven_voice_changer_v2"
+                  },
+                  "audio": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "example": {
+                "model_id": "eleven_voice_changer_v2"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "elevenVoiceChangerV2",
+        "x-fern-sdk-group-name": [
+          "Speech-to-Speech"
+        ]
+      }
+    },
     "/text-to-speech/{voice_id}": {
       "post": {
         "summary": "eleven_flash_v2_5",

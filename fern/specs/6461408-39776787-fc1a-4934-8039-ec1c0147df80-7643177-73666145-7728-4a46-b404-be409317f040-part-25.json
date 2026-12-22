@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "x-ai/grok-4.7",
+        "summary": "openai/gpt-oss-120b",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "x-ai/grok-4.7",
+                "model": "openai/gpt-oss-120b",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "xAiGrok47",
+        "x-fern-sdk-method-name": "openaiGptOss120b",
         "x-fern-sdk-group-name": [
-          "Grok"
+          "GPT"
         ]
       }
     }

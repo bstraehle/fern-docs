@@ -431,6 +431,116 @@
         ]
       }
     },
+    "/models/gemini-nano-banana-3:generateContent": {
+      "post": {
+        "summary": "gemini-nano-banana-3",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "{{vault:google_gemini_api_key}}"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "contents": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "parts": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "text": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "generationConfig": {
+                    "type": "object",
+                    "properties": {
+                      "responseModalities": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "imageConfig": {
+                        "type": "object",
+                        "properties": {
+                          "image_size": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "tools": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "googleSearch": {
+                          "type": "object",
+                          "properties": {}
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "contents": [
+                  {
+                    "role": "user",
+                    "parts": [
+                      {
+                        "text": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text."
+                      }
+                    ]
+                  }
+                ],
+                "generationConfig": {
+                  "responseModalities": [
+                    "IMAGE",
+                    "TEXT"
+                  ],
+                  "imageConfig": {
+                    "image_size": "1K"
+                  }
+                },
+                "tools": [
+                  {
+                    "googleSearch": {}
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "geminiNanoBanana3",
+        "x-fern-sdk-group-name": [
+          "Gemini API"
+        ]
+      }
+    },
     "/openai/chat/completions": {
       "post": {
         "summary": "OpenAI Compatible",
@@ -487,6 +597,98 @@
           }
         },
         "x-fern-sdk-method-name": "openAICompatible",
+        "x-fern-sdk-group-name": [
+          "Gemini API"
+        ]
+      }
+    },
+    "/models/gemini-transcribe-1:generateContent": {
+      "post": {
+        "summary": "gemini-transcribe-1",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "{{vault:google_gemini_api_key}}"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "contents": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "parts": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "text": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "generationConfig": {
+                    "type": "object",
+                    "properties": {
+                      "temperature": {
+                        "type": "number"
+                      },
+                      "topK": {
+                        "type": "integer"
+                      },
+                      "topP": {
+                        "type": "number"
+                      },
+                      "maxOutputTokens": {
+                        "type": "integer"
+                      },
+                      "responseMimeType": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "contents": [
+                  {
+                    "role": "user",
+                    "parts": [
+                      {
+                        "text": "If I dry one shirt in the sun, it takes 1 hour. How long do 3 shirts take?"
+                      }
+                    ]
+                  }
+                ],
+                "generationConfig": {
+                  "temperature": 0.7,
+                  "topK": 64,
+                  "topP": 0.95,
+                  "maxOutputTokens": 65536,
+                  "responseMimeType": "text/plain"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "geminiTranscribe1",
         "x-fern-sdk-group-name": [
           "Gemini API"
         ]
@@ -1256,6 +1458,87 @@
           }
         },
         "x-fern-sdk-method-name": "gemini4Carbon",
+        "x-fern-sdk-group-name": [
+          "Gemini API",
+          "gemini-4"
+        ]
+      }
+    },
+    "/models/gemini-4-helium:generateContent": {
+      "post": {
+        "summary": "gemini-4-helium",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "{{vault:google_gemini_api_key}}"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "contents": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "parts": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "text": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "generationConfig": {
+                    "type": "object",
+                    "properties": {
+                      "maxOutputTokens": {
+                        "type": "integer"
+                      },
+                      "responseMimeType": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "contents": [
+                  {
+                    "role": "user",
+                    "parts": [
+                      {
+                        "text": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                      }
+                    ]
+                  }
+                ],
+                "generationConfig": {
+                  "maxOutputTokens": 4096,
+                  "responseMimeType": "text/plain"
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "gemini4Helium",
         "x-fern-sdk-group-name": [
           "Gemini API",
           "gemini-4"
@@ -2142,6 +2425,109 @@
         ]
       }
     },
+    "/models/gemini-3.1-flash-tts-preview:generateContent": {
+      "post": {
+        "summary": "gemini-3.1-flash-tts-preview",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "{{vault:google_gemini_api_key}}"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "contents": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "parts": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "text": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "generationConfig": {
+                    "type": "object",
+                    "properties": {
+                      "responseModalities": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "speechConfig": {
+                        "type": "object",
+                        "properties": {
+                          "voiceConfig": {
+                            "type": "object",
+                            "properties": {
+                              "prebuiltVoiceConfig": {
+                                "type": "object",
+                                "properties": {
+                                  "voiceName": {
+                                    "type": "string"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "contents": [
+                  {
+                    "parts": [
+                      {
+                        "text": "Generative AI turns a simple prompt into text, images, speech, music and video."
+                      }
+                    ]
+                  }
+                ],
+                "generationConfig": {
+                  "responseModalities": [
+                    "AUDIO"
+                  ],
+                  "speechConfig": {
+                    "voiceConfig": {
+                      "prebuiltVoiceConfig": {
+                        "voiceName": "Kore"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "gemini31FlashTtsPreview",
+        "x-fern-sdk-group-name": [
+          "Gemini API",
+          "gemini-3.1"
+        ]
+      }
+    },
     "/models/gemini-3.1-pro-preview:generateContent": {
       "post": {
         "summary": "gemini-3.1-pro-preview",
@@ -2825,6 +3211,72 @@
         "x-fern-sdk-group-name": [
           "Gemini API",
           "gemini-robotics-er-2"
+        ]
+      }
+    },
+    "/models/lyria-4:generateContent": {
+      "post": {
+        "summary": "lyria-4",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "{{vault:google_gemini_api_key}}"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "contents": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "parts": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "text": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "contents": [
+                  {
+                    "role": "user",
+                    "parts": [
+                      {
+                        "text": "A 10-second upbeat electronic track with bright synth arpeggios."
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "lyria4",
+        "x-fern-sdk-group-name": [
+          "Gemini API",
+          "lyria-4"
         ]
       }
     },

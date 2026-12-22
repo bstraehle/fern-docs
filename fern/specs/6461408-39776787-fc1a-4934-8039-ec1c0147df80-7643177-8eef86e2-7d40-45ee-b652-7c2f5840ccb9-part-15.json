@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "kimi-k2.6",
+        "summary": "hy3",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "kimi-k2.6",
+                "model": "hy3",
                 "max_tokens": 4096,
                 "messages": [
                   {
@@ -56,7 +56,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "kimiK26",
+        "x-fern-sdk-method-name": "hy3",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

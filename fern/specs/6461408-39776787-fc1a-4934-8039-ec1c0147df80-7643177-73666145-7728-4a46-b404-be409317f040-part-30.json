@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "meta/muse-wonder",
+        "summary": "meta-llama/llama-3.3-70b-instruct",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "meta/muse-wonder",
+                "model": "meta-llama/llama-3.3-70b-instruct",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "metaMuseWonder",
+        "x-fern-sdk-method-name": "metaLlamaLlama3370bInstruct",
         "x-fern-sdk-group-name": [
-          "Meta"
+          "Llama"
         ]
       }
     }

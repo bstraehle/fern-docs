@@ -11,9 +11,60 @@
     }
   ],
   "paths": {
-    "/responses": {
+    "/chat/completions": {
       "post": {
         "summary": "muse-wonder-1.0",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "muse-wonder-1.0",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "museWonder10",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    },
+    "/responses": {
+      "post": {
+        "summary": "muse-spark-1.2-contributor",
         "responses": {},
         "requestBody": {
           "content": {
@@ -27,20 +78,35 @@
                   "input": {
                     "type": "string"
                   },
+                  "stream": {
+                    "type": "boolean"
+                  },
                   "max_output_tokens": {
                     "type": "integer"
+                  },
+                  "reasoning": {
+                    "type": "object",
+                    "properties": {
+                      "effort": {
+                        "type": "string"
+                      }
+                    }
                   }
                 }
               },
               "example": {
-                "model": "muse-wonder-1.0",
+                "model": "muse-spark-1.2-contributor",
                 "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
-                "max_output_tokens": 4096
+                "stream": false,
+                "max_output_tokens": 4096,
+                "reasoning": {
+                  "effort": "low"
+                }
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "museWonder10",
+        "x-fern-sdk-method-name": "museSpark12Contributor",
         "x-fern-sdk-group-name": [
           "Responses"
         ]

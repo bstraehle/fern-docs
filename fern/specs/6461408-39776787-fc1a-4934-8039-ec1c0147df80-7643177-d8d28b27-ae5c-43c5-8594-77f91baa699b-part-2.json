@@ -125,7 +125,7 @@
     },
     "/async/task-result": {
       "get": {
-        "summary": "Video",
+        "summary": "Video - Poll",
         "parameters": [
           {
             "name": "task_id",
@@ -137,7 +137,7 @@
           }
         ],
         "responses": {},
-        "x-fern-sdk-method-name": "video2",
+        "x-fern-sdk-method-name": "videoPoll",
         "x-fern-sdk-group-name": [
           "Video"
         ]

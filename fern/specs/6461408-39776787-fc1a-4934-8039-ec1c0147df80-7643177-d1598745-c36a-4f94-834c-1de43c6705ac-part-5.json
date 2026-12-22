@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "mimo-v2.6-flash",
+        "summary": "mimo-v2.5-tts-voicedesign",
         "responses": {},
         "requestBody": {
           "content": {
@@ -23,9 +23,6 @@
                 "properties": {
                   "model": {
                     "type": "string"
-                  },
-                  "max_completion_tokens": {
-                    "type": "integer"
                   },
                   "messages": {
                     "type": "array",
@@ -40,25 +37,39 @@
                         }
                       }
                     }
+                  },
+                  "audio": {
+                    "type": "object",
+                    "properties": {
+                      "format": {
+                        "type": "string"
+                      },
+                      "voice": {
+                        "type": "string"
+                      }
+                    }
                   }
                 }
               },
               "example": {
-                "model": "mimo-v2.6-flash",
-                "max_completion_tokens": 4096,
+                "model": "mimo-v2.5-tts-voicedesign",
                 "messages": [
                   {
-                    "role": "user",
-                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                    "role": "assistant",
+                    "content": "Generative AI turns a simple prompt into text, images, speech, music and video."
                   }
-                ]
+                ],
+                "audio": {
+                  "format": "mp3",
+                  "voice": "mimo_default"
+                }
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "mimoV26Flash",
+        "x-fern-sdk-method-name": "mimoV25TtsVoicedesign",
         "x-fern-sdk-group-name": [
-          "Chat"
+          "Audio"
         ]
       }
     }

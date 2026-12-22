@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "nvidia/Llama-3.3-Nemotron-Super-49B-v1.5",
+        "summary": "nvidia/Llama-3.1-Nemotron-70B-Instruct",
         "responses": {},
         "requestBody": {
           "content": {
@@ -56,14 +56,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "nvidia/Llama-3.3-Nemotron-Super-49B-v1.5",
+                "model": "nvidia/Llama-3.1-Nemotron-70B-Instruct",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "nvidiaLlama33NemotronSuper49BV15",
+        "x-fern-sdk-method-name": "nvidiaLlama31Nemotron70BInstruct",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

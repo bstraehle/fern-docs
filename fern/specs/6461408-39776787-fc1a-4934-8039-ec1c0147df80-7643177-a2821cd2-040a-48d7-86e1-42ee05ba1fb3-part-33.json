@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "zai-glm-5-4",
+        "summary": "zai-glm-5-3-flash",
         "responses": {
           "200": {
             "description": "OK",
@@ -22,7 +22,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Tue, 08 Dec 2026 05:38:38 GMT"
+                "example": "Tue, 15 Dec 2026 13:16:04 GMT"
               },
               "Content-Type": {
                 "schema": {
@@ -34,7 +34,7 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 4542
+                "example": 3486
               },
               "Connection": {
                 "schema": {
@@ -46,13 +46,13 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "01a25429-2022-7d35-a6ac-bbd2b73f0cc5"
+                "example": "01a279d8-785f-75ad-b4ef-fe6eeee90556"
               },
               "x-kong-request-id": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "01a25429-2022-7d35-a6ac-bbd2b73f0cc5"
+                "example": "01a279d8-785f-75ad-b4ef-fe6eeee90556"
               },
               "x-max-retry-attempts-reached": {
                 "schema": {
@@ -64,37 +64,37 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 2000000
+                "example": 10666666
               },
               "x-ratelimit-remaining-tokens-minute": {
                 "schema": {
                   "type": "integer"
                 },
-                "example": 1999245
+                "example": 10666102
               },
               "x-ratelimit-tokens-query-cost": {
                 "schema": {
                   "type": "integer"
                 },
-                "example": 755
+                "example": 564
               },
               "x-ratelimit-limit-req-minute": {
                 "schema": {
                   "type": "integer"
                 },
-                "example": 360
+                "example": 333
               },
               "x-ratelimit-remaining-req-minute": {
                 "schema": {
                   "type": "integer"
                 },
-                "example": 359
+                "example": 332
               },
               "x-envoy-upstream-service-time": {
                 "schema": {
                   "type": "integer"
                 },
-                "example": 7246
+                "example": 4824
               },
               "Server": {
                 "schema": {
@@ -112,13 +112,13 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 7247
+                "example": 4825
               },
               "x-kong-proxy-latency": {
                 "schema": {
                   "type": "integer"
                 },
-                "example": 18
+                "example": 13
               },
               "X-Content-Type-Options": {
                 "schema": {
@@ -142,7 +142,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "a6696c9fbe722095-PDX"
+                "example": "a6a5b8601dbc8e60-PDX"
               },
               "alt-svc": {
                 "schema": {
@@ -240,9 +240,6 @@
                                           }
                                         }
                                       }
-                                    },
-                                    "closed": {
-                                      "type": "boolean"
                                     }
                                   }
                                 }
@@ -277,18 +274,18 @@
                   }
                 },
                 "example": {
-                  "id": "0c2358ec21024acb9642fa7464285b10",
-                  "created": 1796708311,
-                  "model": "zai-glm-5-4",
+                  "id": "6df5ff45423f4f50b3f286aea2ea7af9",
+                  "created": 1797340559,
+                  "model": "zai-glm-5-3-flash",
                   "usage": {
                     "prompt_tokens": 30,
-                    "total_tokens": 755,
-                    "completion_tokens": 725,
+                    "total_tokens": 564,
+                    "completion_tokens": 534,
                     "prompt_tokens_details": {
                       "cached_tokens": 0
                     },
                     "completion_tokens_details": {
-                      "reasoning_tokens": 639
+                      "reasoning_tokens": 460
                     },
                     "service_tier": "standard"
                   },
@@ -306,14 +303,13 @@
                             "thinking": [
                               {
                                 "type": "text",
-                                "text": "The user is asking for a concise two-sentence explanation of the difference between a large language model (LLM) and a reasoning model. This is a technical/educational question about AI concepts.\n\nLet me think about the actual distinction:\n\n**Large Language Models (LLMs):**\n- Trained on massive text corpora to predict next tokens\n- Generate responses based on patterns learned during training\n- Standard LLMs produce output directly (feed-forward generation)\n- Examples: GPT-3, Claude base models, LLaMA, etc.\n\n**Reasoning Models:**\n- A newer category (circa 2024-2025) that includes models like OpenAI's o1/o3, DeepSeek-R1, Claude with extended thinking, etc.\n- Trained (often via reinforcement learning) to produce extended chains of thought before answering\n- They \"think\" through problems step-by-step internally, generating internal reasoning traces\n- Better at math, coding, logic problems\n- Use more compute at inference time (test-time compute scaling)\n\nThe key distinction:\n- A standard LLM generates responses directly by predicting tokens based on patterns\n- A reasoning model is trained to engage in extended internal deliberation (chain-of-thought) before producing an answer, typically using reinforcement learning to reward correct reasoning paths\n\nImportant nuance: Reasoning models ARE large language models architecturally — the difference is in training methodology (RL on reasoning) and inference behavior (extended thinking). So the distinction is really about training approach and how they allocate compute at inference time.\n\nThe user explicitly asked for two sentences. I need to respect that constraint strictly. This is a case where following the format instruction matters.\n\nLet me draft two sentences:\n\nDraft 1:\n\"A large language model generates responses directly by predicting the next token based on patterns learned from training data, producing its answer in a single pass. A reasoning model, by contrast, is trained—often with reinforcement learning—to produce extended internal chains of thought, deliberately working through problems step-by-step before arriving at an answer, which improves performance on complex tasks like math and logic at the cost of longer response times.\"\n\nThat's two sentences and captures the key points:\n1. Direct generation vs. extended deliberation\n2. Training methodology (RL)\n3. Performance tradeoffs\n\nDraft 2 (slightly tighter):\n\"A standard large language model generates its answer directly, predicting one token at a time based on patterns learned during pretraining. A reasoning model is additionally trained—typically with reinforcement learning—to produce long internal chains of thought, deliberately 'thinking through' problems before answering, which boosts accuracy on complex tasks like math, coding, and logic at the cost of slower, more compute-intensive responses.\"\n\nBoth work. Let me pick the best version. The second is a bit clearer about the relationship (reasoning models are built on LLM foundations).\n\nShould I add anything beyond the two sentences? The user asked for two sentences, so I should deliver exactly that. No preamble, no postamble. Just the two sentences.\n\nFormat check: Two sentences, no headers, no lists, no bold needed. Plain prose. This respects the explicit constraint."
+                                "text": "The user is asking a simple factual question: what's the difference between a large language model (LLM) and a reasoning model? They want exactly two sentences.\n\nLet me think about the actual technical distinction:\n\nA large language model is a neural network (typically transformer-based) trained on vast text corpora to predict/generate text. It's the foundational architecture — GPT-3, GPT-4, Llama, Claude, etc.\n\nA reasoning model is a type of LLM that has been trained (often via reinforcement learning, chain-of-thought training, or test-time compute scaling) to engage in extended, deliberate step-by-step thinking before producing answers. Examples: OpenAI's o1/o3, DeepSeek-R1, Claude models with extended thinking. The key distinction is that reasoning models are LLMs with additional training to spend more compute \"thinking\" — generating intermediate reasoning steps — before answering, which improves performance on math, coding, logic, and multi-step problems.\n\nSo the relationship: all reasoning models are large language models, but not all LLMs are reasoning models. The distinction is in training approach and inference behavior — reasoning models generate explicit intermediate reasoning chains (chain-of-thought) before final answers, often trained via RL with verifiable rewards.\n\nNow, the constraint: exactly two sentences. I need to be concise but accurate.\n\nDraft:\n\"A large language model is a neural network trained on massive text data to predict and generate language, typically responding to prompts directly. A reasoning model is a type of large language model additionally trained—often with reinforcement learning—to produce extended step-by-step chains of thought before answering, which improves its performance on math, logic, and multi-step problems.\"\n\nThat's two sentences, captures the key points:\n1. LLM = base architecture trained for text prediction/generation\n2. Reasoning model = subset of LLMs with extra training for deliberate, extended thinking before answering\n\nShould I mention \"test-time compute\" or \"chain-of-thought\"? The second sentence already conveys it with \"extended step-by-step chains of thought.\" Good.\n\nFormat: The user explicitly asked for two sentences, so I should deliver exactly two sentences with no preamble, headers, or bullet points. Just the answer. Keep it tight."
                               }
-                            ],
-                            "closed": true
+                            ]
                           },
                           {
                             "type": "text",
-                            "text": "A standard large language model generates its answer directly, predicting one token at a time based on patterns learned during training, essentially producing its best immediate guess. A reasoning model is additionally trained—typically with reinforcement learning—to produce long internal chains of thought, deliberately working through a problem step-by-step before answering, which improves accuracy on complex tasks like math, coding, and logic at the cost of slower, more compute-intensive responses."
+                            "text": "A large language model is a neural network trained on massive amounts of text to predict and generate language, typically responding to prompts directly. A reasoning model is a type of large language model that has been additionally trained—often via reinforcement learning—to generate extended step-by-step chains of thought before answering, improving its performance on complex math, logic, and multi-step problems."
                           }
                         ]
                       },
@@ -364,7 +360,7 @@
                 }
               },
               "example": {
-                "model": "zai-glm-5-4",
+                "model": "zai-glm-5-3-flash",
                 "messages": [
                   {
                     "role": "user",
@@ -376,7 +372,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "zaiGlm54",
+        "x-fern-sdk-method-name": "zaiGlm53Flash",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

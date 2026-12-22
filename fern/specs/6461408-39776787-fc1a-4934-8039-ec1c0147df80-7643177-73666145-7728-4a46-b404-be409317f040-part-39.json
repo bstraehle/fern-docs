@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "moonshotai/kimi-k3.1-pro",
+        "summary": "mistralai/mistral-large",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "moonshotai/kimi-k3.1-pro",
+                "model": "mistralai/mistral-large",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "moonshotaiKimiK31Pro",
+        "x-fern-sdk-method-name": "mistralaiMistralLarge",
         "x-fern-sdk-group-name": [
-          "Moonshot"
+          "Mistral"
         ]
       }
     }

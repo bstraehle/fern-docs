@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "minimax-m3",
+        "summary": "kimi-k3",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "minimax-m3",
+                "model": "kimi-k3",
                 "max_tokens": 4096,
                 "messages": [
                   {
@@ -56,7 +56,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "minimaxM3",
+        "x-fern-sdk-method-name": "kimiK3",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

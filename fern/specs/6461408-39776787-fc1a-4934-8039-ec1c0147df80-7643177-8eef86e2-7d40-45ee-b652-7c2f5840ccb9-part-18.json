@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "kimi-k2.8-preview",
+        "summary": "hy4-preview",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "kimi-k2.8-preview",
+                "model": "hy4-preview",
                 "max_tokens": 4096,
                 "messages": [
                   {
@@ -56,7 +56,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "kimiK28Preview",
+        "x-fern-sdk-method-name": "hy4Preview",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

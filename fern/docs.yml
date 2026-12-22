@@ -39,6 +39,9 @@ navigation:
               - "alibaba-cloud-api-aliyun.chat.qwen35OmniPlus"
               - "alibaba-cloud-api-aliyun.chat.qwen35Plus"
               - "alibaba-cloud-api-aliyun.chat.qwen36Plus"
+              - "alibaba-cloud-api-aliyun.chat.qwen3824tA95b"
+              - "alibaba-cloud-api-aliyun.chat.qwen3827b"
+              - "alibaba-cloud-api-aliyun.chat.qwen38Flash"
               - "alibaba-cloud-api-aliyun.chat.qwen38OmniFlash"
               - "alibaba-cloud-api-aliyun.chat.qwen435bA3b"
               - "alibaba-cloud-api-aliyun.chat.kimiK31Pro"
@@ -48,6 +51,8 @@ navigation:
               - "alibaba-cloud-api-aliyun.chat.qwenMtPlus"
               - "alibaba-cloud-api-aliyun.chat.qwenPlus"
               - "alibaba-cloud-api-aliyun.chat.qwenVlOcr"
+          - "alibaba-cloud-api-aliyun.embeddings":
+              - "alibaba-cloud-api-aliyun.embeddings.qwen37TextEmbedding"
           - "alibaba-cloud-api-aliyun.responses":
               - "alibaba-cloud-api-aliyun.responses.qwen35Plus"
               - "alibaba-cloud-api-aliyun.responses.qwen37Max"
@@ -82,10 +87,12 @@ navigation:
               - "amazon-bedrock-api.anthropic.anthropicClaudeOpus48"
               - "amazon-bedrock-api.anthropic.anthropicClaudeOpus5"
               - "amazon-bedrock-api.anthropic.anthropicClaudeOpus55"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeOpus56"
               - "amazon-bedrock-api.anthropic.anthropicClaudeSonnet4520250929V10"
               - "amazon-bedrock-api.anthropic.anthropicClaudeSonnet46"
               - "amazon-bedrock-api.anthropic.anthropicClaudeSonnet5"
               - "amazon-bedrock-api.anthropic.anthropicClaudeSonnet55"
+              - "amazon-bedrock-api.anthropic.anthropicClaudeSonnet56"
           - "amazon-bedrock-api.cohere":
               - "amazon-bedrock-api.cohere.cohereEmbedEnglishV3"
               - "amazon-bedrock-api.cohere.cohereEmbedMultilingualV3"
@@ -130,6 +137,7 @@ navigation:
           - "amazon-bedrock-api.openAi":
               - "amazon-bedrock-api.openAi.mantleApi":
                   - "amazon-bedrock-api.openAi.mantleApi.bedrockMantleModels"
+                  - "amazon-bedrock-api.openAi.mantleApi.openaiGpt63Astra"
                   - "amazon-bedrock-api.openAi.mantleApi.openaiGpt6Astra"
                   - "amazon-bedrock-api.openAi.mantleApi.openaiGpt56Luna"
                   - "amazon-bedrock-api.openAi.mantleApi.googleGemma431b"
@@ -142,6 +150,7 @@ navigation:
               - "amazon-bedrock-api.xAi.xaiGrok43"
           - "amazon-bedrock-api.zAi":
               - "amazon-bedrock-api.zAi.zaiGlm5"
+              - "amazon-bedrock-api.zAi.zaiGlm54"
       - section: "📌 Anthropic API"
         collapsed: true
         slug: anthropic-api
@@ -150,15 +159,16 @@ navigation:
           - anthropic-api
         contents:
           - "anthropic-api.🚀GetStarted":
-              - "anthropic-api.🚀GetStarted.messagesClaudeOpus55"
+              - "anthropic-api.🚀GetStarted.messagesClaudeOpus56"
           - "anthropic-api.chat":
               - "anthropic-api.chat.claudeHaiku55"
               - "anthropic-api.chat.claudeOpus55"
+              - "anthropic-api.chat.claudeOpus56"
           - "anthropic-api.features":
-              - "anthropic-api.features.claudeOpus55Vision"
-              - "anthropic-api.features.claudeOpus55Citations"
-              - "anthropic-api.features.claudeOpus55ToolUse"
-              - "anthropic-api.features.claudeOpus55Determinism"
+              - "anthropic-api.features.claudeOpus56Vision"
+              - "anthropic-api.features.claudeOpus56Citations"
+              - "anthropic-api.features.claudeOpus56ToolUse"
+              - "anthropic-api.features.claudeOpus56Determinism"
           - "anthropic-api.messages":
               - "anthropic-api.messages.claudeFable5"
               - "anthropic-api.messages.claudeFable51"
@@ -171,9 +181,11 @@ navigation:
               - "anthropic-api.messages.claudeOpus48"
               - "anthropic-api.messages.claudeOpus5"
               - "anthropic-api.messages.claudeOpus55"
+              - "anthropic-api.messages.claudeOpus56"
               - "anthropic-api.messages.claudeSonnet46"
               - "anthropic-api.messages.claudeSonnet5"
               - "anthropic-api.messages.claudeSonnet55"
+              - "anthropic-api.messages.claudeSonnet56"
           - "anthropic-api.messagesBatches":
               - "anthropic-api.messagesBatches.messagesBatches"
               - "anthropic-api.messagesBatches.messagesBatches2"
@@ -274,6 +286,9 @@ navigation:
               - "cohere-api.🚀GetStarted.chatCommandAPlus052026"
               - "cohere-api.🚀GetStarted.embedEmbedV50Pro"
               - "cohere-api.🚀GetStarted.rerankRerankV50Pro"
+          - "cohere-api.audio":
+              - "cohere-api.audio.cohereTranscribe20"
+              - "cohere-api.audio.cohereTranscribe20Nano"
           - "cohere-api.chat":
               - "cohere-api.chat.commandA"
               - "cohere-api.chat.commandAPlus052026"
@@ -416,6 +431,7 @@ navigation:
               - "deepinfra-api.chat.metaLlamaMetaLlama318BInstruct"
               - "deepinfra-api.chat.metaLlamaMetaLlama3170BInstruct"
               - "deepinfra-api.chat.metaLlamaMetaLlama31405BInstruct"
+              - "deepinfra-api.chat.metaModelsMuseGlimmer1530B"
               - "deepinfra-api.chat.microsoftPhi4"
               - "deepinfra-api.chat.miniMaxAIMiniMaxM2"
               - "deepinfra-api.chat.miniMaxAIMiniMaxM3"
@@ -453,6 +469,8 @@ navigation:
               - "deepinfra-api.chat.qwenQwen3827B"
               - "deepinfra-api.chat.qwenQwen435BA3B"
               - "deepinfra-api.chat.qwenQwen4Max"
+              - "deepinfra-api.chat.tencentHy4"
+              - "deepinfra-api.chat.tencentHy4Flash"
               - "deepinfra-api.chat.tencentHy4Preview"
               - "deepinfra-api.chat.thinkingmachinesInkling2Mini"
               - "deepinfra-api.chat.thinkingmachinesInkling2Small"
@@ -540,6 +558,8 @@ navigation:
           - "elevenlabs-api.music":
               - "elevenlabs-api.music.musicV25"
               - "elevenlabs-api.music.musicV1"
+          - "elevenlabs-api.speechToSpeech":
+              - "elevenlabs-api.speechToSpeech.elevenVoiceChangerV2"
           - "elevenlabs-api.speechToText":
               - "elevenlabs-api.speechToText.speechToTextScribeV3"
               - "elevenlabs-api.speechToText.speechToTextScribeV2"
@@ -548,6 +568,7 @@ navigation:
               - "elevenlabs-api.textToSpeech.elevenMultilingualV2"
               - "elevenlabs-api.textToSpeech.elevenTurboV25"
               - "elevenlabs-api.textToSpeech.elevenV3"
+              - "elevenlabs-api.textToSpeech.elevenV3Conversational"
               - "elevenlabs-api.textToSpeech.elevenV4"
               - "elevenlabs-api.textToSpeech.elevenV4Turbo"
           - "elevenlabs-api.voices":
@@ -610,6 +631,7 @@ navigation:
               - "fireworks-ai-api.chat.kimiK3p1Pro"
               - "fireworks-ai-api.chat.minimaxM3"
               - "fireworks-ai-api.chat.minimaxM3p1Flash"
+              - "fireworks-ai-api.chat.minimaxM4"
               - "fireworks-ai-api.chat.museSparkOpen"
               - "fireworks-ai-api.chat.nemotronLightning3p530bA3b"
               - "fireworks-ai-api.chat.qwen3p82p4tA95b"
@@ -641,6 +663,7 @@ navigation:
                   - "google-gemini-api-vertex-ai-api.geminiApi.interactionsApi.deepResearchPreview042026Minutes"
                   - "google-gemini-api-vertex-ai-api.geminiApi.interactionsApi.deepResearchPreview042026"
                   - "google-gemini-api-vertex-ai-api.geminiApi.interactionsApi.gemini3FlashPreviewSeconds"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.interactionsApi.geminiOmni11Flash"
                   - "google-gemini-api-vertex-ai-api.geminiApi.interactionsApi.geminiOmni12Flash"
               - "google-gemini-api-vertex-ai-api.geminiApi.batchApi":
                   - "google-gemini-api-vertex-ai-api.geminiApi.batchApi.createBatch"
@@ -656,6 +679,7 @@ navigation:
               - "google-gemini-api-vertex-ai-api.geminiApi.gemini4":
                   - "google-gemini-api-vertex-ai-api.geminiApi.gemini4.gemini4Argon"
                   - "google-gemini-api-vertex-ai-api.geminiApi.gemini4.gemini4Carbon"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini4.gemini4Helium"
                   - "google-gemini-api-vertex-ai-api.geminiApi.gemini4.gemini4Hydrogen"
                   - "google-gemini-api-vertex-ai-api.geminiApi.gemini4.gemini4Neon"
               - "google-gemini-api-vertex-ai-api.geminiApi.gemini38":
@@ -675,6 +699,7 @@ navigation:
                   - "google-gemini-api-vertex-ai-api.geminiApi.gemini31.gemini31FlashImage"
                   - "google-gemini-api-vertex-ai-api.geminiApi.gemini31.gemini31FlashLite"
                   - "google-gemini-api-vertex-ai-api.geminiApi.gemini31.gemini31FlashLiteImage"
+                  - "google-gemini-api-vertex-ai-api.geminiApi.gemini31.gemini31FlashTtsPreview"
                   - "google-gemini-api-vertex-ai-api.geminiApi.gemini31.gemini31ProPreview"
                   - "google-gemini-api-vertex-ai-api.geminiApi.gemini31.geminiNanoBanana21"
               - "google-gemini-api-vertex-ai-api.geminiApi.gemini3":
@@ -687,6 +712,8 @@ navigation:
                   - "google-gemini-api-vertex-ai-api.geminiApi.gemini25.gemini25Pro"
               - "google-gemini-api-vertex-ai-api.geminiApi.geminiRoboticsEr2":
                   - "google-gemini-api-vertex-ai-api.geminiApi.geminiRoboticsEr2.geminiRoboticsEr2Preview"
+              - "google-gemini-api-vertex-ai-api.geminiApi.lyria4":
+                  - "google-gemini-api-vertex-ai-api.geminiApi.lyria4.lyria4"
               - "google-gemini-api-vertex-ai-api.geminiApi.lyria3":
                   - "google-gemini-api-vertex-ai-api.geminiApi.lyria3.lyria35"
               - "google-gemini-api-vertex-ai-api.geminiApi.veo3":
@@ -694,7 +721,9 @@ navigation:
                   - "google-gemini-api-vertex-ai-api.geminiApi.veo3.veo30FastGenerate001GetOperation"
                   - "google-gemini-api-vertex-ai-api.geminiApi.veo3.veo30FastGenerate001DownloadVideo"
               - "google-gemini-api-vertex-ai-api.geminiApi.geminiNanoBanana21"
+              - "google-gemini-api-vertex-ai-api.geminiApi.geminiNanoBanana3"
               - "google-gemini-api-vertex-ai-api.geminiApi.openAICompatible"
+              - "google-gemini-api-vertex-ai-api.geminiApi.geminiTranscribe1"
               - "google-gemini-api-vertex-ai-api.geminiApi.models"
           - "google-gemini-api-vertex-ai-api.vertexAiApi":
               - "google-gemini-api-vertex-ai-api.vertexAiApi.anthropic":
@@ -737,6 +766,7 @@ navigation:
               - "groq-api.speechToText.whisperLargeV3"
               - "groq-api.speechToText.whisperLargeV3Turbo"
           - "groq-api.textToSpeech":
+              - "groq-api.textToSpeech.canopylabsOrpheusArabicSaudi"
               - "groq-api.textToSpeech.canopylabsOrpheusV1English"
       - section: "📌 Hugging Face API"
         collapsed: true
@@ -983,6 +1013,7 @@ navigation:
               - "meta-model-api.🚀GetStarted.chatMuseWonder10"
           - "meta-model-api.chat":
               - "meta-model-api.chat.museEmber10"
+              - "meta-model-api.chat.museEmber11"
               - "meta-model-api.chat.museSpark11"
               - "meta-model-api.chat.museSpark12"
               - "meta-model-api.chat.museSpark12Contributor"
@@ -991,6 +1022,7 @@ navigation:
               - "meta-model-api.chat.museWonder10"
           - "meta-model-api.messages":
               - "meta-model-api.messages.museEmber10"
+              - "meta-model-api.messages.museEmber11"
               - "meta-model-api.messages.museSpark11"
               - "meta-model-api.messages.museSpark12"
               - "meta-model-api.messages.museSpark12Contributor"
@@ -998,13 +1030,17 @@ navigation:
               - "meta-model-api.messages.museSpark13Contributor"
           - "meta-model-api.responses":
               - "meta-model-api.responses.museEmber10"
+              - "meta-model-api.responses.museEmber11"
               - "meta-model-api.responses.museImage10"
+              - "meta-model-api.responses.museImage20"
+              - "meta-model-api.responses.museRealtimeVoice10"
               - "meta-model-api.responses.museSpark11"
               - "meta-model-api.responses.museSpark11GuardrailFalsePositive"
               - "meta-model-api.responses.museSpark12"
               - "meta-model-api.responses.museSpark12Contributor"
               - "meta-model-api.responses.museSpark13"
               - "meta-model-api.responses.museSpark13Contributor"
+              - "meta-model-api.responses.museVideo20"
               - "meta-model-api.responses.museWonder10"
               - "meta-model-api.responses.sam31"
           - "meta-model-api.speechToText":
@@ -1080,8 +1116,12 @@ navigation:
               - "mistral-ai-api.agents.conversation"
           - "mistral-ai-api.audio":
               - "mistral-ai-api.audio.voxtralMiniTranscribe3"
+              - "mistral-ai-api.audio.voxtralMiniTranscribe31"
+              - "mistral-ai-api.audio.voxtralMiniTranscribeRealtime31"
               - "mistral-ai-api.audio.voxtralMiniTts3"
+              - "mistral-ai-api.audio.voxtralMiniTts31"
               - "mistral-ai-api.audio.voxtralSmallTranscribe3"
+              - "mistral-ai-api.audio.voxtralSmallTranscribe31"
           - "mistral-ai-api.batch":
               - "mistral-ai-api.batch.getBatchJobs"
               - "mistral-ai-api.batch.createBatchJob"
@@ -1092,10 +1132,11 @@ navigation:
               - "mistral-ai-api.chat.codestralLatest"
               - "mistral-ai-api.chat.deepseekV41Flash1017"
               - "mistral-ai-api.chat.devstral2512"
-              - "mistral-ai-api.chat.labsLeanstral15"
               - "mistral-ai-api.chat.ministral3bLatest"
               - "mistral-ai-api.chat.ministral8bLatest"
               - "mistral-ai-api.chat.ministral14b2512"
+              - "mistral-ai-api.chat.mistral5Flash"
+              - "mistral-ai-api.chat.mistral5Nano"
               - "mistral-ai-api.chat.mistralEmbed"
               - "mistral-ai-api.chat.mistralLarge4"
               - "mistral-ai-api.chat.mistralLarge2402"
@@ -1176,6 +1217,7 @@ navigation:
               - "nebius-ai-api.🚀GetStarted.chatDeepseekAiDeepSeekV41Flash1017"
           - "nebius-ai-api.chat":
               - "nebius-ai-api.chat.deepseekAiDeepSeekV41Flash1017"
+              - "nebius-ai-api.chat.deepseekAiDeepSeekV41Flash1017Fast"
               - "nebius-ai-api.chat.metaLlamaLlama3370BInstruct"
               - "nebius-ai-api.chat.metaModelsMuseSparkOpen"
               - "nebius-ai-api.chat.miniMaxAIMiniMaxM3"
@@ -1190,6 +1232,7 @@ navigation:
               - "nebius-ai-api.chat.qwenQwen3827B"
               - "nebius-ai-api.chat.reflectionBeam"
               - "nebius-ai-api.chat.thinkingmachinesInkling2Small"
+              - "nebius-ai-api.chat.zaiOrgGLM52"
               - "nebius-ai-api.chat.zaiOrgGLM53"
               - "nebius-ai-api.chat.zaiOrgGLM53Flash"
               - "nebius-ai-api.chat.zaiOrgGLM54"
@@ -1236,18 +1279,20 @@ navigation:
               - "novita-api.chat.qwenQwen4Max"
               - "novita-api.chat.stepfunStep5Preview"
               - "novita-api.chat.tencentHy4"
+              - "novita-api.chat.tencentHy4Flash"
               - "novita-api.chat.tencentHy4Preview"
               - "novita-api.chat.xiaomimimoMimoV26Flash"
               - "novita-api.chat.xiaomimimoMimoV26Pro"
               - "novita-api.chat.zaiOrgGlm53"
               - "novita-api.chat.zaiOrgGlm53FlashX"
+              - "novita-api.chat.zaiOrgGlm54"
           - "novita-api.image":
               - "novita-api.image.image"
           - "novita-api.models":
               - "novita-api.models.models"
           - "novita-api.video":
-              - "novita-api.video.video"
-              - "novita-api.video.video2"
+              - "novita-api.video.videoSubmit"
+              - "novita-api.video.videoPoll"
       - section: "📌 NVIDIA AI API"
         collapsed: true
         slug: nvidia-ai-api
@@ -1274,11 +1319,17 @@ navigation:
               - "nvidia-ai-api.chat.nvidiaNemotron3Ultra550bA55b"
               - "nvidia-ai-api.chat.nvidiaNemotron35BoltE4b"
               - "nvidia-ai-api.chat.nvidiaNemotron35Lightning30bA3b"
+              - "nvidia-ai-api.chat.nvidiaNemotron35SuperVl120bA12b"
               - "nvidia-ai-api.chat.nvidiaNemotron4340bInstruct"
               - "nvidia-ai-api.chat.openaiGptOss20b"
               - "nvidia-ai-api.chat.qwenQwen435bA3b"
               - "nvidia-ai-api.chat.stepfunAiStep5Preview"
+              - "nvidia-ai-api.chat.thinkingmachinesInkling2Mini"
               - "nvidia-ai-api.chat.thinkingmachinesInkling2Small"
+              - "nvidia-ai-api.chat.zAiGlm53Flash"
+          - "nvidia-ai-api.embeddings":
+              - "nvidia-ai-api.embeddings.nvidiaNemotron35Embed1b"
+              - "nvidia-ai-api.embeddings.nvidiaNemotron35Embed8b"
           - "nvidia-ai-api.imageGeneration":
               - "nvidia-ai-api.imageGeneration.stabilityaiSdxlTurbo"
           - "nvidia-ai-api.videoGeneration":
@@ -1495,7 +1546,9 @@ navigation:
               - "openrouter-api.claude.anthropicClaudeHaiku55"
               - "openrouter-api.claude.anthropicClaudeOpus41"
               - "openrouter-api.claude.anthropicClaudeOpus55"
+              - "openrouter-api.claude.anthropicClaudeOpus56"
               - "openrouter-api.claude.anthropicClaudeSonnet55"
+              - "openrouter-api.claude.anthropicClaudeSonnet56"
           - "openrouter-api.deepSeek":
               - "openrouter-api.deepSeek.deepseekDeepseekChat"
               - "openrouter-api.deepSeek.deepseekDeepseekV41Flash"
@@ -1545,6 +1598,8 @@ navigation:
               - "openrouter-api.llama.metaLlamaLlama323bInstruct"
               - "openrouter-api.llama.metaLlamaLlama3370bInstruct"
           - "openrouter-api.meta":
+              - "openrouter-api.meta.metaMuseEmber11"
+              - "openrouter-api.meta.metaMuseGlimmer15"
               - "openrouter-api.meta.metaMuseSparkOpen"
               - "openrouter-api.meta.metaMuseWonder"
           - "openrouter-api.microsoft":
@@ -1583,8 +1638,11 @@ navigation:
               - "openrouter-api.router.openrouterAuto"
           - "openrouter-api.stepFun":
               - "openrouter-api.stepFun.stepfunStep5Preview"
+          - "openrouter-api.subQuadratic":
+              - "openrouter-api.subQuadratic.subquadraticSubqSavant15"
           - "openrouter-api.tencent":
               - "openrouter-api.tencent.tencentHy4"
+              - "openrouter-api.tencent.tencentHy4Flash"
               - "openrouter-api.tencent.tencentHy4Preview"
           - "openrouter-api.thinkingMachines":
               - "openrouter-api.thinkingMachines.thinkingmachinesInkling2Mini"
@@ -1605,6 +1663,8 @@ navigation:
         contents:
           - "perplexity-ai-api.🚀GetStarted":
               - "perplexity-ai-api.🚀GetStarted.chatSonarPro"
+          - "perplexity-ai-api.agentApi":
+              - "perplexity-ai-api.agentApi.perplexityHydra1Flash"
           - "perplexity-ai-api.chat":
               - "perplexity-ai-api.chat.sonar"
               - "perplexity-ai-api.chat.sonarDeepResearch"
@@ -1637,10 +1697,13 @@ navigation:
               - "reka-ai-api.🚀GetStarted.chatRekaEdge2603"
           - "reka-ai-api.chat":
               - "reka-ai-api.chat.deepseek41Flash20261017"
+              - "reka-ai-api.chat.deepseek41Flash20261214"
               - "reka-ai-api.chat.ergo"
               - "reka-ai-api.chat.glm53"
+              - "reka-ai-api.chat.glm53Flash"
               - "reka-ai-api.chat.inkling2Small"
               - "reka-ai-api.chat.kimiK31Pro"
+              - "reka-ai-api.chat.qwen3627b"
               - "reka-ai-api.chat.qwen3827b"
               - "reka-ai-api.chat.rekaEdge2603"
               - "reka-ai-api.chat.rekaFlash"
@@ -1787,7 +1850,11 @@ navigation:
           - "stepfun-api.🚀GetStarted":
               - "stepfun-api.🚀GetStarted.chatStep5Preview"
           - "stepfun-api.audio":
+              - "stepfun-api.audio.stepaudio3AsrMax"
+              - "stepfun-api.audio.stepaudio3Realtime"
               - "stepfun-api.audio.stepaudio3Tts"
+              - "stepfun-api.audio.stepaudio3Chat"
+              - "stepfun-api.audio.stepaudio3Gen"
               - "stepfun-api.audio.stepaudio3MusicPreviewSubmit"
               - "stepfun-api.audio.stepaudio3MusicPreviewQuery"
           - "stepfun-api.chat":
@@ -1812,13 +1879,17 @@ navigation:
               - "tencent-hy-api-tokenhub.chat.deepseekV4Pro0813"
               - "tencent-hy-api-tokenhub.chat.deepseekV4Pro202606"
               - "tencent-hy-api-tokenhub.chat.deepseekV41Flash"
+              - "tencent-hy-api-tokenhub.chat.deepseekV41Flash1214"
               - "tencent-hy-api-tokenhub.chat.deepseekDeepseekFlash"
               - "tencent-hy-api-tokenhub.chat.deepseekDeepseekV4FlashVisionExp"
               - "tencent-hy-api-tokenhub.chat.glm52"
               - "tencent-hy-api-tokenhub.chat.glm53"
               - "tencent-hy-api-tokenhub.chat.glm53Flash"
               - "tencent-hy-api-tokenhub.chat.glm53Flashx"
+              - "tencent-hy-api-tokenhub.chat.glm54"
               - "tencent-hy-api-tokenhub.chat.hy3"
+              - "tencent-hy-api-tokenhub.chat.hy4"
+              - "tencent-hy-api-tokenhub.chat.hy4Flash"
               - "tencent-hy-api-tokenhub.chat.hy4Preview"
               - "tencent-hy-api-tokenhub.chat.kimiK26"
               - "tencent-hy-api-tokenhub.chat.kimiK27Code"
@@ -1852,6 +1923,7 @@ navigation:
               - "together-ai-api.chat.deepseekAiDeepSeekV4Pro0813"
               - "together-ai-api.chat.deepseekAiDeepSeekV41Flash"
               - "together-ai-api.chat.deepseekAiDeepSeekV41Flash1017"
+              - "together-ai-api.chat.deepseekAiDeepSeekV41Flash1214"
               - "together-ai-api.chat.metaModelsMuseSparkOpen816BA42B"
               - "together-ai-api.chat.miniMaxAIMiniMaxM31Flash"
               - "together-ai-api.chat.mistralaiMixtral8x22BInstructV01"
@@ -1861,6 +1933,7 @@ navigation:
               - "together-ai-api.chat.qwenQwen257BInstructTurbo"
               - "together-ai-api.chat.qwenQwen38Flash"
               - "together-ai-api.chat.reflectionBeam10501BA23B"
+              - "together-ai-api.chat.tencentHy4"
               - "together-ai-api.chat.thinkingmachinesInkling2Small"
               - "together-ai-api.chat.virtueaiVirtueGuardSafety"
               - "together-ai-api.chat.zaiOrgGLM53"
@@ -2021,7 +2094,10 @@ navigation:
           - "xiaomi-mimo-api.🚀GetStarted":
               - "xiaomi-mimo-api.🚀GetStarted.chatMimoV26Pro"
           - "xiaomi-mimo-api.audio":
+              - "xiaomi-mimo-api.audio.mimoV25Asr"
               - "xiaomi-mimo-api.audio.mimoV25Tts"
+              - "xiaomi-mimo-api.audio.mimoV25TtsVoiceclone"
+              - "xiaomi-mimo-api.audio.mimoV25TtsVoicedesign"
           - "xiaomi-mimo-api.chat":
               - "xiaomi-mimo-api.chat.mimoV25"
               - "xiaomi-mimo-api.chat.mimoV25Pro"

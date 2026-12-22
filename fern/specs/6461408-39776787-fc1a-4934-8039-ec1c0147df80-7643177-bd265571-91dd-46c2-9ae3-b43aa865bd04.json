@@ -4862,6 +4862,43 @@
         ]
       }
     },
+    "/audio/transcriptions": {
+      "post": {
+        "summary": "cohere-transcribe-2.0",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string",
+                    "example": "cohere-transcribe-2.0"
+                  },
+                  "language": {
+                    "type": "string",
+                    "example": "en"
+                  },
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "example": {
+                "model": "cohere-transcribe-2.0",
+                "language": "en"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "cohereTranscribe20",
+        "x-fern-sdk-group-name": [
+          "Audio"
+        ]
+      }
+    },
     "/datasets": {
       "post": {
         "summary": "Create Dataset",

@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "z-ai/glm-4.6:exacto",
+        "summary": "tencent/hy4",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "z-ai/glm-4.6:exacto",
+                "model": "tencent/hy4",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "zAiGlm46Exacto",
+        "x-fern-sdk-method-name": "tencentHy4",
         "x-fern-sdk-group-name": [
-          "Z.ai"
+          "Tencent"
         ]
       }
     }

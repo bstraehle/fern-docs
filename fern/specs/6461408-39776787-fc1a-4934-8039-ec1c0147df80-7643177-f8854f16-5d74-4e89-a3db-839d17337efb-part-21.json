@@ -25,7 +25,7 @@
   "paths": {
     "/model/{model_identifier}/invoke": {
       "post": {
-        "summary": "anthropic.claude-sonnet-5",
+        "summary": "anthropic.claude-sonnet-4-6",
         "responses": {},
         "requestBody": {
           "content": {
@@ -84,7 +84,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "anthropicClaudeSonnet5",
+        "x-fern-sdk-method-name": "anthropicClaudeSonnet46",
         "x-fern-sdk-group-name": [
           "Anthropic"
         ]

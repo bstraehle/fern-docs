@@ -1,0 +1,66 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Tencent Hy API (TokenHub)",
+    "version": "1.0.0",
+    "description": "### About Tencent Cloud TokenHub\n\n\"Tencent is a leading influencer in industries such as social media, mobile payments, online video, games, music, and more.\"\n\nTencent Cloud builds its own Hy models and, through TokenHub, also hosts models from other labs such as DeepSeek, GLM, Kimi, MiMo, MiniMax and StepFun. On the workspace overview it is listed under **Cloud platforms**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Tencent Cloud TokenHub Account: [https://www.tencentcloud.com/](https://www.tencentcloud.com/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `tencent_tokenhub_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:tencent_tokenhub_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://intl.cloud.tencent.com/document/product/1300/78941](https://intl.cloud.tencent.com/document/product/1300/78941)\n    \n- Models: [https://intl.cloud.tencent.com/document/product/1300/80632](https://intl.cloud.tencent.com/document/product/1300/80632)\n    \n\n### Notes\n\nBase URL is the Singapore (Global) site. Use `https://tokenhub-us.tencentcloudmaas.com/v1` (Silicon Valley) or `https://tokenhub.tencentcloudmaas.com/v1` (Chinese mainland) as needed."
+  },
+  "servers": [
+    {
+      "url": "https://tokenhub-intl.tencentcloudmaas.com/v1"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "minimax-m3",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "model": "minimax-m3",
+                "max_tokens": 4096,
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "minimaxM3",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Together AI API",
+    "version": "1.0.0",
+    "description": "### About Together AI\n\n\"Build what's next on the AI Native Cloud.\"\n\nTogether AI runs open models from other labs, such as DeepSeek, Qwen, Kimi and GLM, through an OpenAI-compatible API, plus fine-tuning and batch. On the workspace overview it is listed under **Inference hosts**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Together AI Account: [https://api.together.xyz/](https://api.together.xyz/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `together_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:together_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://docs.together.ai/reference](https://docs.together.ai/reference)\n    \n- Models: [https://api.together.xyz/models](https://api.together.xyz/models)"
+  },
+  "servers": [
+    {
+      "url": "https://api.together.xyz/v1"
+    },
+    {
+      "url": "https://api.together.ai"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "virtueai/VirtueGuard [Safety]",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Thu, 03 Dec 2026 05:16:49 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2079
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "CF-Ray": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a64019f27ebb5ddf-PDX"
+              },
+              "CF-Cache-Status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "Access-Control-Allow-Origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "origin, access-control-request-method, access-control-request-headers, accept-encoding"
+              },
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "traceparent": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "00-7d163453325aae4a4eee53712bb1147d-9d559b32407610cd-01"
+              },
+              "x-api-received": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2026-12-03T05:16:48.714Z"
+              },
+              "x-cluster": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "dep-agqwc3ebe56cpmtfmdfpsztbnq"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "31201cd2d970423cb03d3051fb881d2b-aws_uw2"
+              },
+              "x-together-path-policy-mode": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "enforce"
+              },
+              "x-together-path-policy-source": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "us-west-2"
+              },
+              "x-together-path-policy-version": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 256
+              },
+              "x-together-routing": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "de2"
+              },
+              "x-together-trace-info": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "31201cd2d970423cb03d3051fb881d2b-aws_uw2/2075a1b0/6e0cf276/d64ce455"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=15552000; includeSubDomains"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "reasoning_content": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "matched_stop": {
+                            "type": "integer"
+                          }
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "system_fingerprint": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "example": {
+                  "id": "31201cd2d970423cb03d3051fb881d2b-aws_uw2",
+                  "object": "chat.completion",
+                  "created": 1796275008,
+                  "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model is a neural network trained to predict and generate text, so it can answer directly but may struggle with multi-step logic. A reasoning model is typically an LLM specialized—often through reinforcement learning—to generate intermediate reasoning and spend more compute at inference time, improving performance on complex tasks.",
+                        "reasoning_content": "We need answer user asks: \"In two sentences, what is the difference between a large language model and a reasoning model?\" Need concise two sentences. Need explain difference. We need be accurate. Large language model is trained to predict next token, can generate text, may or may not reason. Reasoning model often is an LLM fine-tuned/optimized to spend more compute at inference, produce intermediate reasoning/chain-of-thought, better at multi-step tasks. Need two sentences. Maybe mention all reasoning models are LLMs? Or distinction: LLM broadly refers to architecture/training objective; reasoning model is a type of LLM trained/fine-tuned (e.g., RL) to deliberate, self-check, and allocate more inference-time compute before answering. Two sentences. Ensure no unsupported. Could say: A large language model is a neural network trained on vast text to predict/generate language, so it can answer directly but may struggle with multi-step logic. A reasoning model is typically an LLM specialized (often via reinforcement learning) to generate intermediate reasoning and spend more compute at inference, improving performance on complex tasks. That's two sentences. That should satisfy. Need maybe \"difference\" not overly technical. Final only."
+                      },
+                      "finish_reason": "stop",
+                      "matched_stop": 1
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 48,
+                    "completion_tokens": 312,
+                    "total_tokens": 360,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 249
+                    }
+                  },
+                  "system_fingerprint": "default"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "safety_model": {
+                    "type": "string"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "safety_model": "Virtue-AI/VirtueGuard-Text-Lite",
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "virtueaiVirtueGuardSafety",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    }
+  }
+}

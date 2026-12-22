@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "XiaomiMiMo/MiMo-V2.6-Pro",
+        "summary": "tencent/Hy4-preview",
         "responses": {},
         "requestBody": {
           "content": {
@@ -56,14 +56,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "XiaomiMiMo/MiMo-V2.6-Pro",
+                "model": "tencent/Hy4-preview",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "xiaomiMiMoMiMoV26Pro",
+        "x-fern-sdk-method-name": "tencentHy4Preview",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

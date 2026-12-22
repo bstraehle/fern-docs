@@ -1,0 +1,90 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Amazon Bedrock API",
+    "version": "1.0.0",
+    "description": "### About Amazon Bedrock\n\n\"The platform for building generative AI applications and agents at production scale.\"\n\nAWS builds its own Amazon Nova models and, through Bedrock, hosts models from many other labs such as Anthropic, Meta, Mistral AI and DeepSeek. On the workspace overview it is listed under **Cloud platforms**.\n\n### Prerequisites\n\n- Postman Account\n    \n- AWS Account: [https://aws.amazon.com/console/](https://aws.amazon.com/console/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd these keys to your **Postman Vault** as `amazon_bedrock_access_key_id`, `amazon_bedrock_secret_access_key`, `amazon_bedrock_api_key` (Vault icon in the footer, then **Add secret**, using these exact names). Requests read them as `{{vault:amazon_bedrock_access_key_id}}` and so on, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://docs.aws.amazon.com/bedrock/latest/APIReference/welcome.html](https://docs.aws.amazon.com/bedrock/latest/APIReference/welcome.html)\n    \n- Models: [https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html](https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html)"
+  },
+  "servers": [
+    {
+      "url": "https://bedrock-runtime.{AWS_Region}.amazonaws.com"
+    },
+    {
+      "url": "https://bedrock-mantle.{AWS_Region}.api.aws"
+    },
+    {
+      "url": "https://bedrock-agent-runtime.{AWS_Region}.amazonaws.com"
+    },
+    {
+      "url": "https://bedrock-runtime.us-west-2.amazonaws.com"
+    },
+    {
+      "url": "https://bedrock-mantle.us-west-2.api.aws"
+    }
+  ],
+  "paths": {
+    "/model/{model_identifier}/invoke": {
+      "post": {
+        "summary": "openai.gpt-oss-20b-1:0",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "max_tokens": {
+                    "type": "integer"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "type": {
+                                "type": "string"
+                              },
+                              "text": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "max_tokens": 4096,
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "openaiGptOss20b10",
+        "x-fern-sdk-group-name": [
+          "OpenAI"
+        ]
+      }
+    }
+  }
+}

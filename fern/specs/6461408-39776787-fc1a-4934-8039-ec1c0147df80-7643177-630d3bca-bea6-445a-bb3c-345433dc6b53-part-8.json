@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "mistralai/Mixtral-8x22B-Instruct-v0.1",
+        "summary": "MiniMaxAI/MiniMax-M3.1-Flash",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,11 +47,11 @@
                 }
               },
               "example": {
-                "model": "mistralai/Mixtral-8x22B-Instruct-v0.1",
+                "model": "MiniMaxAI/MiniMax-M3.1-Flash",
                 "messages": [
                   {
                     "role": "system",
-                    "content": "You are an expert travel guide."
+                    "content": "You are a helpful, honest, and harmless assistant."
                   },
                   {
                     "role": "user",
@@ -63,7 +63,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "mistralaiMixtral8x22BInstructV01",
+        "x-fern-sdk-method-name": "miniMaxAIMiniMaxM31Flash",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

@@ -19,7 +19,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "qwen-max",
+        "summary": "qwen3.8-omni-flash",
         "responses": {},
         "requestBody": {
           "content": {
@@ -50,7 +50,7 @@
                 }
               },
               "example": {
-                "model": "qwen-max",
+                "model": "qwen3.8-omni-flash",
                 "messages": [
                   {
                     "role": "user",
@@ -62,7 +62,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "qwenMax",
+        "x-fern-sdk-method-name": "qwen38OmniFlash",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

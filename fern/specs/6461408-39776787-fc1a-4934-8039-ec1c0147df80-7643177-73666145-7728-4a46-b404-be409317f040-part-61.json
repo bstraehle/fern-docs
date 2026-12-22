@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "z-ai/glm-5.4",
+        "summary": "thinkingmachines/inkling-2-mini",
         "responses": {
           "200": {
             "description": "OK",
@@ -25,7 +25,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Tue, 15 Dec 2026 13:18:04 GMT"
+                "example": "Tue, 15 Dec 2026 20:00:40 GMT"
               },
               "Content-Type": {
                 "schema": {
@@ -49,7 +49,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "cfEdge;dur=5,cfOrigin;dur=0,cfWorker;dur=1901"
+                "example": "cfEdge;dur=4,cfOrigin;dur=0,cfWorker;dur=3005"
               },
               "Access-Control-Allow-Origin": {
                 "schema": {
@@ -61,7 +61,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "gen-1797340682-nCR77I1EfVDEdNeWVwxF"
+                "example": "gen-1797364837-KIeM6Wwn1EwXKy7NEXJk"
               },
               "access-control-expose-headers": {
                 "schema": {
@@ -73,7 +73,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "api;b1c1b15b-2a3a-42c5-86ba-80ff43c90c5b"
+                "example": "api;a8fea05a-b5fa-4e9f-a7de-3634430e2334"
               },
               "Permissions-Policy": {
                 "schema": {
@@ -109,7 +109,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "a6a5bb5f1c53ac0d-PDX"
+                "example": "a6a809191f942f33-LAX"
               },
               "alt-svc": {
                 "schema": {
@@ -139,7 +139,9 @@
                       "type": "string"
                     },
                     "system_fingerprint": {},
-                    "service_tier": {},
+                    "service_tier": {
+                      "type": "string"
+                    },
                     "choices": {
                       "type": "array",
                       "items": {
@@ -261,13 +263,13 @@
                   }
                 },
                 "example": {
-                  "id": "gen-1797340682-nCR77I1EfVDEdNeWVwxF",
+                  "id": "gen-1797364837-KIeM6Wwn1EwXKy7NEXJk",
                   "object": "chat.completion",
-                  "created": 1797340682,
-                  "model": "z-ai/glm-5.4",
-                  "provider": "Modal",
+                  "created": 1797364837,
+                  "model": "thinkingmachines/inkling-2-mini",
+                  "provider": "DeepInfra",
                   "system_fingerprint": null,
-                  "service_tier": null,
+                  "service_tier": "default",
                   "choices": [
                     {
                       "index": 0,
@@ -276,13 +278,13 @@
                       "native_finish_reason": "stop",
                       "message": {
                         "role": "assistant",
-                        "content": "A large language model is a neural network trained on vast amounts of text to predict the next token, allowing it to generate fluent responses by recognizing patterns rather than deliberately working through problems. A reasoning model is a specialized type of LLM further trained—typically with reinforcement learning—to produce extended chains of thought, spending more time and computation on step-by-step problem solving to improve accuracy on complex tasks like math, coding, and logic.",
+                        "content": "A large language model is a broad class of models trained on large text corpora to predict and generate language, often answering questions or following instructions without necessarily doing explicit step-by-step deduction. A reasoning model is an LLM-based system designed to deliberately decompose problems, explore intermediate steps, and check or revise its work, making it more oriented toward problem solving than fluent text generation.",
                         "refusal": null,
-                        "reasoning": "The user asks for a two-sentence explanation of the difference between a large language model (LLM) and a reasoning model. This is a factual/conceptual question about AI. I should be concise—they explicitly asked for two sentences.\n\nLet me think about the actual distinction:\n- A large language model is a broad category: neural networks trained on massive text corpora to predict tokens, capable of generating fluent text, translation, summarization, etc.\n- A \"reasoning model\" (like OpenAI's o1/o3, DeepSeek-R1, etc.) is typically a large language model that has been additionally trained (e.g., with reinforcement learning) to produce extended chains of thought before answering, deliberately spending more compute at inference time on multi-step problems like math, coding, logic.\n\nKey nuance: reasoning models are generally still LLMs under the hood—the difference is the training approach (RL on reasoning traces) and inference behavior (deliberate step-by-step thinking, longer outputs, trading speed/cost for accuracy on hard problems). Standard LLMs answer more directly based on pattern matching from next-token prediction.\n\nSo two sentences:\n\n1. A large language model is a neural network trained to predict the next token in text, generating fluent responses directly from patterns learned during training.\n2. A reasoning model is a type of LLM further trained—typically with reinforcement learning—to deliberately work through problems step by step (chain of thought) before answering, trading more computation and time for better performance on complex tasks like math and logic.\n\nThat's accurate and fits the two-sentence constraint. Keep it tight. No headers needed, just two sentences. Format: plain prose, exactly two sentences as requested.",
+                        "reasoning": "The user asks for the difference between a large language model and a reasoning model in two sentences. Need answer concise. Need ensure factual nuance: LLMs are general-purpose models trained on large data to predict tokens and generate text; reasoning models are a class/tuned variants that explicitly perform multi-step inference, planning, checking, often with chain-of-thought/search, and may use more compute at inference. Need answer in two sentences. Need maybe note overlap: all reasoning models are LLMs, not all LLMs are reasoning models. Need two sentences exactly. Could say: A large language model is a broad class of models trained to predict and generate language, often able to follow instructions and answer questions but not inherently committed to stepwise deduction. A reasoning model is an LLM-based system optimized or evaluated to deliberately explore intermediate steps—decomposition, verification, backtracking—so its outputs are more tied to problem solving than fluent text. That's two sentences. Ensure no extra. Good.",
                         "reasoning_details": [
                           {
                             "type": "reasoning.text",
-                            "text": "The user asks for a two-sentence explanation of the difference between a large language model (LLM) and a reasoning model. This is a factual/conceptual question about AI. I should be concise—they explicitly asked for two sentences.\n\nLet me think about the actual distinction:\n- A large language model is a broad category: neural networks trained on massive text corpora to predict tokens, capable of generating fluent text, translation, summarization, etc.\n- A \"reasoning model\" (like OpenAI's o1/o3, DeepSeek-R1, etc.) is typically a large language model that has been additionally trained (e.g., with reinforcement learning) to produce extended chains of thought before answering, deliberately spending more compute at inference time on multi-step problems like math, coding, logic.\n\nKey nuance: reasoning models are generally still LLMs under the hood—the difference is the training approach (RL on reasoning traces) and inference behavior (deliberate step-by-step thinking, longer outputs, trading speed/cost for accuracy on hard problems). Standard LLMs answer more directly based on pattern matching from next-token prediction.\n\nSo two sentences:\n\n1. A large language model is a neural network trained to predict the next token in text, generating fluent responses directly from patterns learned during training.\n2. A reasoning model is a type of LLM further trained—typically with reinforcement learning—to deliberately work through problems step by step (chain of thought) before answering, trading more computation and time for better performance on complex tasks like math and logic.\n\nThat's accurate and fits the two-sentence constraint. Keep it tight. No headers needed, just two sentences. Format: plain prose, exactly two sentences as requested.",
+                            "text": "The user asks for the difference between a large language model and a reasoning model in two sentences. Need answer concise. Need ensure factual nuance: LLMs are general-purpose models trained on large data to predict tokens and generate text; reasoning models are a class/tuned variants that explicitly perform multi-step inference, planning, checking, often with chain-of-thought/search, and may use more compute at inference. Need answer in two sentences. Need maybe note overlap: all reasoning models are LLMs, not all LLMs are reasoning models. Need two sentences exactly. Could say: A large language model is a broad class of models trained to predict and generate language, often able to follow instructions and answer questions but not inherently committed to stepwise deduction. A reasoning model is an LLM-based system optimized or evaluated to deliberately explore intermediate steps—decomposition, verification, backtracking—so its outputs are more tied to problem solving than fluent text. That's two sentences. Ensure no extra. Good.",
                             "format": "unknown",
                             "index": 0
                           }
@@ -291,10 +293,10 @@
                     }
                   ],
                   "usage": {
-                    "prompt_tokens": 30,
-                    "completion_tokens": 432,
-                    "total_tokens": 462,
-                    "cost": 0.0019428,
+                    "prompt_tokens": 33,
+                    "completion_tokens": 297,
+                    "total_tokens": 330,
+                    "cost": 9.1575e-05,
                     "is_byok": false,
                     "prompt_tokens_details": {
                       "cached_tokens": 0,
@@ -303,12 +305,12 @@
                       "video_tokens": 0
                     },
                     "cost_details": {
-                      "upstream_inference_cost": 0.0019428,
-                      "upstream_inference_prompt_cost": 4.2e-05,
-                      "upstream_inference_completions_cost": 0.0019008
+                      "upstream_inference_cost": 9.1575e-05,
+                      "upstream_inference_prompt_cost": 2.475e-06,
+                      "upstream_inference_completions_cost": 8.91e-05
                     },
                     "completion_tokens_details": {
-                      "reasoning_tokens": 346,
+                      "reasoning_tokens": 208,
                       "image_tokens": 0,
                       "audio_tokens": 0
                     }
@@ -347,7 +349,7 @@
                 }
               },
               "example": {
-                "model": "z-ai/glm-5.4",
+                "model": "thinkingmachines/inkling-2-mini",
                 "messages": [
                   {
                     "role": "user",
@@ -359,9 +361,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "zAiGlm54",
+        "x-fern-sdk-method-name": "thinkingmachinesInkling2Mini",
         "x-fern-sdk-group-name": [
-          "Z.ai"
+          "Thinking Machines"
         ]
       }
     }

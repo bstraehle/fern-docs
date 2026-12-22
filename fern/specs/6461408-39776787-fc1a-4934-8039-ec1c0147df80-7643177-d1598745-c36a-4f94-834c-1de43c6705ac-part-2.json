@@ -13,198 +13,8 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "mimo-v2.5-tts",
-        "responses": {
-          "200": {
-            "description": "OK",
-            "headers": {
-              "Date": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Tue, 15 Dec 2026 20:51:10 GMT"
-              },
-              "Content-Type": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "application/json"
-              },
-              "Content-Length": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 57639
-              },
-              "Connection": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "close"
-              },
-              "Vary": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Access-Control-Request-Headers"
-              },
-              "Cache-Control": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "no-cache, no-transform"
-              },
-              "Pragma": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "no-cache"
-              },
-              "X-Model-Request-Id": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "29485beb-0ca8-4753-9b74-02116d50873b"
-              },
-              "Server": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "MiFE/3.4.29"
-              },
-              "X-MiFE-Upstream-Status": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 200
-              }
-            },
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object",
-                  "properties": {
-                    "id": {
-                      "type": "string"
-                    },
-                    "choices": {
-                      "type": "array",
-                      "items": {
-                        "type": "object",
-                        "properties": {
-                          "finish_reason": {
-                            "type": "string"
-                          },
-                          "index": {
-                            "type": "integer"
-                          },
-                          "message": {
-                            "type": "object",
-                            "properties": {
-                              "content": {
-                                "type": "string"
-                              },
-                              "role": {
-                                "type": "string"
-                              },
-                              "audio": {
-                                "type": "object",
-                                "properties": {
-                                  "id": {
-                                    "type": "string"
-                                  },
-                                  "data": {
-                                    "type": "string"
-                                  },
-                                  "expires_at": {},
-                                  "transcript": {}
-                                }
-                              },
-                              "tool_calls": {}
-                            }
-                          }
-                        }
-                      }
-                    },
-                    "created": {
-                      "type": "integer"
-                    },
-                    "model": {
-                      "type": "string"
-                    },
-                    "object": {
-                      "type": "string"
-                    },
-                    "usage": {
-                      "type": "object",
-                      "properties": {
-                        "completion_tokens": {
-                          "type": "integer"
-                        },
-                        "prompt_tokens": {
-                          "type": "integer"
-                        },
-                        "total_tokens": {
-                          "type": "integer"
-                        },
-                        "completion_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "reasoning_tokens": {
-                              "type": "integer"
-                            }
-                          }
-                        },
-                        "prompt_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "cached_tokens": {
-                              "type": "integer"
-                            }
-                          }
-                        }
-                      }
-                    }
-                  }
-                },
-                "example": {
-                  "id": "bc80fa99b17d45b88d1fed0bc99e8983",
-                  "choices": [
-                    {
-                      "finish_reason": "stop",
-                      "index": 0,
-                      "message": {
-                        "content": "",
-                        "role": "assistant",
-                        "audio": {
-                          "id": "3adf48eef67c4c9f981da945a0bdb9f0",
-                          "data": "//OExAAAAAAAAAAAAFhpbmcAAAAPAAAA3gAAp3AAAgYICg0QExUXGx0fICMlJyosLzI0ODw+QENFSkxOUFZYWlxfZGZqbHBydHZ4e36Ag4aHh4mLj5KVmJqdoKKlp6uusLO3uby+wsPFxcXJzM7R1NfZ2t/j5efq7vDy9Pb5+/3+AAAAPExBTUUzLjEwMAR4AAAAAAAA... (57,152 characters)",
-                          "expires_at": null,
-                          "transcript": null
-                        },
-                        "tool_calls": null
-                      }
-                    }
-                  ],
-                  "created": 1797367870,
-                  "model": "mimo-v2.5-tts",
-                  "object": "chat.completion",
-                  "usage": {
-                    "completion_tokens": 35,
-                    "prompt_tokens": 170,
-                    "total_tokens": 205,
-                    "completion_tokens_details": {
-                      "reasoning_tokens": 0
-                    },
-                    "prompt_tokens_details": {
-                      "cached_tokens": 151
-                    }
-                  }
-                }
-              }
-            }
-          }
-        },
+        "summary": "mimo-v2.5-asr",
+        "responses": {},
         "requestBody": {
           "content": {
             "application/json": {
@@ -223,41 +33,53 @@
                           "type": "string"
                         },
                         "content": {
-                          "type": "string"
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "type": {
+                                "type": "string"
+                              },
+                              "input_audio": {
+                                "type": "object",
+                                "properties": {
+                                  "data": {
+                                    "type": "string"
+                                  },
+                                  "format": {
+                                    "type": "string"
+                                  }
+                                }
+                              }
+                            }
+                          }
                         }
-                      }
-                    }
-                  },
-                  "audio": {
-                    "type": "object",
-                    "properties": {
-                      "format": {
-                        "type": "string"
-                      },
-                      "voice": {
-                        "type": "string"
                       }
                     }
                   }
                 }
               },
               "example": {
-                "model": "mimo-v2.5-tts",
+                "model": "mimo-v2.5-asr",
                 "messages": [
                   {
-                    "role": "assistant",
-                    "content": "Generative AI turns a simple prompt into text, images, speech, music and video."
+                    "role": "user",
+                    "content": [
+                      {
+                        "type": "input_audio",
+                        "input_audio": {
+                          "data": "data:audio/mp3;base64,<BASE64_AUDIO>",
+                          "format": "mp3"
+                        }
+                      }
+                    ]
                   }
-                ],
-                "audio": {
-                  "format": "mp3",
-                  "voice": "mimo_default"
-                }
+                ]
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "mimoV25Tts",
+        "x-fern-sdk-method-name": "mimoV25Asr",
         "x-fern-sdk-group-name": [
           "Audio"
         ]

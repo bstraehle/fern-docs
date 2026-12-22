@@ -25,7 +25,7 @@
   "paths": {
     "/model/{model_identifier}/invoke": {
       "post": {
-        "summary": "cohere.embed-english-v3",
+        "summary": "anthropic.claude-sonnet-5-5",
         "responses": {},
         "requestBody": {
           "content": {
@@ -33,29 +33,60 @@
               "schema": {
                 "type": "object",
                 "properties": {
-                  "texts": {
+                  "anthropic_version": {
+                    "type": "string"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  },
+                  "messages": {
                     "type": "array",
                     "items": {
-                      "type": "string"
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "type": {
+                                "type": "string"
+                              },
+                              "text": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
                     }
-                  },
-                  "input_type": {
-                    "type": "string"
                   }
                 }
               },
               "example": {
-                "texts": [
-                  "Retrieval-augmented generation grounds a model's answer in your own documents."
-                ],
-                "input_type": "search_document"
+                "anthropic_version": "bedrock-2023-05-31",
+                "max_tokens": 4096,
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                      }
+                    ]
+                  }
+                ]
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "cohereEmbedEnglishV3",
+        "x-fern-sdk-method-name": "anthropicClaudeSonnet55",
         "x-fern-sdk-group-name": [
-          "Cohere"
+          "Anthropic"
         ]
       }
     }

@@ -22,7 +22,7 @@
   "paths": {
     "/interactions": {
       "post": {
-        "summary": "gemini-omni-1.2-flash",
+        "summary": "gemini-omni-1.1-flash",
         "parameters": [
           {
             "name": "key",
@@ -49,13 +49,13 @@
                 }
               },
               "example": {
-                "model": "gemini-omni-1.2-flash",
+                "model": "gemini-omni-1.1-flash",
                 "input": "A small robot walks through a field of wildflowers at sunrise, cinematic slow camera pan."
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "geminiOmni12Flash",
+        "x-fern-sdk-method-name": "geminiOmni11Flash",
         "x-fern-sdk-group-name": [
           "Gemini API",
           "Interactions API"

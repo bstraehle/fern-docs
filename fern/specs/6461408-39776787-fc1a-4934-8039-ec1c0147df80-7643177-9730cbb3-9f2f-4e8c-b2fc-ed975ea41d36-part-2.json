@@ -147,6 +147,45 @@
           "Speech-to-Text"
         ]
       }
+    },
+    "/audio/speech": {
+      "post": {
+        "summary": "canopylabs/orpheus-v1-english",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "voice": {
+                    "type": "string"
+                  },
+                  "response_format": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "model": "canopylabs/orpheus-v1-english",
+                "input": "Generative AI turns a simple prompt into text, images, speech, music and video.",
+                "voice": "autumn",
+                "response_format": "wav"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "canopylabsOrpheusV1English",
+        "x-fern-sdk-group-name": [
+          "Text-to-Speech"
+        ]
+      }
     }
   }
 }

@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "thinkingmachines/inkling-2-small",
+        "summary": "stepfun/step-5-preview",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "thinkingmachines/inkling-2-small",
+                "model": "stepfun/step-5-preview",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "thinkingmachinesInkling2Small",
+        "x-fern-sdk-method-name": "stepfunStep5Preview",
         "x-fern-sdk-group-name": [
-          "Thinking Machines"
+          "StepFun"
         ]
       }
     }

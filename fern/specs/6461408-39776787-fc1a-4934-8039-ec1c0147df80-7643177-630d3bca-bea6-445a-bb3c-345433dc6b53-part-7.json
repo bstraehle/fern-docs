@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "MiniMaxAI/MiniMax-M3.1-Flash",
+        "summary": "meta-models/Muse-Spark-Open-816B-A42B",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "MiniMaxAI/MiniMax-M3.1-Flash",
+                "model": "meta-models/Muse-Spark-Open-816B-A42B",
                 "messages": [
                   {
                     "role": "system",
@@ -63,7 +63,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "miniMaxAIMiniMaxM31Flash",
+        "x-fern-sdk-method-name": "metaModelsMuseSparkOpen816BA42B",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

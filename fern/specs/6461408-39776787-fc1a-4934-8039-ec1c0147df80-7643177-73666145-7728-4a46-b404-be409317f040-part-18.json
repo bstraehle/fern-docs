@@ -51,7 +51,7 @@
     },
     "/chat/completions": {
       "post": {
-        "summary": "openai/gpt-4o-mini",
+        "summary": "google/gemma-2-27b-it",
         "responses": {},
         "requestBody": {
           "content": {
@@ -82,7 +82,7 @@
                 }
               },
               "example": {
-                "model": "openai/gpt-4o-mini",
+                "model": "google/gemma-2-27b-it",
                 "messages": [
                   {
                     "role": "user",
@@ -94,9 +94,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "openaiGpt4oMini",
+        "x-fern-sdk-method-name": "googleGemma227bIt",
         "x-fern-sdk-group-name": [
-          "GPT"
+          "Gemini"
         ]
       }
     }

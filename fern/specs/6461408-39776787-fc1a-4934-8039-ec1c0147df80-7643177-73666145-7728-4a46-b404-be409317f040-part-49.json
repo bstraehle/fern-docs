@@ -16,8 +16,308 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "qwen/qwen-2.5-coder-32b-instruct",
-        "responses": {},
+        "summary": "qwen/qwen4-max",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 13:17:59 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Transfer-Encoding": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chunked"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Server-Timing": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cfEdge;dur=3,cfOrigin;dur=0,cfWorker;dur=3002"
+              },
+              "Access-Control-Allow-Origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "X-Generation-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "gen-1797340676-ecootBYZqKtnpZk29WQd"
+              },
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "WWW-Authenticate,PAYMENT-REQUIRED,Payment-Receipt,PAYMENT-RESPONSE,Location,X-Generation-Id,X-Audio-Media-Type,x-openrouter-error-origin,x-openrouter-error-tool,X-Provider-Name,request-id,x-openrouter-subscription-passthrough,anthropic-ratelimit-unified-status,Retry-After,cf-ray,Accept-Ranges,Content-Range"
+              },
+              "x-openrouter-release": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "api;b1c1b15b-2a3a-42c5-86ba-80ff43c90c5b"
+              },
+              "Permissions-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "payment=(self \"https://checkout.stripe.com\" \"https://connect-js.stripe.com\" \"https://js.stripe.com\" \"https://*.js.stripe.com\" \"https://hooks.stripe.com\")"
+              },
+              "Referrer-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-referrer, strict-origin-when-cross-origin"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=63072000; includeSubDomains"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "CF-RAY": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a6a5bb398bf670b9-PDX"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "provider": {
+                      "type": "string"
+                    },
+                    "system_fingerprint": {},
+                    "service_tier": {},
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "logprobs": {},
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "native_finish_reason": {
+                            "type": "string"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "refusal": {},
+                              "reasoning": {
+                                "type": "string"
+                              },
+                              "reasoning_details": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "type": {
+                                      "type": "string"
+                                    },
+                                    "text": {
+                                      "type": "string"
+                                    },
+                                    "format": {
+                                      "type": "string"
+                                    },
+                                    "index": {
+                                      "type": "integer"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "cost": {
+                          "type": "number"
+                        },
+                        "is_byok": {
+                          "type": "boolean"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            },
+                            "video_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "cost_details": {
+                          "type": "object",
+                          "properties": {
+                            "upstream_inference_cost": {
+                              "type": "number"
+                            },
+                            "upstream_inference_prompt_cost": {
+                              "type": "number"
+                            },
+                            "upstream_inference_completions_cost": {
+                              "type": "number"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            },
+                            "image_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "gen-1797340676-ecootBYZqKtnpZk29WQd",
+                  "object": "chat.completion",
+                  "created": 1797340676,
+                  "model": "qwen/qwen4-max",
+                  "provider": "Alibaba",
+                  "system_fingerprint": null,
+                  "service_tier": null,
+                  "choices": [
+                    {
+                      "index": 0,
+                      "logprobs": null,
+                      "finish_reason": "stop",
+                      "native_finish_reason": "stop",
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model is a neural network trained to predict text, and in its standard form it answers a prompt in a single pass, generating tokens straight through. A reasoning model is itself a large language model, but one further trained—typically with reinforcement learning—to produce extended internal chains of thought before answering, trading extra time and cost at inference for better accuracy on math, coding, and multi-step logic problems.",
+                        "refusal": null,
+                        "reasoning": "The user asks for a two-sentence explanation of the difference between an LLM and a reasoning model. Keep it concise, accurate. Note that reasoning models are themselves LLMs — a subtype trained to produce extended chains of thought before answering, typically via RL on verifiable rewards, trading latency/cost for accuracy on math, code, logic. Two sentences.\n\nLet me craft:\n\n\"A large language model is any neural network trained to predict text, which typically answers a prompt in one pass by generating tokens directly. A reasoning model is a large language model additionally trained (usually with reinforcement learning) to generate extended internal chains of thought before answering, spending more compute at inference time to improve accuracy on math, coding, and multi-step logic problems at the cost of speed and price.\"\n\nThat's two sentences, good.",
+                        "reasoning_details": [
+                          {
+                            "type": "reasoning.text",
+                            "text": "The user asks for a two-sentence explanation of the difference between an LLM and a reasoning model. Keep it concise, accurate. Note that reasoning models are themselves LLMs — a subtype trained to produce extended chains of thought before answering, typically via RL on verifiable rewards, trading latency/cost for accuracy on math, code, logic. Two sentences.\n\nLet me craft:\n\n\"A large language model is any neural network trained to predict text, which typically answers a prompt in one pass by generating tokens directly. A reasoning model is a large language model additionally trained (usually with reinforcement learning) to generate extended internal chains of thought before answering, spending more compute at inference time to improve accuracy on math, coding, and multi-step logic problems at the cost of speed and price.\"\n\nThat's two sentences, good.",
+                            "format": "unknown",
+                            "index": 0
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 40,
+                    "completion_tokens": 250,
+                    "total_tokens": 290,
+                    "cost": 0.00112575,
+                    "is_byok": false,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "audio_tokens": 0,
+                      "video_tokens": 0
+                    },
+                    "cost_details": {
+                      "upstream_inference_cost": 0.00112575,
+                      "upstream_inference_prompt_cost": 5.7e-05,
+                      "upstream_inference_completions_cost": 0.00106875
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 166,
+                      "image_tokens": 0,
+                      "audio_tokens": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -47,15 +347,11 @@
                 }
               },
               "example": {
-                "model": "qwen/qwen-2.5-coder-32b-instruct",
+                "model": "qwen/qwen4-max",
                 "messages": [
                   {
-                    "role": "system",
-                    "content": "You are a Python programming expert."
-                  },
-                  {
                     "role": "user",
-                    "content": "Write a Python function that streams a chat completion from an OpenAI-compatible API and prints each token as it arrives."
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
                 "max_tokens": 4096
@@ -63,7 +359,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "qwenQwen25Coder32bInstruct",
+        "x-fern-sdk-method-name": "qwenQwen4Max",
         "x-fern-sdk-group-name": [
           "Qwen"
         ]

@@ -68,6 +68,47 @@
           "Chat"
         ]
       }
+    },
+    "/embeddings": {
+      "post": {
+        "summary": "nvidia/nemotron-3.5-embed-8b",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "input_type": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "model": "nvidia/nemotron-3.5-embed-8b",
+                "input": [
+                  "Retrieval-augmented generation grounds a model's answer in your own documents.",
+                  "A diffusion model generates an image by gradually removing noise."
+                ],
+                "input_type": "passage"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "nvidiaNemotron35Embed8b",
+        "x-fern-sdk-group-name": [
+          "Embeddings"
+        ]
+      }
     }
   }
 }

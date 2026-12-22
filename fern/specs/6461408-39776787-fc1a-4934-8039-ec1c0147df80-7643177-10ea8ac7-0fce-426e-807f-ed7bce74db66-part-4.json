@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "muse-spark-1.2",
+        "summary": "muse-spark-1.1",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "muse-spark-1.2",
+                "model": "muse-spark-1.1",
                 "messages": [
                   {
                     "role": "user",
@@ -56,7 +56,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "museSpark12",
+        "x-fern-sdk-method-name": "museSpark11",
         "x-fern-sdk-group-name": [
           "Chat"
         ]
@@ -64,7 +64,7 @@
     },
     "/messages": {
       "post": {
-        "summary": "muse-spark-1.2-contributor",
+        "summary": "muse-spark-1.2",
         "responses": {},
         "requestBody": {
           "content": {
@@ -95,7 +95,7 @@
                 }
               },
               "example": {
-                "model": "muse-spark-1.2-contributor",
+                "model": "muse-spark-1.2",
                 "max_tokens": 4096,
                 "messages": [
                   {
@@ -107,7 +107,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "museSpark12Contributor",
+        "x-fern-sdk-method-name": "museSpark12",
         "x-fern-sdk-group-name": [
           "Messages"
         ]
@@ -115,7 +115,7 @@
     },
     "/responses": {
       "post": {
-        "summary": "muse-spark-1.1 - guardrail false positive",
+        "summary": "muse-image-2.0",
         "responses": {},
         "requestBody": {
           "content": {
@@ -128,44 +128,17 @@
                   },
                   "input": {
                     "type": "string"
-                  },
-                  "stream": {
-                    "type": "boolean"
-                  },
-                  "temperature": {
-                    "type": "integer"
-                  },
-                  "max_output_tokens": {
-                    "type": "integer"
-                  },
-                  "top_p": {
-                    "type": "integer"
-                  },
-                  "reasoning": {
-                    "type": "object",
-                    "properties": {
-                      "effort": {
-                        "type": "string"
-                      }
-                    }
                   }
                 }
               },
               "example": {
-                "model": "muse-spark-1.1",
-                "input": "I need to go to the carwash. The carwash is 100 meters from my home. Should I walk or drive?",
-                "stream": false,
-                "temperature": 0,
-                "max_output_tokens": 512,
-                "top_p": 1,
-                "reasoning": {
-                  "effort": "low"
-                }
+                "model": "muse-image-2.0",
+                "input": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text."
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "museSpark11GuardrailFalsePositive",
+        "x-fern-sdk-method-name": "museImage20",
         "x-fern-sdk-group-name": [
           "Responses"
         ]

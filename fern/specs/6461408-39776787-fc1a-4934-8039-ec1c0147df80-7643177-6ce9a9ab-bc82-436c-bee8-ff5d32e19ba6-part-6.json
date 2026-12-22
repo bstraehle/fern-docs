@@ -22,7 +22,7 @@
   "paths": {
     "/interactions": {
       "post": {
-        "summary": "gemini-3.1-flash-lite-image",
+        "summary": "gemini-omni-1.2-flash",
         "parameters": [
           {
             "name": "key",
@@ -45,60 +45,20 @@
                   },
                   "input": {
                     "type": "string"
-                  },
-                  "generation_config": {
-                    "type": "object",
-                    "properties": {
-                      "temperature": {
-                        "type": "integer"
-                      },
-                      "max_output_tokens": {
-                        "type": "integer"
-                      },
-                      "top_p": {
-                        "type": "number"
-                      },
-                      "image_config": {
-                        "type": "object",
-                        "properties": {
-                          "image_size": {
-                            "type": "string"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "response_modalities": {
-                    "type": "array",
-                    "items": {
-                      "type": "string"
-                    }
                   }
                 }
               },
               "example": {
-                "model": "models/gemini-3.1-flash-lite-image",
-                "input": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text.",
-                "generation_config": {
-                  "temperature": 1,
-                  "max_output_tokens": 65536,
-                  "top_p": 0.95,
-                  "image_config": {
-                    "image_size": "1K"
-                  }
-                },
-                "response_modalities": [
-                  "image",
-                  "text"
-                ]
+                "model": "gemini-omni-1.2-flash",
+                "input": "A small robot walks through a field of wildflowers at sunrise, cinematic slow camera pan."
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "gemini31FlashLiteImage",
+        "x-fern-sdk-method-name": "geminiOmni12Flash",
         "x-fern-sdk-group-name": [
           "Gemini API",
-          "gemini-3.1"
+          "Interactions API"
         ]
       }
     }

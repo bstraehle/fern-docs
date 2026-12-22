@@ -25,7 +25,7 @@
   "paths": {
     "/model/{model_identifier}/invoke": {
       "post": {
-        "summary": "openai.gpt-oss-20b-1:0",
+        "summary": "mistral.mistral-large-2407-v1:0",
         "responses": {},
         "requestBody": {
           "content": {
@@ -33,56 +33,20 @@
               "schema": {
                 "type": "object",
                 "properties": {
-                  "max_tokens": {
-                    "type": "integer"
-                  },
-                  "messages": {
-                    "type": "array",
-                    "items": {
-                      "type": "object",
-                      "properties": {
-                        "role": {
-                          "type": "string"
-                        },
-                        "content": {
-                          "type": "array",
-                          "items": {
-                            "type": "object",
-                            "properties": {
-                              "type": {
-                                "type": "string"
-                              },
-                              "text": {
-                                "type": "string"
-                              }
-                            }
-                          }
-                        }
-                      }
-                    }
+                  "prompt": {
+                    "type": "string"
                   }
                 }
               },
               "example": {
-                "max_tokens": 4096,
-                "messages": [
-                  {
-                    "role": "user",
-                    "content": [
-                      {
-                        "type": "text",
-                        "text": "In two sentences, what is the difference between a large language model and a reasoning model?"
-                      }
-                    ]
-                  }
-                ]
+                "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?"
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "openaiGptOss20b10",
+        "x-fern-sdk-method-name": "mistralMistralLarge2407V10",
         "x-fern-sdk-group-name": [
-          "OpenAI"
+          "Mistral AI"
         ]
       }
     }

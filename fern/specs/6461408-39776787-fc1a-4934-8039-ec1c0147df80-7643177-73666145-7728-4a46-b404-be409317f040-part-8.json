@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "deepseek/deepseek-chat",
+        "summary": "anthropic/claude-sonnet-5.5",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "deepseek/deepseek-chat",
+                "model": "anthropic/claude-sonnet-5.5",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "deepseekDeepseekChat",
+        "x-fern-sdk-method-name": "anthropicClaudeSonnet55",
         "x-fern-sdk-group-name": [
-          "DeepSeek"
+          "Claude"
         ]
       }
     },

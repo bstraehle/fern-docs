@@ -25,7 +25,7 @@
   "paths": {
     "/model/{model_identifier}/invoke": {
       "post": {
-        "summary": "meta.llama3-70b-instruct-v1:0",
+        "summary": "meta.llama3-3-70b-instruct-v1:0",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "metaLlama370bInstructV10",
+        "x-fern-sdk-method-name": "metaLlama3370bInstructV10",
         "x-fern-sdk-group-name": [
           "Meta"
         ]

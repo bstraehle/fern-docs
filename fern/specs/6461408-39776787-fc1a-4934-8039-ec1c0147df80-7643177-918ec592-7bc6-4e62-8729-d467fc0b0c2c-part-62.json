@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "Phind/Phind-CodeLlama-34B-v2",
+        "summary": "openai/gpt-oss-120b",
         "responses": {},
         "requestBody": {
           "content": {
@@ -52,22 +52,18 @@
               "example": {
                 "messages": [
                   {
-                    "role": "system",
-                    "content": "You are a Python programming expert."
-                  },
-                  {
                     "role": "user",
-                    "content": "Write a Python function that streams a chat completion from an OpenAI-compatible API and prints each token as it arrives."
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "Phind/Phind-CodeLlama-34B-v2",
+                "model": "openai/gpt-oss-120b",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "phindPhindCodeLlama34BV2",
+        "x-fern-sdk-method-name": "openaiGptOss120b",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

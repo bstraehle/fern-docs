@@ -157,8 +157,352 @@
     },
     "/openai/v1/responses": {
       "post": {
-        "summary": "xai.grok-4.3",
-        "responses": {},
+        "summary": "xai.grok-4.6",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:26:51 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 9004
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "x-amzn-requestid": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "req_svriikhsd4juwtoi5bzn6aa2l4y2ym5yfzni3iqwbnl6stdzm2ma"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "req_svriikhsd4juwtoi5bzn6aa2l4y2ym5yfzni3iqwbnl6stdzm2ma"
+              },
+              "vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "origin, access-control-request-method, access-control-request-headers"
+              },
+              "access-control-allow-origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "x-amzn-requestid,x-request-id,date,x-amzn-usage-reservation-quota,x-amzn-usage-reservation-remaining-quota,x-amzn-usage-reservation-spillover,x-amzn-gateway-arn,x-amzn-gateway-limit-name,x-amzn-gateway-limit-unit,x-amzn-gateway-limit,x-amzn-gateway-limit-remaining,x-amzn-gateway-limit-used-percent,x-amzn-gateway-limit-refill,x-amzn-gateway-limit-reset-at,retry-after,x-codex-primary-used-percent,x-codex-primary-window-minutes,x-codex-primary-reset-at,anthropic-ratelimit-unified-status,anthropic-ratelimit-unified-reset,anthropic-ratelimit-unified-representative-claim,anthropic-ratelimit-unified-overage-status,anthropic-ratelimit-unified-overage-reset,anthropic-ratelimit-unified-overage-utilization,anthropic-ratelimit-unified-overage-surpassed-threshold,x-amzn-gateway-retries,x-amzn-gateway-retries-effective,x-amzn-gateway-retry-reason,retry-after-ms,x-should-retry,x-amzn-gateway-circuit,x-amzn-gateway-provider,x-amzn-gateway-refusal"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "background": {
+                      "type": "boolean"
+                    },
+                    "billing": {
+                      "type": "object",
+                      "properties": {
+                        "payer": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "completed_at": {
+                      "type": "integer"
+                    },
+                    "created_at": {
+                      "type": "integer"
+                    },
+                    "error": {},
+                    "frequency_penalty": {
+                      "type": "number"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "incomplete_details": {},
+                    "instructions": {},
+                    "max_output_tokens": {
+                      "type": "integer"
+                    },
+                    "max_tool_calls": {},
+                    "metadata": {
+                      "type": "object",
+                      "properties": {}
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "output": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "content": {
+                            "type": "array",
+                            "items": {}
+                          },
+                          "encrypted_content": {
+                            "type": "string"
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "summary": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "text": {
+                                  "type": "string"
+                                },
+                                "type": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "type": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "parallel_tool_calls": {
+                      "type": "boolean"
+                    },
+                    "presence_penalty": {
+                      "type": "number"
+                    },
+                    "previous_response_id": {},
+                    "prompt_cache_key": {},
+                    "prompt_cache_retention": {
+                      "type": "string"
+                    },
+                    "reasoning": {
+                      "type": "object",
+                      "properties": {
+                        "summary": {
+                          "type": "string"
+                        },
+                        "effort": {
+                          "type": "string"
+                        },
+                        "context": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "safety_identifier": {},
+                    "service_tier": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "store": {
+                      "type": "boolean"
+                    },
+                    "temperature": {
+                      "type": "number"
+                    },
+                    "text": {
+                      "type": "object",
+                      "properties": {
+                        "format": {
+                          "type": "object",
+                          "properties": {
+                            "type": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "verbosity": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "tool_choice": {
+                      "type": "string"
+                    },
+                    "tools": {
+                      "type": "array",
+                      "items": {}
+                    },
+                    "top_logprobs": {
+                      "type": "integer"
+                    },
+                    "top_p": {
+                      "type": "number"
+                    },
+                    "truncation": {
+                      "type": "string"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "input_tokens": {
+                          "type": "integer"
+                        },
+                        "input_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cache_write_tokens": {
+                              "type": "integer"
+                            },
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "output_tokens": {
+                          "type": "integer"
+                        },
+                        "output_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        }
+                      }
+                    },
+                    "user": {},
+                    "moderation": {}
+                  }
+                },
+                "example": {
+                  "background": false,
+                  "billing": {
+                    "payer": "developer"
+                  },
+                  "completed_at": 1797366411,
+                  "created_at": 1797366401,
+                  "error": null,
+                  "frequency_penalty": 0.0,
+                  "id": "resp_hv2gtp3635p5gsflvkjke4qybep56q2bfwili3dyhz2zlsvsw5kq",
+                  "incomplete_details": null,
+                  "instructions": null,
+                  "max_output_tokens": 4096,
+                  "max_tool_calls": null,
+                  "metadata": {},
+                  "model": "xai.grok-4.6",
+                  "object": "response",
+                  "output": [
+                    {
+                      "content": [],
+                      "encrypted_content": "rsn_eyJhbGciOiJFUzI1NiIsInR5cCI6ImFyY2grandzIiwicHJvZmlsZSI6ImFyY2gtMSIsImlzcyI6ImF3cyIsImtpZCI6IkkwNXhkWThpQnZxSEh1VF9ydm1obVo1N0E2YWZ4elRvWlhfWkpHQWhqQWciLCJjZXJ0aWZpY2F0ZSI6ImV5SmhiR2NpT2lKRlV6STFO... (6,645 characters)",
+                      "id": "rs_2df396905a9052d3b4ed3dd41ed08172",
+                      "summary": [
+                        {
+                          "text": "I need to explain the difference between a large language model and a reasoning model in two sentences.",
+                          "type": "summary_text"
+                        },
+                        {
+                          "text": "An LLM is trained on massive text to predict the next word and generate responses. A reasoning model is designed specifically for logical inference and step-by-step problem solving.",
+                          "type": "summary_text"
+                        },
+                        {
+                          "text": "LLMs generate text by pattern matching and can only simulate reasoning without prompting. Reasoning models use internal monologue and verification to perform true multi-step logic.",
+                          "type": "summary_text"
+                        }
+                      ],
+                      "type": "reasoning"
+                    },
+                    {
+                      "content": [
+                        {
+                          "annotations": [],
+                          "logprobs": [],
+                          "text": "A large language model is a neural network trained via next-token prediction on massive text corpora, enabling fluent generation and pattern-based responses across language tasks. A reasoning model, by contrast, is typically an LLM further optimized (often via reinforcement learning) to perform explicit multi-step inference, verification, and search, allowing it to solve complex problems more reliably than standard next-token prediction alone.",
+                          "type": "output_text"
+                        }
+                      ],
+                      "id": "msg_9338ca5448015e65a1e02d96543096f8",
+                      "phase": "final_answer",
+                      "role": "assistant",
+                      "status": "completed",
+                      "type": "message"
+                    }
+                  ],
+                  "parallel_tool_calls": true,
+                  "presence_penalty": 0.0,
+                  "previous_response_id": null,
+                  "prompt_cache_key": null,
+                  "prompt_cache_retention": "in_memory",
+                  "reasoning": {
+                    "summary": "detailed",
+                    "effort": "high",
+                    "context": "all_turns"
+                  },
+                  "safety_identifier": null,
+                  "service_tier": "default",
+                  "status": "completed",
+                  "store": true,
+                  "temperature": 0.7,
+                  "text": {
+                    "format": {
+                      "type": "text"
+                    },
+                    "verbosity": "medium"
+                  },
+                  "tool_choice": "auto",
+                  "tools": [],
+                  "top_logprobs": 0,
+                  "top_p": 0.95,
+                  "truncation": "disabled",
+                  "usage": {
+                    "input_tokens": 49,
+                    "input_tokens_details": {
+                      "cache_write_tokens": 0,
+                      "cached_tokens": 0
+                    },
+                    "output_tokens": 717,
+                    "output_tokens_details": {
+                      "reasoning_tokens": 631
+                    },
+                    "total_tokens": 766
+                  },
+                  "user": null,
+                  "moderation": null
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -177,14 +521,14 @@
                 }
               },
               "example": {
-                "model": "xai.grok-4.3",
+                "model": "xai.grok-4.6",
                 "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
                 "max_output_tokens": 4096
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "xaiGrok43",
+        "x-fern-sdk-method-name": "xaiGrok46",
         "x-fern-sdk-group-name": [
           "xAI"
         ]

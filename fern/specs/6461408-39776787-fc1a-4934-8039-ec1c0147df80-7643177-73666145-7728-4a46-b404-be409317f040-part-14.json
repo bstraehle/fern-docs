@@ -51,7 +51,7 @@
     },
     "/chat/completions": {
       "post": {
-        "summary": "google/gemini-4-carbon",
+        "summary": "google/gemini-3.8-flash",
         "responses": {},
         "requestBody": {
           "content": {
@@ -82,7 +82,7 @@
                 }
               },
               "example": {
-                "model": "google/gemini-4-carbon",
+                "model": "google/gemini-3.8-flash",
                 "messages": [
                   {
                     "role": "user",
@@ -94,7 +94,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "googleGemini4Carbon",
+        "x-fern-sdk-method-name": "googleGemini38Flash",
         "x-fern-sdk-group-name": [
           "Gemini"
         ]

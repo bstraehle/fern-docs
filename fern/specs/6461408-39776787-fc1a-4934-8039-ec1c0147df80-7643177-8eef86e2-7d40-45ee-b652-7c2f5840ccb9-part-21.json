@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "mimo-v2.6-pro",
+        "summary": "kimi-k2.7-code-highspeed",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,19 +44,19 @@
                 }
               },
               "example": {
-                "model": "mimo-v2.6-pro",
+                "model": "kimi-k2.7-code-highspeed",
                 "max_tokens": 4096,
                 "messages": [
                   {
                     "role": "user",
-                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                    "content": "Write a Python function that streams a chat completion from an OpenAI-compatible API and prints each token as it arrives."
                   }
                 ]
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "mimoV26Pro",
+        "x-fern-sdk-method-name": "kimiK27CodeHighspeed",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

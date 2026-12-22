@@ -125,210 +125,8 @@
     },
     "/audio/transcriptions": {
       "post": {
-        "summary": "voxtral-small-transcribe-3",
-        "responses": {
-          "200": {
-            "description": "OK",
-            "headers": {
-              "date": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Tue, 15 Dec 2026 20:46:22 GMT"
-              },
-              "content-type": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "application/json"
-              },
-              "content-length": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 5252
-              },
-              "mistral-correlation-id": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "01a27b74-bab9-7985-943b-974d360c02f6"
-              },
-              "x-kong-request-id": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "01a27b74-bab9-7985-943b-974d360c02f6"
-              },
-              "x-max-retry-attempts-reached": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "false"
-              },
-              "x-ratelimit-limit-audio-seconds-minute": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 7200
-              },
-              "x-ratelimit-remaining-audio-seconds-minute": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 6638
-              },
-              "x-ratelimit-audio-seconds-query-cost": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 281
-              },
-              "x-ratelimit-limit-req-minute": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 360
-              },
-              "x-ratelimit-remaining-req-minute": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 359
-              },
-              "x-envoy-upstream-service-time": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 5453
-              },
-              "server": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "cloudflare"
-              },
-              "access-control-allow-origin": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "*"
-              },
-              "x-kong-upstream-latency": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 5455
-              },
-              "x-kong-proxy-latency": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 21
-              },
-              "cf-cache-status": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "DYNAMIC"
-              },
-              "strict-transport-security": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "max-age=15552000; includeSubDomains; preload"
-              },
-              "x-content-type-options": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "nosniff"
-              },
-              "cf-ray": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "a6a84bfd6f36e57c-LAX"
-              },
-              "alt-svc": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "h3=\":443\"; ma=86400"
-              }
-            },
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object",
-                  "properties": {
-                    "model": {
-                      "type": "string"
-                    },
-                    "text": {
-                      "type": "string"
-                    },
-                    "language": {},
-                    "segments": {
-                      "type": "array",
-                      "items": {}
-                    },
-                    "usage": {
-                      "type": "object",
-                      "properties": {
-                        "prompt_audio_seconds": {
-                          "type": "integer"
-                        },
-                        "prompt_tokens": {
-                          "type": "integer"
-                        },
-                        "total_tokens": {
-                          "type": "integer"
-                        },
-                        "completion_tokens": {
-                          "type": "integer"
-                        },
-                        "prompt_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "cached_tokens": {
-                              "type": "integer"
-                            },
-                            "audio_tokens": {
-                              "type": "integer"
-                            }
-                          }
-                        },
-                        "service_tier": {
-                          "type": "string"
-                        }
-                      }
-                    },
-                    "finish_reason": {}
-                  }
-                },
-                "example": {
-                  "model": "voxtral-small-transcribe-3",
-                  "text": "Smoke from hundreds of wildfires in Canada is triggering air quality alerts throughout the U.S. Skylines from Maine to Maryland to Minnesota are gray and smoggy. And in some places, the air quality wa... (4,963 characters)",
-                  "language": null,
-                  "segments": [],
-                  "usage": {
-                    "prompt_audio_seconds": 281,
-                    "prompt_tokens": 3,
-                    "total_tokens": 4806,
-                    "completion_tokens": 1053,
-                    "prompt_tokens_details": {
-                      "cached_tokens": 0,
-                      "audio_tokens": 3750
-                    },
-                    "service_tier": "standard"
-                  },
-                  "finish_reason": null
-                }
-              }
-            }
-          }
-        },
+        "summary": "voxtral-mini-transcribe-3-1",
+        "responses": {},
         "requestBody": {
           "content": {
             "multipart/form-data": {
@@ -337,7 +135,7 @@
                 "properties": {
                   "model": {
                     "type": "string",
-                    "example": "voxtral-small-transcribe-3"
+                    "example": "voxtral-mini-transcribe-3-1"
                   },
                   "file_url": {
                     "type": "string",
@@ -346,13 +144,52 @@
                 }
               },
               "example": {
-                "model": "voxtral-small-transcribe-3",
+                "model": "voxtral-mini-transcribe-3-1",
                 "file_url": "https://raw.githubusercontent.com/AssemblyAI-Community/audio-examples/main/20230607_me_canadian_wildfires.mp3"
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "voxtralSmallTranscribe3",
+        "x-fern-sdk-method-name": "voxtralMiniTranscribe31",
+        "x-fern-sdk-group-name": [
+          "Audio"
+        ]
+      }
+    },
+    "/audio/speech": {
+      "post": {
+        "summary": "voxtral-mini-tts-3-1",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "response_format": {
+                    "type": "string"
+                  },
+                  "voice_id": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "model": "voxtral-mini-tts-3-1",
+                "input": "Generative AI turns a simple prompt into text, images, speech, music and video.",
+                "response_format": "mp3",
+                "voice_id": "en_paul_neutral"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "voxtralMiniTts31",
         "x-fern-sdk-group-name": [
           "Audio"
         ]

@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "thinkingmachines/Inkling-2-Mini",
+        "summary": "tencent/Hy4",
         "responses": {
           "200": {
             "description": "OK",
@@ -25,7 +25,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Tue, 15 Dec 2026 20:01:11 GMT"
+                "example": "Mon, 21 Dec 2026 23:31:53 GMT"
               },
               "Content-Type": {
                 "schema": {
@@ -37,7 +37,7 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 2605
+                "example": 1094
               },
               "Connection": {
                 "schema": {
@@ -73,7 +73,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "RQop2vvvz7V2QkqDSRpwTaqe"
+                "example": "RHChbkhQhNK0byetLZ0tSSMH"
               }
             },
             "content": {
@@ -113,9 +113,7 @@
                               "content": {
                                 "type": "string"
                               },
-                              "reasoning_content": {
-                                "type": "string"
-                              },
+                              "reasoning_content": {},
                               "name": {},
                               "tool_calls": {}
                             }
@@ -165,17 +163,17 @@
                 },
                 "example": {
                   "service_tier": "default",
-                  "id": "chatcmpl-RQop2vvvz7V2QkqDSRpwTaqe",
+                  "id": "chatcmpl-RHChbkhQhNK0byetLZ0tSSMH",
                   "object": "chat.completion",
-                  "created": 1797364871,
-                  "model": "thinkingmachines/Inkling-2-Mini",
+                  "created": 1797895913,
+                  "model": "tencent/Hy4",
                   "choices": [
                     {
                       "index": 0,
                       "message": {
                         "role": "assistant",
-                        "content": "A large language model is a broad class of systems trained on vast text to estimate language and generate plausible tokens, excelling at fluent, general-purpose text. A reasoning model is an LLM-style system explicitly optimized for multi-step inference—planning, decomposition, verification, and often explicit intermediate reasoning—so it aims to be right about complex problems rather than merely sound fluent.",
-                        "reasoning_content": "The user asks: \"In two sentences, what is the difference between a large language model and a reasoning model?\" Need answer in two sentences. Need ensure accuracy. Need formulate concise distinction.\n\nLet's reason content:\nLarge language model (LLM): a model trained on large text corpora to predict next tokens / generate human-like text; broadly a class of probabilistic language models, regardless of reasoning. Reasoning model: an LLM (or related) specifically optimized/trained/prompted to perform multi-step inference, planning, problem solving, and generating explicit intermediate reasoning (chain-of-thought), often with tool use/verification. Difference isn't mutually exclusive: reasoning models are typically large language models adapted/tuned for reasoning. Need exactly two sentences. Avoid saying LLM can't reason; say standard LLMs may produce reasoning text but are optimized for fluent prediction, while reasoning models are designed to improve compositional, multi-step inference and self-checking.\n\nNeed final with two sentences only. Ensure no bullet. Count sentences exactly two. Sentence 1: A large language model is a broad class of systems trained on vast text to estimate language and generate/predict plausible tokens, exceling at fluent, general-purpose text. Sentence 2: A reasoning model is an LLM-style system explicitly optimized for multi-step inference—planning, decomposition, verification, and often explicit intermediate reasoning—so it aims to be right about complex problems rather than merely sound fluent. That's two sentences. Good.\n\nNeed no extra. Ensure answer says difference. final only.",
+                        "content": "A large language model (LLM) is primarily trained to predict and generate fluent, contextually appropriate text by learning statistical patterns from vast corpora, while a reasoning model is explicitly optimized—often via specialized training like chain-of-thought or reinforcement learning—to perform multi-step logical deduction, planning, and problem-solving. In short, LLMs excel at *saying* what likely comes next, whereas reasoning models focus on *working out* what logically follows, even when that requires intermediate steps not directly present in the input.",
+                        "reasoning_content": null,
                         "name": null,
                         "tool_calls": null
                       },
@@ -184,16 +182,16 @@
                     }
                   ],
                   "usage": {
-                    "prompt_tokens": 33,
-                    "total_tokens": 455,
-                    "completion_tokens": 422,
-                    "estimated_cost": 0.000129075,
+                    "prompt_tokens": 42,
+                    "total_tokens": 147,
+                    "completion_tokens": 105,
+                    "estimated_cost": 0.000297633,
                     "prompt_tokens_details": {
                       "cached_tokens": 0,
                       "cache_write_tokens": null
                     },
                     "completion_tokens_details": {
-                      "reasoning_tokens": 337
+                      "reasoning_tokens": 0
                     }
                   }
                 }
@@ -239,14 +237,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "thinkingmachines/Inkling-2-Mini",
+                "model": "tencent/Hy4",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "thinkingmachinesInkling2Mini",
+        "x-fern-sdk-method-name": "tencentHy4",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

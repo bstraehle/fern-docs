@@ -50,6 +50,41 @@
         ]
       }
     },
+    "/openai/v1/responses": {
+      "post": {
+        "summary": "xai.grok-4.3",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "max_output_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "xai.grok-4.3",
+                "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                "max_output_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "xaiGrok43",
+        "x-fern-sdk-group-name": [
+          "xAI"
+        ]
+      }
+    },
     "/model/{model_identifier}/converse": {
       "post": {
         "summary": "zai.glm-5",

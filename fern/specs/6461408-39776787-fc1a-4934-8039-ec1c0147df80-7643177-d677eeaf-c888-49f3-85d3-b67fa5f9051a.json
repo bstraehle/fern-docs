@@ -319,6 +319,43 @@
         ]
       }
     },
+    "/embeddings": {
+      "post": {
+        "summary": "qwen3.7-text-embedding",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "example": {
+                "model": "qwen3.7-text-embedding",
+                "input": [
+                  "Retrieval-augmented generation grounds a model's answer in your own documents.",
+                  "A diffusion model generates an image by gradually removing noise."
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "qwen37TextEmbedding",
+        "x-fern-sdk-group-name": [
+          "Embeddings"
+        ]
+      }
+    },
     "/responses": {
       "post": {
         "summary": "qwen3.5-plus",

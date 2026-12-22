@@ -16,179 +16,8 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "qwen/qwen4-35b-a3b",
-        "responses": {
-          "200": {
-            "description": "OK",
-            "headers": {
-              "Date": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Tue, 15 Dec 2026 13:17:03 GMT"
-              },
-              "Content-Type": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "application/json"
-              },
-              "Transfer-Encoding": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "chunked"
-              },
-              "Connection": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "close"
-              },
-              "Access-Control-Expose-Headers": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "nvcf-reqid"
-              },
-              "Nvcf-Reqid": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "7162c60b-9ad4-45b2-9678-30ac5a21b8bf"
-              },
-              "Nvcf-Status": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "fulfilled"
-              },
-              "Vary": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Origin"
-              },
-              "X-Request-Id": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "829bc185-3558-4a63-90f9-daa3478a36b5"
-              }
-            },
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object",
-                  "properties": {
-                    "id": {
-                      "type": "string"
-                    },
-                    "choices": {
-                      "type": "array",
-                      "items": {
-                        "type": "object",
-                        "properties": {
-                          "index": {
-                            "type": "integer"
-                          },
-                          "message": {
-                            "type": "object",
-                            "properties": {
-                              "content": {
-                                "type": "string"
-                              },
-                              "refusal": {},
-                              "role": {
-                                "type": "string"
-                              },
-                              "reasoning_content": {
-                                "type": "string"
-                              }
-                            }
-                          },
-                          "finish_reason": {
-                            "type": "string"
-                          },
-                          "logprobs": {}
-                        }
-                      }
-                    },
-                    "created": {
-                      "type": "integer"
-                    },
-                    "model": {
-                      "type": "string"
-                    },
-                    "object": {
-                      "type": "string"
-                    },
-                    "usage": {
-                      "type": "object",
-                      "properties": {
-                        "prompt_tokens": {
-                          "type": "integer"
-                        },
-                        "completion_tokens": {
-                          "type": "integer"
-                        },
-                        "total_tokens": {
-                          "type": "integer"
-                        },
-                        "prompt_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "cached_tokens": {
-                              "type": "integer"
-                            }
-                          }
-                        },
-                        "completion_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "reasoning_tokens": {
-                              "type": "integer"
-                            }
-                          }
-                        }
-                      }
-                    }
-                  }
-                },
-                "example": {
-                  "id": "chatcmpl-73fdc12f-4218-44c1-bf7b-4b979c90e55c",
-                  "choices": [
-                    {
-                      "index": 0,
-                      "message": {
-                        "content": "A large language model is the broad category of neural networks trained on vast text to predict likely sequences of words, producing answers almost immediately in a single forward pass. A reasoning model is a specialized type of large language model, typically fine-tuned with reinforcement learning, that generates an internal chain of thought—exploring, checking, and revising steps—before answering, using extra computation at inference time to boost accuracy on complex tasks like math, coding, and logic at the cost of speed.",
-                        "refusal": null,
-                        "role": "assistant",
-                        "reasoning_content": "The user asks for a two-sentence difference between a large language model and a reasoning model. Be concise, exactly two sentences.\n\nKey distinction: LLM is the broad class of models trained to predict text; reasoning models are a subclass fine-tuned (often with reinforcement learning) to spend extra compute at inference time — generating chain-of-thought, exploring steps, self-checking — before answering, trading speed for accuracy on complex tasks like math, coding, logic.\n\nTwo sentences."
-                      },
-                      "finish_reason": "stop",
-                      "logprobs": null
-                    }
-                  ],
-                  "created": 1797340623,
-                  "model": "qwen/qwen4-35b-a3b",
-                  "object": "chat.completion",
-                  "usage": {
-                    "prompt_tokens": 40,
-                    "completion_tokens": 199,
-                    "total_tokens": 239,
-                    "prompt_tokens_details": {
-                      "cached_tokens": 0
-                    },
-                    "completion_tokens_details": {
-                      "reasoning_tokens": 99
-                    }
-                  }
-                }
-              }
-            }
-          }
-        },
+        "summary": "openai/gpt-oss-20b",
+        "responses": {},
         "requestBody": {
           "content": {
             "application/json": {
@@ -221,7 +50,7 @@
                 }
               },
               "example": {
-                "model": "qwen/qwen4-35b-a3b",
+                "model": "openai/gpt-oss-20b",
                 "messages": [
                   {
                     "role": "user",
@@ -234,7 +63,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "qwenQwen435bA3b",
+        "x-fern-sdk-method-name": "openaiGptOss20b",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

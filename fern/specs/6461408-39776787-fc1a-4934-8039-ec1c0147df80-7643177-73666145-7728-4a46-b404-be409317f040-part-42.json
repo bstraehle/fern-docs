@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "amazon/nova-pro-v1",
+        "summary": "moonshotai/kimi-k3",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "amazon/nova-pro-v1",
+                "model": "moonshotai/kimi-k3",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "amazonNovaProV1",
+        "x-fern-sdk-method-name": "moonshotaiKimiK3",
         "x-fern-sdk-group-name": [
-          "Nova"
+          "Moonshot"
         ]
       }
     }

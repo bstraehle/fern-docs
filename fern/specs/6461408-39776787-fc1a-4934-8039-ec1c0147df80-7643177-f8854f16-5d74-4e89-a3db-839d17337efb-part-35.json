@@ -25,7 +25,7 @@
   "paths": {
     "/model/{model_identifier}/invoke": {
       "post": {
-        "summary": "mistral.mistral-large-2407-v1:0",
+        "summary": "mistral.mistral-7b-instruct-v0:2",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "mistralMistralLarge2407V10",
+        "x-fern-sdk-method-name": "mistralMistral7bInstructV02",
         "x-fern-sdk-group-name": [
           "Mistral AI"
         ]

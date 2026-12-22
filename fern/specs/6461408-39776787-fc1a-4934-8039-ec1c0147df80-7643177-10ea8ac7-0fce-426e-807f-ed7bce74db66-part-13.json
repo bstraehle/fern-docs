@@ -1,0 +1,50 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Meta Model API",
+    "version": "1.0.0",
+    "description": "### About\n\n\"Explore AI at Meta. Meet Muse, our new AI agent that takes tasks off your plate. Use Meta AI for questions and images, plus tools for developers.\"\n\nMeta builds its own Muse models and serves them through OpenAI-compatible Chat and Responses APIs and an Anthropic-compatible Messages API. On the workspace overview it is listed under **Model makers**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Meta AI Account: [https://dev.meta.ai/](https://dev.meta.ai/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `meta_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:meta_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://dev.meta.ai/docs/getting-started/overview](https://dev.meta.ai/docs/getting-started/overview/)\n    \n- Models: [https://dev.meta.ai/docs/getting-started/models](https://dev.meta.ai/docs/getting-started/models)"
+  },
+  "servers": [
+    {
+      "url": "https://api.meta.ai/v1"
+    }
+  ],
+  "paths": {
+    "/responses": {
+      "post": {
+        "summary": "muse-wonder-1.0",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "max_output_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "muse-wonder-1.0",
+                "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                "max_output_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "museWonder10",
+        "x-fern-sdk-group-name": [
+          "Responses"
+        ]
+      }
+    }
+  }
+}

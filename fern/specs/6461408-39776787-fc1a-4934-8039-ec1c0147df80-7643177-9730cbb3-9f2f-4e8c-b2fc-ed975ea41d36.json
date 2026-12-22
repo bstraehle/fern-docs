@@ -409,7 +409,7 @@
     },
     "/audio/speech": {
       "post": {
-        "summary": "canopylabs/orpheus-v1-english",
+        "summary": "canopylabs/orpheus-arabic-saudi",
         "responses": {},
         "requestBody": {
           "content": {
@@ -432,7 +432,7 @@
                 }
               },
               "example": {
-                "model": "canopylabs/orpheus-v1-english",
+                "model": "canopylabs/orpheus-arabic-saudi",
                 "input": "Generative AI turns a simple prompt into text, images, speech, music and video.",
                 "voice": "autumn",
                 "response_format": "wav"
@@ -440,7 +440,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "canopylabsOrpheusV1English",
+        "x-fern-sdk-method-name": "canopylabsOrpheusArabicSaudi",
         "x-fern-sdk-group-name": [
           "Text-to-Speech"
         ]

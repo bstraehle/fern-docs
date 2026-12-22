@@ -13,9 +13,305 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
+        "summary": "nvidia/Nemotron-3_5-Lightning",
         "description": "Create a text completion with the specified model from AI Studio using the chat format. You need to provide the list of messages, where each message is a dictionary with two keys: `role`, which is one of `system` / `user` / `assistant` , and `message` , which is a string - the content of the message.",
-        "responses": {},
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:01:44 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 7152
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Accept-Encoding"
+              },
+              "vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Origin"
+              },
+              "x-ratelimit-limit-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1000
+              },
+              "x-ratelimit-limit-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2000000
+              },
+              "x-ratelimit-remaining-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 999
+              },
+              "x-ratelimit-remaining-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1999465
+              },
+              "x-ratelimit-reset-requests": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1s"
+              },
+              "x-ratelimit-reset-tokens": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1s"
+              },
+              "x-ratelimit-dynamic-scale-requests": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1.00"
+              },
+              "x-ratelimit-dynamic-scale-tokens": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1.00"
+              },
+              "x-ratelimit-dynamic-period-remaining": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "900s"
+              },
+              "x-ratelimit-dynamic-period-usage-requests": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0%"
+              },
+              "x-ratelimit-dynamic-period-usage-tokens": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0%"
+              },
+              "x-inference-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chatcmpl-6d7892a3"
+              },
+              "access-control-allow-origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "access-control-allow-credentials": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "true"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "e39f54d28669e9ea37253298a6b58366"
+              },
+              "strict-transport-security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=31536000; includeSubDomains"
+              },
+              "x-trace-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "e42d730f538d8ace37e6d6772bf92639"
+              },
+              "x-served-by": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "api.tokenfactory.eu-north1.nebius.com"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "index": {
+                            "type": "integer"
+                          },
+                          "logprobs": {},
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "content": {
+                                "type": "string"
+                              },
+                              "refusal": {},
+                              "role": {
+                                "type": "string"
+                              },
+                              "annotations": {},
+                              "audio": {},
+                              "function_call": {},
+                              "tool_calls": {},
+                              "reasoning": {
+                                "type": "string"
+                              },
+                              "reasoning_content": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "stop_reason": {},
+                          "token_ids": {}
+                        }
+                      }
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "moderation": {},
+                    "service_tier": {},
+                    "system_fingerprint": {},
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "accepted_prediction_tokens": {},
+                            "audio_tokens": {},
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            },
+                            "rejected_prediction_tokens": {}
+                          }
+                        },
+                        "prompt_tokens_details": {},
+                        "prompt_cache_hit_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_cache_miss_tokens": {
+                          "type": "integer"
+                        }
+                      }
+                    },
+                    "prompt_logprobs": {},
+                    "prompt_token_ids": {},
+                    "kv_transfer_params": {},
+                    "ec_transfer_params": {}
+                  }
+                },
+                "example": {
+                  "id": "chatcmpl-6d7892a3",
+                  "choices": [
+                    {
+                      "finish_reason": "stop",
+                      "index": 0,
+                      "logprobs": null,
+                      "message": {
+                        "content": "A large language model is primarily trained to predict the next token in a sequence, excelling at fluent text generation and pattern recognition but often struggling with consistent multi-step reasoning. A reasoning model is specifically designed and trained to perform logical deduction, chain-of-thought processing, and step-by-step problem-solving, prioritizing correctness and structured thinking over raw fluency.",
+                        "refusal": null,
+                        "role": "assistant",
+                        "annotations": null,
+                        "audio": null,
+                        "function_call": null,
+                        "tool_calls": null,
+                        "reasoning": "Here's a thinking process:\n\n1.  **Analyze User Request:**\n   - User asks: \"In two sentences, what is the difference between a large language model and a reasoning model?\"\n   - Constraint: Exactly two sentences (or at most two, but typically exactly two)\n   - Topic: Difference between LLM and reasoning model\n\n2.  **Identify Key Concepts:**\n   - Large Language Model (LLM): Trained on vast text data, predicts next tokens, excels at pattern recognition, generation, but can hallucinate, lacks true logical reasoning or planning, often stateless w.r.t. internal reasoning chains unless prompted.\n   - Reasoning Model: Specifically designed/optimized for logical deduction, step-by-step chain-of-thought, problem-solving, often uses reinforcement learning from human feedback (RLHF) or process reward models, may have smaller parameter counts but focused architecture for reasoning, can perform tool use, verification, and structured logic.\n\n3.  **Distinguish Them Core Differences:**\n   - Scope/Objective: LLM = broad language understanding/generation; Reasoning model = targeted logical problem-solving\n   - Mechanism: LLM = next-token prediction next-token prediction; Reasoning model = explicit chain-of-thought, verification, often integrated with search or tool use, optimized for correctness over fluency\n   - Limitations: LLM can fail at multi-step logic without prompting; Reasoning model is built to handle multi-step logic reliably\n\n4.  **Draft - Attempt 1 (Mental):**\n   A large language model is primarily trained to predict the next token in a sequence, excelling at fluent text generation and pattern recognition but often struggling with coherent multi-step reasoning unless explicitly prompted. A reasoning model is specifically designed and trained to perform logical deduction, chain-of-thought processing, and step-by-step problem-solving, prioritizing correctness and structured thinking over raw fluency.\n\n   Check sentence count: 2 sentences. Good.\n   Check accuracy: Yes.\n   Check constraint: Exactly two sentences. Yes.\n\n5.  **Refine/Verify:**\n   - Does it clearly differentiate? Yes.\n   - Is it concise? Yes.\n   - Any jargon issues? \"Chain-of-thought processing\" is fine, it's standard.\n   - Could swap \"reasoning model\" definition for more precision: \"trained with process rewards/RL on logical tasks\" but not necessary.\n\n   Let's make it even cleaner:\n   \"A large language model is primarily trained to predict the next token in a sequence, excelling at fluent text generation and pattern recognition but often struggling with consistent multi-step reasoning. A reasoning model is specifically designed and trained to perform logical deduction, chain-of-thought processing, and step-by-step problem-solving, prioritizing correctness and structured thinking over raw fluency.\"\n\n   That's 2 sentences. Perfect.\n\n6.  **Final Output Generation:** (matches the refined draft)✅\n",
+                        "reasoning_content": "Here's a thinking process:\n\n1.  **Analyze User Request:**\n   - User asks: \"In two sentences, what is the difference between a large language model and a reasoning model?\"\n   - Constraint: Exactly two sentences (or at most two, but typically exactly two)\n   - Topic: Difference between LLM and reasoning model\n\n2.  **Identify Key Concepts:**\n   - Large Language Model (LLM): Trained on vast text data, predicts next tokens, excels at pattern recognition, generation, but can hallucinate, lacks true logical reasoning or planning, often stateless w.r.t. internal reasoning chains unless prompted.\n   - Reasoning Model: Specifically designed/optimized for logical deduction, step-by-step chain-of-thought, problem-solving, often uses reinforcement learning from human feedback (RLHF) or process reward models, may have smaller parameter counts but focused architecture for reasoning, can perform tool use, verification, and structured logic.\n\n3.  **Distinguish Them Core Differences:**\n   - Scope/Objective: LLM = broad language understanding/generation; Reasoning model = targeted logical problem-solving\n   - Mechanism: LLM = next-token prediction next-token prediction; Reasoning model = explicit chain-of-thought, verification, often integrated with search or tool use, optimized for correctness over fluency\n   - Limitations: LLM can fail at multi-step logic without prompting; Reasoning model is built to handle multi-step logic reliably\n\n4.  **Draft - Attempt 1 (Mental):**\n   A large language model is primarily trained to predict the next token in a sequence, excelling at fluent text generation and pattern recognition but often struggling with coherent multi-step reasoning unless explicitly prompted. A reasoning model is specifically designed and trained to perform logical deduction, chain-of-thought processing, and step-by-step problem-solving, prioritizing correctness and structured thinking over raw fluency.\n\n   Check sentence count: 2 sentences. Good.\n   Check accuracy: Yes.\n   Check constraint: Exactly two sentences. Yes.\n\n5.  **Refine/Verify:**\n   - Does it clearly differentiate? Yes.\n   - Is it concise? Yes.\n   - Any jargon issues? \"Chain-of-thought processing\" is fine, it's standard.\n   - Could swap \"reasoning model\" definition for more precision: \"trained with process rewards/RL on logical tasks\" but not necessary.\n\n   Let's make it even cleaner:\n   \"A large language model is primarily trained to predict the next token in a sequence, excelling at fluent text generation and pattern recognition but often struggling with consistent multi-step reasoning. A reasoning model is specifically designed and trained to perform logical deduction, chain-of-thought processing, and step-by-step problem-solving, prioritizing correctness and structured thinking over raw fluency.\"\n\n   That's 2 sentences. Perfect.\n\n6.  **Final Output Generation:** (matches the refined draft)✅\n"
+                      },
+                      "stop_reason": null,
+                      "token_ids": null
+                    }
+                  ],
+                  "created": 1797364901,
+                  "model": "nvidia/Nemotron-3_5-Lightning",
+                  "object": "chat.completion",
+                  "moderation": null,
+                  "service_tier": null,
+                  "system_fingerprint": null,
+                  "usage": {
+                    "completion_tokens": 674,
+                    "prompt_tokens": 34,
+                    "total_tokens": 708,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": null,
+                      "audio_tokens": null,
+                      "reasoning_tokens": 601,
+                      "rejected_prediction_tokens": null
+                    },
+                    "prompt_tokens_details": null,
+                    "prompt_cache_hit_tokens": 0,
+                    "prompt_cache_miss_tokens": 34
+                  },
+                  "prompt_logprobs": null,
+                  "prompt_token_ids": null,
+                  "kv_transfer_params": null,
+                  "ec_transfer_params": null
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -45,7 +341,7 @@
                 }
               },
               "example": {
-                "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
+                "model": "nvidia/Nemotron-3_5-Lightning",
                 "messages": [
                   {
                     "role": "user",
@@ -57,7 +353,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "nvidiaNVIDIANemotron3Nano30BA3B",
+        "x-fern-sdk-method-name": "nvidiaNemotron35Lightning",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "tencent/hy4",
+        "summary": "qwen/qwen-2.5-coder-32b-instruct",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,11 +47,15 @@
                 }
               },
               "example": {
-                "model": "tencent/hy4",
+                "model": "qwen/qwen-2.5-coder-32b-instruct",
                 "messages": [
                   {
+                    "role": "system",
+                    "content": "You are a Python programming expert."
+                  },
+                  {
                     "role": "user",
-                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                    "content": "Write a Python function that streams a chat completion from an OpenAI-compatible API and prints each token as it arrives."
                   }
                 ],
                 "max_tokens": 4096
@@ -59,9 +63,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "tencentHy4",
+        "x-fern-sdk-method-name": "qwenQwen25Coder32bInstruct",
         "x-fern-sdk-group-name": [
-          "Tencent"
+          "Qwen"
         ]
       }
     }

@@ -19,8 +19,263 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "tencent/hy4-preview",
-        "responses": {},
+        "summary": "tencent/hy4-flash",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Mon, 21 Dec 2026 23:32:22 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1994
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Via": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1.1 Caddy"
+              },
+              "X-Direct-Core-Path": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "direct"
+              },
+              "X-Fusion-Transport": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "embedded"
+              },
+              "X-Ratelimit-Limit-Requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 50
+              },
+              "X-Ratelimit-Limit-Tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 50000000
+              },
+              "X-Ratelimit-Remaining-Requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 49
+              },
+              "X-Ratelimit-Remaining-Tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 50000000
+              },
+              "X-Ratelimit-Reset-Requests": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1s"
+              },
+              "X-Ratelimit-Reset-Tokens": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0s"
+              },
+              "X-Request-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "req_4eb9dea9b40b3dcd247435ec735fd8c2"
+              },
+              "X-Trace-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "65c2e48715c0980b1e1a6da10a2aa68a"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "reasoning_content": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "audio_tokens": {
+                              "type": "integer"
+                            },
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_write_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_creation_input_tokens": {
+                              "type": "integer"
+                            },
+                            "cache_read_input_tokens": {
+                              "type": "integer"
+                            },
+                            "text_tokens": {
+                              "type": "integer"
+                            },
+                            "image_tokens": {
+                              "type": "integer"
+                            },
+                            "video_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "audio_tokens": {
+                              "type": "integer"
+                            },
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            },
+                            "accepted_prediction_tokens": {
+                              "type": "integer"
+                            },
+                            "rejected_prediction_tokens": {
+                              "type": "integer"
+                            },
+                            "text_tokens": {
+                              "type": "integer"
+                            },
+                            "image_tokens": {
+                              "type": "integer"
+                            },
+                            "video_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "65c2e48715c0980b1e1a6da10a2aa68a",
+                  "object": "chat.completion",
+                  "created": 1797895940,
+                  "model": "tencent/hy4-flash",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model predicts the next token via probability, excelling at fluent text generation. A reasoning model focuses on multi-step logical deduction and deliberate thinking to solve complex problems.",
+                        "reasoning_content": "Okay, the user's question is: \"In two sentences, explain the difference between a large language model and a reasoning model.\"\n\nFirst, I need to identify the user's core requirement: to explain the difference between the two using only two sentences, which means the answer must be highly concise and to the point.\n\nNext, I will analyze the core characteristics of both. A large language model focuses on predicting the next token based on probability, with strengths in fluent text generation; a reasoning model, on the other hand, emphasizes multi-step logical deduction and deliberate thinking, excelling at complex problem-solving.\n\nThen, I will organize the language to ensure the first sentence explains the mechanism and strengths of the large language model, and the second sentence highlights the core capabilities of the reasoning model, avoiding redundancy.\n\nFinally, I will refine the wording to ensure the entire response is exactly two sentences, with a smooth structure that accurately conveys the key differences, meeting the user's explicit requirement regarding sentence count."
+                      },
+                      "finish_reason": "stop"
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 39,
+                    "completion_tokens": 234,
+                    "total_tokens": 273,
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cached_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "cache_creation_input_tokens": 0,
+                      "cache_read_input_tokens": 0,
+                      "text_tokens": 0,
+                      "image_tokens": 0,
+                      "video_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 197,
+                      "accepted_prediction_tokens": 0,
+                      "rejected_prediction_tokens": 0,
+                      "text_tokens": 0,
+                      "image_tokens": 0,
+                      "video_tokens": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -50,7 +305,7 @@
                 }
               },
               "example": {
-                "model": "tencent/hy4-preview",
+                "model": "tencent/hy4-flash",
                 "messages": [
                   {
                     "role": "user",
@@ -62,7 +317,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "tencentHy4Preview",
+        "x-fern-sdk-method-name": "tencentHy4Flash",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

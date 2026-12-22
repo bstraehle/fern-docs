@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "nvidia/nemotron-3.5-super-vl",
+        "summary": "amazon/nova-lite-v1",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "nvidia/nemotron-3.5-super-vl",
+                "model": "amazon/nova-lite-v1",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "nvidiaNemotron35SuperVl",
+        "x-fern-sdk-method-name": "amazonNovaLiteV1",
         "x-fern-sdk-group-name": [
-          "NVIDIA"
+          "Nova"
         ]
       }
     }

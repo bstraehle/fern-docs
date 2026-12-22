@@ -11,9 +11,70 @@
     }
   ],
   "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "claude-opus-5-6",
+        "parameters": [
+          {
+            "name": "anthropic-version",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "example": "2023-06-01"
+          }
+        ],
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "model": "claude-opus-5-6",
+                "max_tokens": 4096,
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "claudeOpus56",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    },
     "/messages": {
       "post": {
-        "summary": "claude-opus-5-5 - Citations",
+        "summary": "claude-opus-5-6 - Citations",
         "parameters": [
           {
             "name": "anthropic-version",
@@ -414,7 +475,7 @@
                 }
               },
               "example": {
-                "model": "claude-opus-5-5",
+                "model": "claude-opus-5-6",
                 "max_tokens": 4096,
                 "messages": [
                   {
@@ -444,7 +505,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "claudeOpus55Citations",
+        "x-fern-sdk-method-name": "claudeOpus56Citations",
         "x-fern-sdk-group-name": [
           "Features"
         ]

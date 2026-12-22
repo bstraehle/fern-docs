@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "openai/gpt-oss-120b",
+        "summary": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
         "description": "Create a text completion with the specified model from AI Studio using the chat format. You need to provide the list of messages, where each message is a dictionary with two keys: `role`, which is one of `system` / `user` / `assistant` , and `message` , which is a string - the content of the message.",
         "responses": {},
         "requestBody": {
@@ -45,7 +45,7 @@
                 }
               },
               "example": {
-                "model": "openai/gpt-oss-120b",
+                "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
                 "messages": [
                   {
                     "role": "user",
@@ -57,7 +57,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "openaiGptOss120b",
+        "x-fern-sdk-method-name": "nvidiaNVIDIANemotron3Nano30BA3B",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

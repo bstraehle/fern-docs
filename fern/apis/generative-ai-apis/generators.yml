@@ -236,6 +236,14 @@ api:
       namespace: stepfun-api
       settings:
         ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-e23fb1c9-1cce-490a-b415-ddc2f3c6cfaa-part-6.json
+      namespace: stepfun-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-e23fb1c9-1cce-490a-b415-ddc2f3c6cfaa-part-7.json
+      namespace: stepfun-api
+      settings:
+        ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-8eef86e2-7d40-45ee-b652-7c2f5840ccb9.json
       namespace: tencent-hy-api-tokenhub
       settings:
@@ -332,6 +340,22 @@ api:
       namespace: tencent-hy-api-tokenhub
       settings:
         ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-8eef86e2-7d40-45ee-b652-7c2f5840ccb9-part-25.json
+      namespace: tencent-hy-api-tokenhub
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-8eef86e2-7d40-45ee-b652-7c2f5840ccb9-part-26.json
+      namespace: tencent-hy-api-tokenhub
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-8eef86e2-7d40-45ee-b652-7c2f5840ccb9-part-27.json
+      namespace: tencent-hy-api-tokenhub
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-8eef86e2-7d40-45ee-b652-7c2f5840ccb9-part-28.json
+      namespace: tencent-hy-api-tokenhub
+      settings:
+        ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d1598745-c36a-4f94-834c-1de43c6705ac.json
       namespace: xiaomi-mimo-api
       settings:
@@ -357,6 +381,18 @@ api:
       settings:
         ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d1598745-c36a-4f94-834c-1de43c6705ac-part-7.json
+      namespace: xiaomi-mimo-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d1598745-c36a-4f94-834c-1de43c6705ac-part-8.json
+      namespace: xiaomi-mimo-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d1598745-c36a-4f94-834c-1de43c6705ac-part-9.json
+      namespace: xiaomi-mimo-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d1598745-c36a-4f94-834c-1de43c6705ac-part-10.json
       namespace: xiaomi-mimo-api
       settings:
         ignore-tags: true
@@ -461,6 +497,22 @@ api:
       settings:
         ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-10ea8ac7-0fce-426e-807f-ed7bce74db66-part-10.json
+      namespace: meta-model-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-10ea8ac7-0fce-426e-807f-ed7bce74db66-part-11.json
+      namespace: meta-model-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-10ea8ac7-0fce-426e-807f-ed7bce74db66-part-12.json
+      namespace: meta-model-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-10ea8ac7-0fce-426e-807f-ed7bce74db66-part-13.json
+      namespace: meta-model-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-10ea8ac7-0fce-426e-807f-ed7bce74db66-part-14.json
       namespace: meta-model-api
       settings:
         ignore-tags: true
@@ -604,6 +656,18 @@ api:
       namespace: alibaba-cloud-api-aliyun
       settings:
         ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d677eeaf-c888-49f3-85d3-b67fa5f9051a-part-23.json
+      namespace: alibaba-cloud-api-aliyun
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d677eeaf-c888-49f3-85d3-b67fa5f9051a-part-24.json
+      namespace: alibaba-cloud-api-aliyun
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d677eeaf-c888-49f3-85d3-b67fa5f9051a-part-25.json
+      namespace: alibaba-cloud-api-aliyun
+      settings:
+        ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-fd65bb3b-f989-4a0f-b5f8-ba0e8edebe8c.json
       namespace: docker-model-runner-api-localhost
       settings:
@@ -696,6 +760,18 @@ api:
       namespace: reka-ai-api
       settings:
         ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-9050ec2e-0f59-4455-991c-32159bc83c54-part-10.json
+      namespace: reka-ai-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-9050ec2e-0f59-4455-991c-32159bc83c54-part-11.json
+      namespace: reka-ai-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-9050ec2e-0f59-4455-991c-32159bc83c54-part-12.json
+      namespace: reka-ai-api
+      settings:
+        ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-33bc9009-0d5d-45d4-b3b4-9c2c6e78a266.json
       namespace: eden-ai-api
       settings:
@@ -725,6 +801,10 @@ api:
       settings:
         ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-75b1d2e1-4a68-4b35-bf53-81c5034a8a23-part-6.json
+      namespace: elevenlabs-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-75b1d2e1-4a68-4b35-bf53-81c5034a8a23-part-7.json
       namespace: elevenlabs-api
       settings:
         ignore-tags: true
@@ -801,6 +881,14 @@ api:
       settings:
         ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-eb0f663d-6a95-4f28-bc22-52a3a7669590-part-19.json
+      namespace: nebius-ai-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-eb0f663d-6a95-4f28-bc22-52a3a7669590-part-20.json
+      namespace: nebius-ai-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-eb0f663d-6a95-4f28-bc22-52a3a7669590-part-21.json
       namespace: nebius-ai-api
       settings:
         ignore-tags: true
@@ -1048,6 +1136,30 @@ api:
       namespace: openrouter-api
       settings:
         ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-73666145-7728-4a46-b404-be409317f040-part-62.json
+      namespace: openrouter-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-73666145-7728-4a46-b404-be409317f040-part-63.json
+      namespace: openrouter-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-73666145-7728-4a46-b404-be409317f040-part-64.json
+      namespace: openrouter-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-73666145-7728-4a46-b404-be409317f040-part-65.json
+      namespace: openrouter-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-73666145-7728-4a46-b404-be409317f040-part-66.json
+      namespace: openrouter-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-73666145-7728-4a46-b404-be409317f040-part-67.json
+      namespace: openrouter-api
+      settings:
+        ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-7de52107-238e-487a-af63-a1f90e737bae.json
       namespace: fal-ai-api
       settings:
@@ -1197,6 +1309,14 @@ api:
       settings:
         ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d8d28b27-ae5c-43c5-8594-77f91baa699b-part-25.json
+      namespace: novita-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d8d28b27-ae5c-43c5-8594-77f91baa699b-part-26.json
+      namespace: novita-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-d8d28b27-ae5c-43c5-8594-77f91baa699b-part-27.json
       namespace: novita-api
       settings:
         ignore-tags: true
@@ -1368,6 +1488,10 @@ api:
       namespace: fireworks-ai-api
       settings:
         ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-814b9777-b195-49ef-ad3f-282d8dece895-part-20.json
+      namespace: fireworks-ai-api
+      settings:
+        ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-630d3bca-bea6-445a-bb3c-345433dc6b53.json
       namespace: together-ai-api
       settings:
@@ -1433,6 +1557,14 @@ api:
       settings:
         ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-630d3bca-bea6-445a-bb3c-345433dc6b53-part-17.json
+      namespace: together-ai-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-630d3bca-bea6-445a-bb3c-345433dc6b53-part-18.json
+      namespace: together-ai-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-630d3bca-bea6-445a-bb3c-345433dc6b53-part-19.json
       namespace: together-ai-api
       settings:
         ignore-tags: true
@@ -1776,6 +1908,10 @@ api:
       namespace: mistral-ai-api
       settings:
         ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-a2821cd2-040a-48d7-86e1-42ee05ba1fb3-part-34.json
+      namespace: mistral-ai-api
+      settings:
+        ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f8854f16-5d74-4e89-a3db-839d17337efb.json
       namespace: amazon-bedrock-api
       settings:
@@ -1925,6 +2061,14 @@ api:
       settings:
         ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f8854f16-5d74-4e89-a3db-839d17337efb-part-38.json
+      namespace: amazon-bedrock-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f8854f16-5d74-4e89-a3db-839d17337efb-part-39.json
+      namespace: amazon-bedrock-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f8854f16-5d74-4e89-a3db-839d17337efb-part-40.json
       namespace: amazon-bedrock-api
       settings:
         ignore-tags: true
@@ -2384,6 +2528,18 @@ api:
       namespace: deepinfra-api
       settings:
         ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-918ec592-7bc6-4e62-8729-d467fc0b0c2c-part-77.json
+      namespace: deepinfra-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-918ec592-7bc6-4e62-8729-d467fc0b0c2c-part-78.json
+      namespace: deepinfra-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-918ec592-7bc6-4e62-8729-d467fc0b0c2c-part-79.json
+      namespace: deepinfra-api
+      settings:
+        ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2ea8088c-43df-440a-b6de-4a84ac3fa60c.json
       namespace: ollama-api-localhost-cloud
       settings:
@@ -2652,6 +2808,18 @@ api:
       namespace: nvidia-ai-api
       settings:
         ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f88ef52e-e501-4b21-be80-2ded6940fc1f-part-23.json
+      namespace: nvidia-ai-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f88ef52e-e501-4b21-be80-2ded6940fc1f-part-24.json
+      namespace: nvidia-ai-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-f88ef52e-e501-4b21-be80-2ded6940fc1f-part-25.json
+      namespace: nvidia-ai-api
+      settings:
+        ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2b242a8c-7fb3-4168-8fc9-8594abdd26d3.json
       namespace: stability-ai-api
       settings:
@@ -2681,6 +2849,10 @@ api:
       settings:
         ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-6ce9a9ab-bc82-436c-bee8-ff5d32e19ba6-part-6.json
+      namespace: google-gemini-api-vertex-ai-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-6ce9a9ab-bc82-436c-bee8-ff5d32e19ba6-part-7.json
       namespace: google-gemini-api-vertex-ai-api
       settings:
         ignore-tags: true
@@ -2765,6 +2937,14 @@ api:
       settings:
         ignore-tags: true
     - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2abea212-3a37-41f4-b008-32f40323fc30-part-21.json
+      namespace: anthropic-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2abea212-3a37-41f4-b008-32f40323fc30-part-22.json
+      namespace: anthropic-api
+      settings:
+        ignore-tags: true
+    - openapi: ../../specs/6461408-39776787-fc1a-4934-8039-ec1c0147df80-7643177-2abea212-3a37-41f4-b008-32f40323fc30-part-23.json
       namespace: anthropic-api
       settings:
         ignore-tags: true

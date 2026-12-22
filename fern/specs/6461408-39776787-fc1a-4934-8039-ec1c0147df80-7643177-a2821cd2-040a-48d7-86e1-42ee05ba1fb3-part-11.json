@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "mistral-large-4",
+        "summary": "mistral-embed",
         "responses": {},
         "requestBody": {
           "content": {
@@ -37,26 +37,22 @@
                         }
                       }
                     }
-                  },
-                  "max_tokens": {
-                    "type": "integer"
                   }
                 }
               },
               "example": {
-                "model": "mistral-large-4",
+                "model": "mistral-embed",
                 "messages": [
                   {
                     "role": "user",
-                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                    "content": "Who is the most renowned French painter?"
                   }
-                ],
-                "max_tokens": 4096
+                ]
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "mistralLarge4",
+        "x-fern-sdk-method-name": "mistralEmbed",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

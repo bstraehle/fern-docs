@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "ministral-3b-latest",
+        "summary": "ministral-8b-latest",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "ministral-3b-latest",
+                "model": "ministral-8b-latest",
                 "messages": [
                   {
                     "role": "user",
@@ -56,7 +56,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "ministral3bLatest",
+        "x-fern-sdk-method-name": "ministral8bLatest",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

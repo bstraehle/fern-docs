@@ -25,7 +25,7 @@
   "paths": {
     "/model/{model_identifier}/invoke": {
       "post": {
-        "summary": "mistral.mistral-7b-instruct-v0:2",
+        "summary": "meta.llama4-maverick-17b-instruct-v1:0",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,9 +44,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "mistralMistral7bInstructV02",
+        "x-fern-sdk-method-name": "metaLlama4Maverick17bInstructV10",
         "x-fern-sdk-group-name": [
-          "Mistral AI"
+          "Meta"
         ]
       }
     }

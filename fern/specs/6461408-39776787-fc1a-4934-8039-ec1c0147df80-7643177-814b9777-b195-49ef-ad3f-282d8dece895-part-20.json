@@ -1,0 +1,315 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Fireworks AI API",
+    "version": "1.0.0",
+    "description": "### About Fireworks AI\n\n\"Fireworks’ state of the art training and inference platform take you beyond the frontier, transforming open models into your specialized intelligence.\"\n\nFireworks runs open models from other labs, such as GLM, DeepSeek and Kimi, through OpenAI-compatible Chat and Responses APIs. On the workspace overview it is listed under **Inference hosts**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Fireworks AI Account: [https://fireworks.ai/](https://fireworks.ai/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `fireworks_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:fireworks_api_key}}`, so your key never leaves your device. Batch requests also need your Fireworks account ID in the `accountId` collection variable.\n\n### Documentation\n\n- API: [https://docs.fireworks.ai/api-reference/introduction](https://docs.fireworks.ai/api-reference/introduction)\n    \n- Models: [https://fireworks.ai/models](https://fireworks.ai/models)"
+  },
+  "servers": [
+    {
+      "url": "https://api.fireworks.ai/inference/v1"
+    },
+    {
+      "url": "https://api.fireworks.ai/v1"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "qwen4-max",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 13:16:12 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 830
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Fireworks-Cached-Prompt-Tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 0
+              },
+              "Fireworks-Conversation-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "{\"conversation_style\": \"qwen4\", \"reasoning_effort\": true, \"reasoning_history\": \"preserved\", \"thinking_mode\": null, \"thinking_budget_tokens\": null, \"tool_choice\": \"auto\", \"parallel_tool_calls\": true, \"response_format\": null, \"grammar\": false, \"safe_tokenization\": false}"
+              },
+              "Fireworks-Prompt-Tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 27
+              },
+              "Fireworks-Sampling-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "{\"max_tokens\": 4096, \"temperature\": 1.0, \"top_k\": 0, \"top_p\": 1.0, \"min_p\": 0.0, \"typical_p\": 1.0, \"frequency_penalty\": 0.0, \"presence_penalty\": 0.0, \"repetition_penalty\": 1.0, \"mirostat_target\": null, \"mirostat_lr\": 0.1, \"cycle_multiplier\": 0.0, \"cycle_base\": 0.0, \"cycle_allowed_length\": 0, \"cycle_sequence_breakers\": []}"
+              },
+              "Fireworks-Server-Processing-Time": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2.601"
+              },
+              "Fireworks-Server-Time-To-First-Token": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1.893"
+              },
+              "Fireworks-Speculation-Prompt-Matched-Tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 0
+              },
+              "Permissions-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "camera=(), microphone=(), geolocation=()"
+              },
+              "Referrer-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-referrer"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "istio-envoy"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=300"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Origin"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "X-Frame-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DENY"
+              },
+              "X-Ratelimit-Over-Limit": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no"
+              },
+              "X-Request-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chatcmpl-2a52ffe2930a4b8ea5a262ec6035bbdf"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "tools": {}
+                            }
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "output_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "chatcmpl-2a52ffe2930a4b8ea5a262ec6035bbdf",
+                  "object": "chat.completion",
+                  "created": 1797340570,
+                  "model": "accounts/fireworks/models/qwen4-max",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model (LLM) is trained to predict and generate text based on patterns in vast amounts of data, while a reasoning model is specifically designed to perform logical inference and problem-solving tasks. Reasoning models often incorporate structured knowledge and rules to derive conclusions, whereas LLMs rely on statistical associations learned from text.",
+                        "tools": null
+                      },
+                      "finish_reason": "stop"
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 27,
+                    "total_tokens": 94,
+                    "completion_tokens": 67,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 0
+                    },
+                    "output_tokens_details": {
+                      "reasoning_tokens": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  },
+                  "stream": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "example": {
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "model": "accounts/fireworks/models/qwen4-max",
+                "max_tokens": 4096,
+                "stream": false
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "qwen4Max",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    }
+  }
+}

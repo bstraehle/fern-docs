@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "nvidia/nemotron-4-340b-instruct",
+        "summary": "nvidia/nemotron-3.5-super-vl-120b-a12b",
         "responses": {},
         "requestBody": {
           "content": {
@@ -50,7 +50,7 @@
                 }
               },
               "example": {
-                "model": "nvidia/nemotron-4-340b-instruct",
+                "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
                 "messages": [
                   {
                     "role": "user",
@@ -63,7 +63,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "nvidiaNemotron4340bInstruct",
+        "x-fern-sdk-method-name": "nvidiaNemotron35SuperVl120bA12b",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

@@ -13,185 +13,8 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "step-5",
-        "responses": {
-          "200": {
-            "description": "OK",
-            "headers": {
-              "Date": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Thu, 03 Dec 2026 05:16:51 GMT"
-              },
-              "Content-Type": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "application/json; charset=utf-8"
-              },
-              "Transfer-Encoding": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "chunked"
-              },
-              "Connection": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "close"
-              },
-              "Vary": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "Accept-Encoding"
-              },
-              "Cache-Control": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "no-cache"
-              },
-              "X-Trace-Id": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "548fb6f5127a362403241d1318114e15"
-              },
-              "X-Upstream-Latency": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 0
-              },
-              "X-Proxy-Latency": {
-                "schema": {
-                  "type": "integer"
-                },
-                "example": 9223372036854
-              },
-              "X-Router-Id": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "path:/v1/chat/"
-              }
-            },
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object",
-                  "properties": {
-                    "id": {
-                      "type": "string"
-                    },
-                    "object": {
-                      "type": "string"
-                    },
-                    "created": {
-                      "type": "integer"
-                    },
-                    "model": {
-                      "type": "string"
-                    },
-                    "choices": {
-                      "type": "array",
-                      "items": {
-                        "type": "object",
-                        "properties": {
-                          "index": {
-                            "type": "integer"
-                          },
-                          "message": {
-                            "type": "object",
-                            "properties": {
-                              "role": {
-                                "type": "string"
-                              },
-                              "content": {
-                                "type": "string"
-                              },
-                              "reasoning": {
-                                "type": "string"
-                              },
-                              "reasoning_content": {
-                                "type": "string"
-                              }
-                            }
-                          },
-                          "finish_reason": {
-                            "type": "string"
-                          }
-                        }
-                      }
-                    },
-                    "usage": {
-                      "type": "object",
-                      "properties": {
-                        "prompt_tokens": {
-                          "type": "integer"
-                        },
-                        "completion_tokens": {
-                          "type": "integer"
-                        },
-                        "total_tokens": {
-                          "type": "integer"
-                        },
-                        "prompt_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "cached_tokens": {
-                              "type": "integer"
-                            }
-                          }
-                        },
-                        "completion_tokens_details": {
-                          "type": "object",
-                          "properties": {
-                            "reasoning_tokens": {
-                              "type": "integer"
-                            }
-                          }
-                        }
-                      }
-                    }
-                  }
-                },
-                "example": {
-                  "id": "548fb6f5127a362403241d1318114e15.01a23a55758b75c59aba10ccaf62a7a7",
-                  "object": "chat.completion",
-                  "created": 1796275009,
-                  "model": "step-5",
-                  "choices": [
-                    {
-                      "index": 0,
-                      "message": {
-                        "role": "assistant",
-                        "content": "A **large language model (LLM)** is a neural network trained primarily to predict and generate text, though it can still reason implicitly. A **reasoning model**—often built on an LLM—is explicitly designed to spend extra computation working through intermediate steps, checking its work, and revising its answer before responding.",
-                        "reasoning": "We need answer in two sentences difference large language model vs reasoning model. Need concise clear. We should be careful definitions not rigid. \"A large language model is trained primarily to predict and generate text, often producing answers in a single forward pass. A reasoning model is designed to spend additional computation breaking problems into steps, checking intermediate results, and sometimes revising its answer before responding.\" Two sentences. Need mention LLM can reason too and reasoning model often built on LLM? Could include nuance within two sentences. \"A large language model (LLM) is a neural network trained to generate language, typically predicting the next token; LLMs can still perform reasoning, often implicitly. A reasoning model is a system—often built on an LLM—explicitly trained or configured to use extra computation, such as intermediate steps and self-checks, to work through harder problems before answering.\" That's exactly 2 sentences, clear. User likely expects concise. Need no extra. Ensure \"typically predicting next token\" perhaps models also objectives but okay. \"Reasoning model\" sometimes refers to o1 etc. Answer.",
-                        "reasoning_content": "We need answer in two sentences difference large language model vs reasoning model. Need concise clear. We should be careful definitions not rigid. \"A large language model is trained primarily to predict and generate text, often producing answers in a single forward pass. A reasoning model is designed to spend additional computation breaking problems into steps, checking intermediate results, and sometimes revising its answer before responding.\" Two sentences. Need mention LLM can reason too and reasoning model often built on LLM? Could include nuance within two sentences. \"A large language model (LLM) is a neural network trained to generate language, typically predicting the next token; LLMs can still perform reasoning, often implicitly. A reasoning model is a system—often built on an LLM—explicitly trained or configured to use extra computation, such as intermediate steps and self-checks, to work through harder problems before answering.\" That's exactly 2 sentences, clear. User likely expects concise. Need no extra. Ensure \"typically predicting next token\" perhaps models also objectives but okay. \"Reasoning model\" sometimes refers to o1 etc. Answer."
-                      },
-                      "finish_reason": "stop"
-                    }
-                  ],
-                  "usage": {
-                    "prompt_tokens": 29,
-                    "completion_tokens": 290,
-                    "total_tokens": 319,
-                    "prompt_tokens_details": {
-                      "cached_tokens": 0
-                    },
-                    "completion_tokens_details": {
-                      "reasoning_tokens": 224
-                    }
-                  }
-                }
-              }
-            }
-          }
-        },
+        "summary": "step-3.5-flash",
+        "responses": {},
         "requestBody": {
           "content": {
             "application/json": {
@@ -221,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "step-5",
+                "model": "step-3.5-flash",
                 "max_tokens": 4096,
                 "messages": [
                   {
@@ -233,7 +56,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "step5",
+        "x-fern-sdk-method-name": "step35Flash",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

@@ -1,0 +1,70 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Reka AI API",
+    "version": "1.0.0",
+    "description": "### About Reka AI\n\n\"Reka AI builds natively multimodal models (Spark, Edge, Flash, Core) for video, image, audio, and text.\"\n\nReka builds its own multimodal models and serves them through an OpenAI-compatible API. On the workspace overview it is listed under **Model makers**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Reka AI Account: [https://platform.reka.ai/](https://platform.reka.ai/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `reka_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:reka_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://docs.reka.ai/chat/overview](https://docs.reka.ai/chat/overview)\n    \n- Models: [https://docs.reka.ai/chat/models](https://docs.reka.ai/chat/models)\n    \n"
+  },
+  "servers": [
+    {
+      "url": "https://api.reka.ai/v1"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "reka-flash-3",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "stream": {
+                    "type": "boolean"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "model": "reka-flash-3",
+                "stream": false,
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "rekaFlash3",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    }
+  }
+}

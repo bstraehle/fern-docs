@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+        "summary": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning",
         "responses": {},
         "requestBody": {
           "content": {
@@ -56,14 +56,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+                "model": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "nvidiaNVIDIANemotron3Ultra550BA55B",
+        "x-fern-sdk-method-name": "nvidiaNemotron3NanoOmni30BA3BReasoning",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

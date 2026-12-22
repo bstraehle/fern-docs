@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "openrouter/auto",
+        "summary": "qwen/qwen3.8-max-0902",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "openrouter/auto",
+                "model": "qwen/qwen3.8-max-0902",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "openrouterAuto",
+        "x-fern-sdk-method-name": "qwenQwen38Max0902",
         "x-fern-sdk-group-name": [
-          "Router"
+          "Qwen"
         ]
       }
     }

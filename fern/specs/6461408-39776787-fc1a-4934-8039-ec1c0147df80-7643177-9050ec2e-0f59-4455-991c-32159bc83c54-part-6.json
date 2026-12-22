@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "kimi-k3.1-pro",
+        "summary": "glm5.3-flash",
         "responses": {
           "200": {
             "description": "OK",
@@ -22,7 +22,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Tue, 15 Dec 2026 20:00:32 GMT"
+                "example": "Mon, 21 Dec 2026 23:30:22 GMT"
               },
               "Content-Type": {
                 "schema": {
@@ -34,7 +34,7 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 1314
+                "example": 5541
               },
               "Connection": {
                 "schema": {
@@ -52,7 +52,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "67565329-b58e-43f0-878a-fff153fb7206"
+                "example": "92dad4d2-be79-4188-a053-ff00875aaaec"
               },
               "ratelimit-limit": {
                 "schema": {
@@ -100,7 +100,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "6b219c5f000000002dcfb7a9802112bd"
+                "example": "6b29b68c00000000e88ae2206c59dd71"
               },
               "vary": {
                 "schema": {
@@ -118,13 +118,13 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "cfEdge;dur=35,cfOrigin;dur=965"
+                "example": "cfEdge;dur=7,cfOrigin;dur=1913"
               },
               "CF-RAY": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "a6a808f6fea66a2a-LAX"
+                "example": "a6daac8e9f33b7b9-PDX"
               }
             },
             "content": {
@@ -164,7 +164,12 @@
                               "refusal": {},
                               "audio": {},
                               "function_call": {},
-                              "reasoning": {}
+                              "reasoning": {
+                                "type": "string"
+                              },
+                              "reasoning_content": {
+                                "type": "string"
+                              }
                             }
                           },
                           "logprobs": {},
@@ -181,9 +186,6 @@
                       }
                     },
                     "service_tier": {},
-                    "system_fingerprint": {
-                      "type": "string"
-                    },
                     "usage": {
                       "type": "object",
                       "properties": {
@@ -204,8 +206,7 @@
                             },
                             "created_cache_tokens": {
                               "type": "integer"
-                            },
-                            "multimodal_tokens": {}
+                            }
                           }
                         },
                         "completion_tokens_details": {
@@ -221,60 +222,63 @@
                         }
                       }
                     },
+                    "metrics": {},
+                    "system_fingerprint": {
+                      "type": "string"
+                    },
                     "prompt_logprobs": {},
                     "prompt_token_ids": {},
                     "prompt_text": {},
                     "kv_transfer_params": {},
-                    "ec_transfer_params": {},
-                    "metrics": {}
+                    "ec_transfer_params": {}
                   }
                 },
                 "example": {
-                  "id": "chatcmpl-67565329-b58e-43f0-878a-fff153fb7206",
+                  "id": "chatcmpl-92dad4d2-be79-4188-a053-ff00875aaaec",
                   "object": "chat.completion",
-                  "created": 1797364832,
-                  "model": "kimi-k3.1-pro",
+                  "created": 1797895820,
+                  "model": "glm5.3-flash",
                   "choices": [
                     {
                       "index": 0,
                       "message": {
                         "role": "assistant",
-                        "content": "A large language model (LLM) is a type of AI system trained on vast amounts of text data to predict and generate human-like language, enabling it to answer questions, write content, and perform language-based tasks. A reasoning model, while often built on an LLM foundation, is specifically optimized or trained to break down complex problems into logical steps and perform more deliberate, multi-step thinking to solve tasks requiring advanced logic, mathematics, or planning.",
+                        "content": "A large language model is a neural network trained on massive amounts of text to predict and generate language, typically producing a response in a single pass based on learned patterns. A reasoning model is a type of large language model that has been additionally trained (often via reinforcement learning on chain-of-thought) to generate extended step-by-step deliberation before answering, which improves performance on complex tasks like math, logic, and coding at the cost of extra compute and latency.",
                         "refusal": null,
                         "audio": null,
                         "function_call": null,
-                        "reasoning": null
+                        "reasoning": "The user is asking about the difference between a large language model (LLM) and a reasoning model, in just two sentences. Let me think about what the actual difference is.\n\nLarge language models (LLMs) are trained on vast text corpora to predict the next token, enabling them to generate text, answer questions, translate, etc. They respond essentially in a single forward pass — producing output directly based on patterns learned during training.\n\nReasoning models (like OpenAI's o1/o3, DeepSeek-R1, etc.) are LLMs that have been additionally trained (often via reinforcement learning with chain-of-thought) to produce extended internal chains of thought before giving a final answer. They \"think\" step by step, generating intermediate reasoning tokens that help them work through complex problems in math, logic, coding, etc. before answering.\n\nSo the key distinction: standard LLMs generate responses directly in one pass, while reasoning models generate long chains of intermediate reasoning (thinking steps) before producing a final answer, which improves performance on complex tasks requiring multi-step logic — at the cost of more compute/time.\n\nTechnically, reasoning models ARE large language models — they're a subset/specialization. So I should note that a reasoning model is a type of LLM trained to work through problems step by step.\n\nI need to answer in exactly two sentences. Let me draft:\n\nSentence 1: A large language model is a neural network trained on massive text corpora to predict and generate text, typically producing a response in a single pass based on patterns learned during training.\n\nSentence 2: A reasoning model is a type of large language model additionally trained (often with reinforcement learning on chain-of-thought) to generate extended step-by-step internal reasoning before answering, which improves performance on complex tasks like math, logic, and coding at the cost of extra compute and latency.\n\nThat works — two sentences, accurate, concise. Format: just two sentences, no headers or lists needed. Keep it plain prose.",
+                        "reasoning_content": "The user is asking about the difference between a large language model (LLM) and a reasoning model, in just two sentences. Let me think about what the actual difference is.\n\nLarge language models (LLMs) are trained on vast text corpora to predict the next token, enabling them to generate text, answer questions, translate, etc. They respond essentially in a single forward pass — producing output directly based on patterns learned during training.\n\nReasoning models (like OpenAI's o1/o3, DeepSeek-R1, etc.) are LLMs that have been additionally trained (often via reinforcement learning with chain-of-thought) to produce extended internal chains of thought before giving a final answer. They \"think\" step by step, generating intermediate reasoning tokens that help them work through complex problems in math, logic, coding, etc. before answering.\n\nSo the key distinction: standard LLMs generate responses directly in one pass, while reasoning models generate long chains of intermediate reasoning (thinking steps) before producing a final answer, which improves performance on complex tasks requiring multi-step logic — at the cost of more compute/time.\n\nTechnically, reasoning models ARE large language models — they're a subset/specialization. So I should note that a reasoning model is a type of LLM trained to work through problems step by step.\n\nI need to answer in exactly two sentences. Let me draft:\n\nSentence 1: A large language model is a neural network trained on massive text corpora to predict and generate text, typically producing a response in a single pass based on patterns learned during training.\n\nSentence 2: A reasoning model is a type of large language model additionally trained (often with reinforcement learning on chain-of-thought) to generate extended step-by-step internal reasoning before answering, which improves performance on complex tasks like math, logic, and coding at the cost of extra compute and latency.\n\nThat works — two sentences, accurate, concise. Format: just two sentences, no headers or lists needed. Keep it plain prose."
                       },
                       "logprobs": null,
                       "finish_reason": "stop",
-                      "stop_reason": 163586,
+                      "stop_reason": 154827,
                       "token_ids": null,
                       "routed_experts": null,
                       "weight_versions": null
                     }
                   ],
                   "service_tier": null,
-                  "system_fingerprint": "vllm-0.1.dev24218+g78e9a0c28-tp8-bec8db60",
                   "usage": {
-                    "prompt_tokens": 39,
-                    "total_tokens": 136,
-                    "completion_tokens": 97,
+                    "prompt_tokens": 30,
+                    "total_tokens": 528,
+                    "completion_tokens": 498,
                     "prompt_tokens_details": {
                       "cached_tokens": 0,
-                      "created_cache_tokens": 0,
-                      "multimodal_tokens": null
+                      "created_cache_tokens": 0
                     },
                     "completion_tokens_details": {
-                      "reasoning_tokens": 0
+                      "reasoning_tokens": 404
                     },
-                    "reasoning_tokens": 0
+                    "reasoning_tokens": 404
                   },
+                  "metrics": null,
+                  "system_fingerprint": "vllm-0.34.1rc1.dev353+g94e09ea83-tp4-28342156",
                   "prompt_logprobs": null,
                   "prompt_token_ids": null,
                   "prompt_text": null,
                   "kv_transfer_params": null,
-                  "ec_transfer_params": null,
-                  "metrics": null
+                  "ec_transfer_params": null
                 }
               }
             }
@@ -318,14 +322,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "kimi-k3.1-pro",
+                "model": "glm5.3-flash",
                 "stream": false,
                 "max_tokens": 4096
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "kimiK31Pro",
+        "x-fern-sdk-method-name": "glm53Flash",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "mistralai/mistral-large",
+        "summary": "microsoft/phi-4",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "mistralai/mistral-large",
+                "model": "microsoft/phi-4",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "mistralaiMistralLarge",
+        "x-fern-sdk-method-name": "microsoftPhi4",
         "x-fern-sdk-group-name": [
-          "Mistral"
+          "Microsoft"
         ]
       }
     }

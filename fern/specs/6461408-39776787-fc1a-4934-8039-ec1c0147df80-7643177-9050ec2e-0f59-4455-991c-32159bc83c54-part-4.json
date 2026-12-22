@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "glm5.3",
+        "summary": "ergo",
         "responses": {
           "200": {
             "description": "OK",
@@ -22,7 +22,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Tue, 15 Dec 2026 20:00:30 GMT"
+                "example": "Tue, 15 Dec 2026 20:00:25 GMT"
               },
               "Content-Type": {
                 "schema": {
@@ -34,7 +34,7 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 1358
+                "example": 4325
               },
               "Connection": {
                 "schema": {
@@ -52,7 +52,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "00115d23-7877-4508-aad0-0052fa861497"
+                "example": "36199900-63b3-423c-b22b-2d4dd64920e2"
               },
               "ratelimit-limit": {
                 "schema": {
@@ -100,7 +100,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "6b219c5b000000000655fea0b4285480"
+                "example": "6b219c5700000000b5a3b49599465d9a"
               },
               "vary": {
                 "schema": {
@@ -118,13 +118,13 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "cfEdge;dur=39,cfOrigin;dur=2817"
+                "example": "cfEdge;dur=32,cfOrigin;dur=2185"
               },
               "CF-RAY": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "a6a808dac876710a-LAX"
+                "example": "a6a808c15fa39a68-LAX"
               }
             },
             "content": {
@@ -164,16 +164,19 @@
                               "refusal": {},
                               "audio": {},
                               "function_call": {},
-                              "reasoning": {}
+                              "reasoning": {
+                                "type": "string"
+                              },
+                              "reasoning_content": {
+                                "type": "string"
+                              }
                             }
                           },
                           "logprobs": {},
                           "finish_reason": {
                             "type": "string"
                           },
-                          "stop_reason": {
-                            "type": "integer"
-                          },
+                          "stop_reason": {},
                           "token_ids": {},
                           "routed_experts": {},
                           "weight_versions": {}
@@ -181,9 +184,6 @@
                       }
                     },
                     "service_tier": {},
-                    "system_fingerprint": {
-                      "type": "string"
-                    },
                     "usage": {
                       "type": "object",
                       "properties": {
@@ -204,8 +204,7 @@
                             },
                             "created_cache_tokens": {
                               "type": "integer"
-                            },
-                            "multimodal_tokens": {}
+                            }
                           }
                         },
                         "completion_tokens_details": {
@@ -221,60 +220,63 @@
                         }
                       }
                     },
+                    "metrics": {},
+                    "system_fingerprint": {
+                      "type": "string"
+                    },
                     "prompt_logprobs": {},
                     "prompt_token_ids": {},
                     "prompt_text": {},
                     "kv_transfer_params": {},
-                    "ec_transfer_params": {},
-                    "metrics": {}
+                    "ec_transfer_params": {}
                   }
                 },
                 "example": {
-                  "id": "chatcmpl-00115d23-7877-4508-aad0-0052fa861497",
+                  "id": "chatcmpl-36199900-63b3-423c-b22b-2d4dd64920e2",
                   "object": "chat.completion",
-                  "created": 1797364827,
-                  "model": "glm5.3",
+                  "created": 1797364823,
+                  "model": "ergo",
                   "choices": [
                     {
                       "index": 0,
                       "message": {
                         "role": "assistant",
-                        "content": "A large language model (LLM) is trained primarily to predict the next token in text, making it fast and fluent at generating language but prone to pattern-matching errors on complex problems. A reasoning model is built on an LLM but is trained (e.g., with reinforcement learning) to produce extended chains of internal \"thinking\" before answering, allowing it to plan, backtrack, and work through multi-step problems like math or coding with higher accuracy, though at the cost of slower responses and higher compute use.",
+                        "content": "A large language model (LLM) is a general-purpose model trained primarily to predict and generate text, learning broad language and knowledge patterns. A reasoning model is usually an LLM further optimized to spend more computation on intermediate steps, verification, or search, improving multi-step math, logic, and planning—often at the cost of greater latency and expense.",
                         "refusal": null,
                         "audio": null,
                         "function_call": null,
-                        "reasoning": null
+                        "reasoning": "I'll respond in two sentences with the difference between an LLM and a reasoning model. I'll keep the answer to two concise sentences. I should explain that an LLM is trained to predict the next token and to handle general language patterns, while a reasoning model is optimized to use more deliberate multi-step inference, to check intermediate steps, and to handle logic and math, often at the cost of more compute. I should avoid implying that an LLM cannot reason or that a reasoning model is not an LLM. I could say: \"A large language model is a broad model trained primarily to predict and generate text (and often other modalities), learning patterns that support many tasks. A reasoning model is typically an LLM further trained and/or run with methods that encourage deliberate multi-step inference—such as working through intermediate steps and checking answers—usually improving math, logic, and planning at the cost of extra computation.\" That is two sentences. I'll make sure it is concise. Could I mention that a reasoning model is not a strict technical category? \"Reasoning model\" is not necessarily a distinct architecture. Sentence 1: An LLM is a general-purpose model trained on vast data to predict the next token and generate language. Sentence 2: A reasoning model is usually an LLM optimized via training and inference to spend more computation on intermediate steps, verification, and search, making it better at multi-step logic, math, and planning, though often slower and costlier. Good. I'll keep it to two sentences.",
+                        "reasoning_content": "I'll respond in two sentences with the difference between an LLM and a reasoning model. I'll keep the answer to two concise sentences. I should explain that an LLM is trained to predict the next token and to handle general language patterns, while a reasoning model is optimized to use more deliberate multi-step inference, to check intermediate steps, and to handle logic and math, often at the cost of more compute. I should avoid implying that an LLM cannot reason or that a reasoning model is not an LLM. I could say: \"A large language model is a broad model trained primarily to predict and generate text (and often other modalities), learning patterns that support many tasks. A reasoning model is typically an LLM further trained and/or run with methods that encourage deliberate multi-step inference—such as working through intermediate steps and checking answers—usually improving math, logic, and planning at the cost of extra computation.\" That is two sentences. I'll make sure it is concise. Could I mention that a reasoning model is not a strict technical category? \"Reasoning model\" is not necessarily a distinct architecture. Sentence 1: An LLM is a general-purpose model trained on vast data to predict the next token and generate language. Sentence 2: A reasoning model is usually an LLM optimized via training and inference to spend more computation on intermediate steps, verification, and search, making it better at multi-step logic, math, and planning, though often slower and costlier. Good. I'll keep it to two sentences."
                       },
                       "logprobs": null,
                       "finish_reason": "stop",
-                      "stop_reason": 154827,
+                      "stop_reason": null,
                       "token_ids": null,
                       "routed_experts": null,
                       "weight_versions": null
                     }
                   ],
                   "service_tier": null,
-                  "system_fingerprint": "vllm-0.35.0rc1.dev111+g3d7020db2-tp8-dcdd763a",
                   "usage": {
-                    "prompt_tokens": 30,
-                    "total_tokens": 135,
-                    "completion_tokens": 105,
+                    "prompt_tokens": 66,
+                    "total_tokens": 448,
+                    "completion_tokens": 382,
                     "prompt_tokens_details": {
                       "cached_tokens": 0,
-                      "created_cache_tokens": 0,
-                      "multimodal_tokens": null
+                      "created_cache_tokens": 64
                     },
                     "completion_tokens_details": {
-                      "reasoning_tokens": 0
+                      "reasoning_tokens": 309
                     },
-                    "reasoning_tokens": 0
+                    "reasoning_tokens": 309
                   },
+                  "metrics": null,
+                  "system_fingerprint": "vllm-0.1.dev26190+g7fd7b0f93.d20261201-tp8-ep-008eab71",
                   "prompt_logprobs": null,
                   "prompt_token_ids": null,
                   "prompt_text": null,
                   "kv_transfer_params": null,
-                  "ec_transfer_params": null,
-                  "metrics": null
+                  "ec_transfer_params": null
                 }
               }
             }
@@ -318,14 +320,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "glm5.3",
+                "model": "ergo",
                 "stream": false,
                 "max_tokens": 4096
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "glm53",
+        "x-fern-sdk-method-name": "ergo",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

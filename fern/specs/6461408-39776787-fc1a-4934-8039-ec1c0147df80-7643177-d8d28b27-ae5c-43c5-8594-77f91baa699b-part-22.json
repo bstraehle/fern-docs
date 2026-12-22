@@ -19,7 +19,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "xiaomimimo/mimo-v2.6-flash",
+        "summary": "tencent/hy4-preview",
         "responses": {},
         "requestBody": {
           "content": {
@@ -50,7 +50,7 @@
                 }
               },
               "example": {
-                "model": "xiaomimimo/mimo-v2.6-flash",
+                "model": "tencent/hy4-preview",
                 "messages": [
                   {
                     "role": "user",
@@ -62,7 +62,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "xiaomimimoMimoV26Flash",
+        "x-fern-sdk-method-name": "tencentHy4Preview",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

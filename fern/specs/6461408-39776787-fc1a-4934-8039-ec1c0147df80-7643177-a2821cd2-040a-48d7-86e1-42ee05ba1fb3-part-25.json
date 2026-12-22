@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "mistral-tiny-2312",
+        "summary": "mistral-tiny",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "mistral-tiny-2312",
+                "model": "mistral-tiny",
                 "messages": [
                   {
                     "role": "user",
@@ -56,7 +56,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "mistralTiny2312",
+        "x-fern-sdk-method-name": "mistralTiny",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

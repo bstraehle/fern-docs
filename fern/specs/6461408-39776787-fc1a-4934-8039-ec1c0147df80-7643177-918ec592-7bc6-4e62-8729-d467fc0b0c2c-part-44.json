@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "mistralai/Mistral-7B-Instruct-v0.2",
+        "summary": "mistralai/Mistral-7B-Instruct-v0.1",
         "responses": {},
         "requestBody": {
           "content": {
@@ -56,14 +56,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "mistralai/Mistral-7B-Instruct-v0.2",
+                "model": "mistralai/Mistral-7B-Instruct-v0.1",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "mistralaiMistral7BInstructV02",
+        "x-fern-sdk-method-name": "mistralaiMistral7BInstructV01",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "hy4-preview",
+        "summary": "glm-5.4",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "hy4-preview",
+                "model": "glm-5.4",
                 "max_tokens": 4096,
                 "messages": [
                   {
@@ -56,7 +56,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "hy4Preview",
+        "x-fern-sdk-method-name": "glm54",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

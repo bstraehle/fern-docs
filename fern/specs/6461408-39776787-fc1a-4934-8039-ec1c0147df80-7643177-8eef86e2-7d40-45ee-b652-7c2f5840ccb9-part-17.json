@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "kimi-k2.7-code-highspeed",
+        "summary": "hy4-flash",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,19 +44,19 @@
                 }
               },
               "example": {
-                "model": "kimi-k2.7-code-highspeed",
+                "model": "hy4-flash",
                 "max_tokens": 4096,
                 "messages": [
                   {
                     "role": "user",
-                    "content": "Write a Python function that streams a chat completion from an OpenAI-compatible API and prints each token as it arrives."
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ]
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "kimiK27CodeHighspeed",
+        "x-fern-sdk-method-name": "hy4Flash",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

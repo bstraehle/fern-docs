@@ -14,6 +14,57 @@
     }
   ],
   "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "deepseek/deepseek-v4.1-flash-1017",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "deepseek/deepseek-v4.1-flash-1017",
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "deepseekDeepseekV41Flash1017",
+        "x-fern-sdk-group-name": [
+          "DeepSeek"
+        ]
+      }
+    },
     "/embeddings": {
       "post": {
         "summary": "openai/text-embedding-ada-002",
@@ -46,57 +97,6 @@
         "x-fern-sdk-method-name": "openaiTextEmbeddingAda002",
         "x-fern-sdk-group-name": [
           "Embeddings"
-        ]
-      }
-    },
-    "/chat/completions": {
-      "post": {
-        "summary": "google/gemini-3.8-flash",
-        "responses": {},
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "type": "object",
-                "properties": {
-                  "model": {
-                    "type": "string"
-                  },
-                  "messages": {
-                    "type": "array",
-                    "items": {
-                      "type": "object",
-                      "properties": {
-                        "role": {
-                          "type": "string"
-                        },
-                        "content": {
-                          "type": "string"
-                        }
-                      }
-                    }
-                  },
-                  "max_tokens": {
-                    "type": "integer"
-                  }
-                }
-              },
-              "example": {
-                "model": "google/gemini-3.8-flash",
-                "messages": [
-                  {
-                    "role": "user",
-                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
-                  }
-                ],
-                "max_tokens": 4096
-              }
-            }
-          }
-        },
-        "x-fern-sdk-method-name": "googleGemini38Flash",
-        "x-fern-sdk-group-name": [
-          "Gemini"
         ]
       }
     }

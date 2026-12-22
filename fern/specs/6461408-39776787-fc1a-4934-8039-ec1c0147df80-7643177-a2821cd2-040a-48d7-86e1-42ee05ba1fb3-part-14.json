@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "mistral-large-latest",
+        "summary": "mistral-large-2407",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "mistral-large-latest",
+                "model": "mistral-large-2407",
                 "messages": [
                   {
                     "role": "user",
@@ -56,7 +56,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "mistralLargeLatest",
+        "x-fern-sdk-method-name": "mistralLarge2407",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

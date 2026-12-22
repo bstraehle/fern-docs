@@ -1,0 +1,73 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 Together AI API",
+    "version": "1.0.0",
+    "description": "### About Together AI\n\n\"Build what's next on the AI Native Cloud.\"\n\nTogether AI runs open models from other labs, such as DeepSeek, Qwen, Kimi and GLM, through an OpenAI-compatible API, plus fine-tuning and batch. On the workspace overview it is listed under **Inference hosts**.\n\n### Prerequisites\n\n- Postman Account\n    \n- Together AI Account: [https://api.together.xyz/](https://api.together.xyz/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `together_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:together_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://docs.together.ai/reference](https://docs.together.ai/reference)\n    \n- Models: [https://api.together.xyz/models](https://api.together.xyz/models)"
+  },
+  "servers": [
+    {
+      "url": "https://api.together.xyz/v1"
+    },
+    {
+      "url": "https://api.together.ai"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "zai-org/GLM-5.3",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "zai-org/GLM-5.3",
+                "messages": [
+                  {
+                    "role": "system",
+                    "content": "You are a helpful, honest, and harmless assistant."
+                  },
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ],
+                "max_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "zaiOrgGLM53",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    }
+  }
+}

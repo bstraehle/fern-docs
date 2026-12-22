@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "meta/muse-spark-open",
+        "summary": "meta-llama/llama-3.2-3b-instruct",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "meta/muse-spark-open",
+                "model": "meta-llama/llama-3.2-3b-instruct",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "metaMuseSparkOpen",
+        "x-fern-sdk-method-name": "metaLlamaLlama323bInstruct",
         "x-fern-sdk-group-name": [
-          "Meta"
+          "Llama"
         ]
       }
     }

@@ -13,7 +13,7 @@
   "paths": {
     "/text-to-speech/{voice_id}": {
       "post": {
-        "summary": "eleven_v4_turbo",
+        "summary": "eleven_v4",
         "description": "1. Click send and download\n    \n2. Convert file format if needed",
         "responses": {},
         "requestBody": {
@@ -32,12 +32,12 @@
               },
               "example": {
                 "text": "Generative AI turns a simple prompt into text, images, speech, music and video.",
-                "model_id": "eleven_v4_turbo"
+                "model_id": "eleven_v4"
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "elevenV4Turbo",
+        "x-fern-sdk-method-name": "elevenV4",
         "x-fern-sdk-group-name": [
           "Text-to-Speech"
         ]

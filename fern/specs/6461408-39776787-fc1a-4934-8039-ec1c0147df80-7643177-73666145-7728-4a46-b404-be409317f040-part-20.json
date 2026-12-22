@@ -51,7 +51,7 @@
     },
     "/chat/completions": {
       "post": {
-        "summary": "openai/gpt-oss-20b",
+        "summary": "openai/gpt-4o-mini",
         "responses": {},
         "requestBody": {
           "content": {
@@ -82,7 +82,7 @@
                 }
               },
               "example": {
-                "model": "openai/gpt-oss-20b",
+                "model": "openai/gpt-4o-mini",
                 "messages": [
                   {
                     "role": "user",
@@ -94,7 +94,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "openaiGptOss20b",
+        "x-fern-sdk-method-name": "openaiGpt4oMini",
         "x-fern-sdk-group-name": [
           "GPT"
         ]

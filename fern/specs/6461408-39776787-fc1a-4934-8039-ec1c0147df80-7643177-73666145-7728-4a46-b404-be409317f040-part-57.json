@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "xiaomi/mimo-v2.6-pro",
+        "summary": "subquadratic/subq-savant-1.5",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "xiaomi/mimo-v2.6-pro",
+                "model": "subquadratic/subq-savant-1.5",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "xiaomiMimoV26Pro",
+        "x-fern-sdk-method-name": "subquadraticSubqSavant15",
         "x-fern-sdk-group-name": [
-          "Xiaomi"
+          "SubQuadratic"
         ]
       }
     }

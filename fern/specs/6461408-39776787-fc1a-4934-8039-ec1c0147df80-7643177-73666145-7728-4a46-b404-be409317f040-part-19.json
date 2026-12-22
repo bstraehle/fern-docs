@@ -51,7 +51,7 @@
     },
     "/chat/completions": {
       "post": {
-        "summary": "openai/gpt-6.1-sol",
+        "summary": "openai/gpt-4o",
         "responses": {},
         "requestBody": {
           "content": {
@@ -82,7 +82,7 @@
                 }
               },
               "example": {
-                "model": "openai/gpt-6.1-sol",
+                "model": "openai/gpt-4o",
                 "messages": [
                   {
                     "role": "user",
@@ -94,7 +94,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "openaiGpt61Sol",
+        "x-fern-sdk-method-name": "openaiGpt4o",
         "x-fern-sdk-group-name": [
           "GPT"
         ]

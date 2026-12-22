@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "Qwen/Qwen3-32B",
+        "summary": "Qwen/Qwen3-30B-A3B",
         "responses": {},
         "requestBody": {
           "content": {
@@ -56,14 +56,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "Qwen/Qwen3-32B",
+                "model": "Qwen/Qwen3-30B-A3B",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "qwenQwen332B",
+        "x-fern-sdk-method-name": "qwenQwen330BA3B",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

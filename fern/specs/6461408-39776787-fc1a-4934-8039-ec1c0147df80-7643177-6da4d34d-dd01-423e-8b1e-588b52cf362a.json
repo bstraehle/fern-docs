@@ -422,6 +422,41 @@
         ]
       }
     },
+    "/v1/agent": {
+      "post": {
+        "summary": "perplexity/hydra-1-flash",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "input": {
+                    "type": "string"
+                  },
+                  "max_output_tokens": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "model": "perplexity/hydra-1-flash",
+                "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                "max_output_tokens": 4096
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "perplexityHydra1Flash",
+        "x-fern-sdk-group-name": [
+          "Agent API"
+        ]
+      }
+    },
     "/search": {
       "post": {
         "summary": "Search",

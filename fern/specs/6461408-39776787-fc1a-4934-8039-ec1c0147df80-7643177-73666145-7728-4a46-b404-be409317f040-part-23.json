@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "openai/gpt-oss-120b",
+        "summary": "openai/gpt-6.1-terra",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "openai/gpt-oss-120b",
+                "model": "openai/gpt-6.1-terra",
                 "messages": [
                   {
                     "role": "user",
@@ -59,7 +59,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "openaiGptOss120b",
+        "x-fern-sdk-method-name": "openaiGpt61Terra",
         "x-fern-sdk-group-name": [
           "GPT"
         ]

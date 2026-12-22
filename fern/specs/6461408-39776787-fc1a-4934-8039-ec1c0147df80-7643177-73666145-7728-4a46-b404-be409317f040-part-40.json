@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "amazon/nova-lite-v1",
+        "summary": "mistralai/mistral-large-4-0",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "amazon/nova-lite-v1",
+                "model": "mistralai/mistral-large-4-0",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "amazonNovaLiteV1",
+        "x-fern-sdk-method-name": "mistralaiMistralLarge40",
         "x-fern-sdk-group-name": [
-          "Nova"
+          "Mistral"
         ]
       }
     }

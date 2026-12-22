@@ -13,7 +13,7 @@
   "paths": {
     "/messages": {
       "post": {
-        "summary": "Web Search",
+        "summary": "claude-sonnet-5-6",
         "parameters": [
           {
             "name": "anthropic-version",
@@ -32,7 +32,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Thu, 03 Dec 2026 01:43:57 GMT"
+                "example": "Mon, 21 Dec 2026 23:29:59 GMT"
               },
               "Content-Type": {
                 "schema": {
@@ -62,13 +62,13 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 9999000
+                "example": 10000000
               },
               "anthropic-ratelimit-input-tokens-reset": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "2026-12-03T01:43:48Z"
+                "example": "2026-12-21T23:29:58Z"
               },
               "anthropic-ratelimit-output-tokens-limit": {
                 "schema": {
@@ -80,13 +80,13 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 1999000
+                "example": 2000000
               },
               "anthropic-ratelimit-output-tokens-reset": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "2026-12-03T01:43:57Z"
+                "example": "2026-12-21T23:29:59Z"
               },
               "anthropic-ratelimit-requests-limit": {
                 "schema": {
@@ -104,7 +104,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "2026-12-03T01:43:47Z"
+                "example": "2026-12-21T23:29:58Z"
               },
               "anthropic-ratelimit-tokens-limit": {
                 "schema": {
@@ -116,13 +116,13 @@
                 "schema": {
                   "type": "integer"
                 },
-                "example": 11998000
+                "example": 12000000
               },
               "anthropic-ratelimit-tokens-reset": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "2026-12-03T01:43:48Z"
+                "example": "2026-12-21T23:29:58Z"
               },
               "accept-encoding": {
                 "schema": {
@@ -140,13 +140,13 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "req_011ChdwkrS29iWRPTFSBU5GY"
+                "example": "req_011CiFjvRPQ5LdwThX8L6uDE"
               },
               "traceresponse": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "00-b50a7568d0a6fb13ba44734bd7961c34-c9a37e8fd82a2e9e-01"
+                "example": "00-fc258e02c39c3deea003006a73a67f5d-bb46eb4305216c1b-01"
               },
               "vary": {
                 "schema": {
@@ -154,11 +154,17 @@
                 },
                 "example": "Accept-Encoding"
               },
+              "Content-Security-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "default-src 'none'; frame-ancestors 'none'"
+              },
               "server-timing": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "x-originResponse;dur=10558"
+                "example": "x-originResponse;dur=1223"
               },
               "Server": {
                 "schema": {
@@ -166,29 +172,23 @@
                 },
                 "example": "cloudflare"
               },
-              "X-Robots-Tag": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "none"
-              },
-              "Content-Security-Policy": {
-                "schema": {
-                  "type": "string"
-                },
-                "example": "default-src 'none'; frame-ancestors 'none'"
-              },
               "cf-cache-status": {
                 "schema": {
                   "type": "string"
                 },
                 "example": "DYNAMIC"
               },
+              "X-Robots-Tag": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "none"
+              },
               "CF-RAY": {
                 "schema": {
                   "type": "string"
                 },
-                "example": "a63ee1e83c26c74a-SEA"
+                "example": "a6daac04e80ea326-SEA"
               }
             },
             "content": {
@@ -216,10 +216,7 @@
                           "type": {
                             "type": "string"
                           },
-                          "thinking": {
-                            "type": "string"
-                          },
-                          "signature": {
+                          "text": {
                             "type": "string"
                           }
                         }
@@ -280,36 +277,31 @@
                   }
                 },
                 "example": {
-                  "model": "claude-opus-5-5",
-                  "id": "msg_011ChdwkrbCfRuv5AzxApcBK",
+                  "model": "claude-sonnet-5-6",
+                  "id": "msg_011CiFjvRWLjsB6RS8fFB5zm",
                   "type": "message",
                   "role": "assistant",
                   "content": [
                     {
-                      "type": "thinking",
-                      "thinking": "",
-                      "signature": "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"
-                    },
-                    {
                       "type": "text",
-                      "text": "Here's how to upgrade a web app to TypeScript 5.5. One note first: 5.5 came out in mid-2024, and newer versions have been released since. If you aren't tied to 5.5 for a specific reason, think about going straight to the latest version. The steps are the same either way.\n\n## 1. Install TypeScript 5.5\n\n```bash\n# npm\nnpm install --save-dev typescript@~5.5.4\n\n# yarn\nyarn add -D typescript@~5.5.4\n\n# pnpm\npnpm add -D typescript@~5.5.4\n```\n\nUsing `~5.5.4` keeps you on 5.5 patch releases and stops an accidental jump to 5.6 or later. Check that it worked with `npx tsc -v`.\n\n## 2. Update tools that depend on TypeScript\n\nMany build errors after an upgrade come from tools that don't support the new compiler version yet. Check these:\n\n- **Framework:** Angular is strict about this. TS 5.5 needs Angular 18.1 or later, so run `ng update`. Next.js, Vite, Nuxt and SvelteKit are usually flexible, but update them to recent versions anyway.\n- **Linting:** `typescript-eslint` (`@typescript-eslint/parser` and `@typescript-eslint/eslint-plugin`) prints a warning when it sees a TS version it doesn't support. Update to a version that supports 5.5.\n- **Build and test tools:** `ts-loader`, `ts"
+                      "text": "A large language model is a neural network trained on vast amounts of text to predict the next token, which lets it write, summarize, translate and answer questions, often producing its answer directly. A reasoning model is usually a large language model that has been further trained, typically with reinforcement learning, to work through intermediate steps before answering, which improves performance on hard problems in areas like math and coding at the cost of more time and compute."
                     }
                   ],
                   "container": null,
-                  "stop_reason": "max_tokens",
+                  "stop_reason": "end_turn",
                   "stop_sequence": null,
                   "stop_details": null,
                   "usage": {
-                    "input_tokens": 2752,
+                    "input_tokens": 32,
                     "cache_creation_input_tokens": 0,
                     "cache_read_input_tokens": 0,
                     "cache_creation": {
                       "ephemeral_5m_input_tokens": 0,
                       "ephemeral_1h_input_tokens": 0
                     },
-                    "output_tokens": 1024,
+                    "output_tokens": 128,
                     "output_tokens_details": {
-                      "thinking_tokens": 540
+                      "thinking_tokens": 0
                     },
                     "service_tier": "standard",
                     "inference_geo": "global",
@@ -346,49 +338,25 @@
                         }
                       }
                     }
-                  },
-                  "tools": {
-                    "type": "array",
-                    "items": {
-                      "type": "object",
-                      "properties": {
-                        "type": {
-                          "type": "string"
-                        },
-                        "name": {
-                          "type": "string"
-                        },
-                        "max_uses": {
-                          "type": "integer"
-                        }
-                      }
-                    }
                   }
                 }
               },
               "example": {
-                "model": "claude-opus-5-5",
-                "max_tokens": 1024,
+                "model": "claude-sonnet-5-6",
+                "max_tokens": 4096,
                 "messages": [
                   {
                     "role": "user",
-                    "content": "How do I update a web app to TypeScript 5.5?"
-                  }
-                ],
-                "tools": [
-                  {
-                    "type": "web_search_20250305",
-                    "name": "web_search",
-                    "max_uses": 5
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ]
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "webSearch",
+        "x-fern-sdk-method-name": "claudeSonnet56",
         "x-fern-sdk-group-name": [
-          "Tools"
+          "Messages"
         ]
       }
     }

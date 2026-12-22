@@ -64,8 +64,177 @@
     },
     "/messages": {
       "post": {
-        "summary": "muse-spark-1.1",
-        "responses": {},
+        "summary": "muse-ember-1.1",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "x-ratelimit-limit-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 3000
+              },
+              "x-ratelimit-remaining-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2998
+              },
+              "x-ratelimit-limit-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 4000000
+              },
+              "x-ratelimit-remaining-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 3999233
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "7071827e-5564-4d5d-944e-b32abb34b106"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "access-control-request-headers"
+              },
+              "Access-Control-Allow-Origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Mon, 21 Dec 2026 23:30:08 GMT"
+              },
+              "x-route": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "model-api-rust"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 6280
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "content": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "data": {
+                            "type": "string"
+                          },
+                          "type": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "role": {
+                      "type": "string"
+                    },
+                    "stop_reason": {
+                      "type": "string"
+                    },
+                    "stop_sequence": {},
+                    "type": {
+                      "type": "string"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "cache_creation_input_tokens": {
+                          "type": "integer"
+                        },
+                        "cache_read_input_tokens": {
+                          "type": "integer"
+                        },
+                        "input_tokens": {
+                          "type": "integer"
+                        },
+                        "output_tokens": {
+                          "type": "integer"
+                        },
+                        "output_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "thinking_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "content": [
+                    {
+                      "data": "Q-PaDgGkwKSg1YldXt3yZoc8PJe-Os_x3WJzqRP5k1oqxxTJkc9pN__fWXgSQF_BySXmudePA1hfmsBivn4HK6cuHRIPu6WojgBJVQof-p4Xh3GaM9w0cZGtfmD6bcpmeqx2wvfRiwJle0KeWhNyinJ2MZtnviSN-Xhm9vmTOyq0BKkXBSCUc9-TadqnGLaYyZJe9C2B... (5,522 characters)",
+                      "type": "redacted_thinking"
+                    },
+                    {
+                      "text": "A large language model generates text by predicting likely next tokens, producing fast, fluent but often shallow responses. A reasoning model is an LLM trained (often with reinforcement learning) to spend extra compute on hidden step-by-step deliberation, self-checking, and search before answering, making it slower but much more accurate on hard math, logic, and coding problems.",
+                      "type": "text"
+                    }
+                  ],
+                  "id": "msg_6b29b6805f07d9b5758c4cf1",
+                  "model": "muse-ember-1.1",
+                  "role": "assistant",
+                  "stop_reason": "end_turn",
+                  "stop_sequence": null,
+                  "type": "message",
+                  "usage": {
+                    "cache_creation_input_tokens": 0,
+                    "cache_read_input_tokens": 0,
+                    "input_tokens": 28,
+                    "output_tokens": 616,
+                    "output_tokens_details": {
+                      "thinking_tokens": 537
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -95,7 +264,7 @@
                 }
               },
               "example": {
-                "model": "muse-spark-1.1",
+                "model": "muse-ember-1.1",
                 "max_tokens": 4096,
                 "messages": [
                   {
@@ -107,7 +276,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "museSpark11",
+        "x-fern-sdk-method-name": "museEmber11",
         "x-fern-sdk-group-name": [
           "Messages"
         ]
@@ -115,8 +284,267 @@
     },
     "/responses": {
       "post": {
-        "summary": "muse-image-1.0",
-        "responses": {},
+        "summary": "muse-ember-1.1",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "x-ratelimit-limit-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 3000
+              },
+              "x-ratelimit-remaining-requests": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2997
+              },
+              "x-ratelimit-limit-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 4000000
+              },
+              "x-ratelimit-remaining-tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 3998589
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "6ee1ad35-e30e-4257-b1ae-47da0e131d1d"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "access-control-request-headers"
+              },
+              "Access-Control-Allow-Origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Mon, 21 Dec 2026 23:30:12 GMT"
+              },
+              "x-route": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "model-api-rust"
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1290
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "top_logprobs": {
+                      "type": "integer"
+                    },
+                    "temperature": {
+                      "type": "number"
+                    },
+                    "top_p": {
+                      "type": "number"
+                    },
+                    "service_tier": {
+                      "type": "string"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "reasoning": {
+                      "type": "object",
+                      "properties": {
+                        "effort": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "background": {
+                      "type": "boolean"
+                    },
+                    "tools": {
+                      "type": "array",
+                      "items": {}
+                    },
+                    "tool_choice": {
+                      "type": "string"
+                    },
+                    "truncation": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "created_at": {
+                      "type": "number"
+                    },
+                    "completed_at": {
+                      "type": "number"
+                    },
+                    "error": {},
+                    "incomplete_details": {},
+                    "output": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "type": {
+                            "type": "string"
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "summary": {
+                            "type": "array",
+                            "items": {}
+                          },
+                          "status": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "instructions": {},
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "input_tokens": {
+                          "type": "integer"
+                        },
+                        "input_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "output_tokens": {
+                          "type": "integer"
+                        },
+                        "output_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        }
+                      }
+                    },
+                    "parallel_tool_calls": {
+                      "type": "boolean"
+                    },
+                    "store": {
+                      "type": "boolean"
+                    },
+                    "max_output_tokens": {
+                      "type": "integer"
+                    }
+                  }
+                },
+                "example": {
+                  "top_logprobs": 0,
+                  "temperature": 1.0,
+                  "top_p": 1.0,
+                  "service_tier": "default",
+                  "model": "muse-ember-1.1",
+                  "reasoning": {
+                    "effort": "low"
+                  },
+                  "background": false,
+                  "tools": [],
+                  "tool_choice": "auto",
+                  "truncation": "disabled",
+                  "id": "resp_6b29b68490c0c691db3c4c48",
+                  "object": "response",
+                  "status": "completed",
+                  "created_at": 1797895812.0,
+                  "completed_at": 1797895812.0,
+                  "error": null,
+                  "incomplete_details": null,
+                  "output": [
+                    {
+                      "type": "reasoning",
+                      "id": "rs_6b29b68490c0c691db3c4c48:rs_59c05451-b26e-4509-8f9b-413ff1a6ea73",
+                      "summary": [],
+                      "status": "completed"
+                    },
+                    {
+                      "type": "message",
+                      "id": "msg_a26ac1f8-8335-44bd-890c-eb3dbe54900d",
+                      "role": "assistant",
+                      "content": [
+                        {
+                          "type": "output_text",
+                          "text": "A large language model is trained to predict likely text and produce a direct, fast answer based on patterns from its training data. A reasoning model is a large language model trained to deliberate through an extended internal chain-of-thought before answering, improving accuracy on complex multi-step logic and math problems at the cost of speed.",
+                          "annotations": [],
+                          "logprobs": []
+                        }
+                      ],
+                      "status": "completed"
+                    }
+                  ],
+                  "instructions": null,
+                  "usage": {
+                    "input_tokens": 28,
+                    "input_tokens_details": {
+                      "cached_tokens": 0
+                    },
+                    "output_tokens": 436,
+                    "output_tokens_details": {
+                      "reasoning_tokens": 366
+                    },
+                    "total_tokens": 464
+                  },
+                  "parallel_tool_calls": true,
+                  "store": true,
+                  "max_output_tokens": 4096
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -128,17 +556,36 @@
                   },
                   "input": {
                     "type": "string"
+                  },
+                  "stream": {
+                    "type": "boolean"
+                  },
+                  "max_output_tokens": {
+                    "type": "integer"
+                  },
+                  "reasoning": {
+                    "type": "object",
+                    "properties": {
+                      "effort": {
+                        "type": "string"
+                      }
+                    }
                   }
                 }
               },
               "example": {
-                "model": "muse-image-1.0",
-                "input": "A friendly robot painting its self-portrait on an easel in a sunlit studio, watercolor style. No text."
+                "model": "muse-ember-1.1",
+                "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
+                "stream": false,
+                "max_output_tokens": 4096,
+                "reasoning": {
+                  "effort": "low"
+                }
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "museImage10",
+        "x-fern-sdk-method-name": "museEmber11",
         "x-fern-sdk-group-name": [
           "Responses"
         ]

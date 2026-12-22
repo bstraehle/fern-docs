@@ -51,7 +51,7 @@
     },
     "/chat/completions": {
       "post": {
-        "summary": "openai/gpt-6.1-terra",
+        "summary": "openai/gpt-6.1-sol",
         "responses": {},
         "requestBody": {
           "content": {
@@ -82,7 +82,7 @@
                 }
               },
               "example": {
-                "model": "openai/gpt-6.1-terra",
+                "model": "openai/gpt-6.1-sol",
                 "messages": [
                   {
                     "role": "user",
@@ -94,7 +94,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "openaiGpt61Terra",
+        "x-fern-sdk-method-name": "openaiGpt61Sol",
         "x-fern-sdk-group-name": [
           "GPT"
         ]

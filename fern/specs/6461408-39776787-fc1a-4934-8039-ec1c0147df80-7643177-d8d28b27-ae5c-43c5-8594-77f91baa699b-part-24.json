@@ -19,7 +19,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "zai-org/glm-5.3",
+        "summary": "xiaomimimo/mimo-v2.6-pro",
         "responses": {},
         "requestBody": {
           "content": {
@@ -50,7 +50,7 @@
                 }
               },
               "example": {
-                "model": "zai-org/glm-5.3",
+                "model": "xiaomimimo/mimo-v2.6-pro",
                 "messages": [
                   {
                     "role": "user",
@@ -62,7 +62,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "zaiOrgGlm53",
+        "x-fern-sdk-method-name": "xiaomimimoMimoV26Pro",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

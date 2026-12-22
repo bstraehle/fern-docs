@@ -16,8 +16,302 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "meta-models/Muse-Spark-Open-816B-A42B",
-        "responses": {},
+        "summary": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Mon, 21 Dec 2026 23:31:58 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1325
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "CF-Ray": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a6daaeedbee297a5-PDX"
+              },
+              "CF-Cache-Status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "Access-Control-Allow-Origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "origin, access-control-request-method, access-control-request-headers, accept-encoding"
+              },
+              "access-control-expose-headers": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "baggage": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "inference.request_id=1482991ecfdc4004a993f1513db69855-aws_uw2"
+              },
+              "traceparent": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "00-6d8f1d39e5c2a04ca9ca2c5153cf65df-a6e23c40079fc12b-01"
+              },
+              "x-api-received": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "2026-12-21T23:31:58.101Z"
+              },
+              "x-cluster": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "dep-agrhworotzywhlegs7oq6q2lky"
+              },
+              "x-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1482991ecfdc4004a993f1513db69855-aws_uw2"
+              },
+              "x-smg-parser": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "legacy"
+              },
+              "x-smg-routed-worker-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "grpc://10.42.113.80:50051@3"
+              },
+              "x-together-path-policy-mode": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "enforce"
+              },
+              "x-together-path-policy-source": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "us-west-2"
+              },
+              "x-together-path-policy-version": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 296
+              },
+              "x-together-routing": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "de2"
+              },
+              "x-together-trace-info": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "1482991ecfdc4004a993f1513db69855-aws_uw2/b45a28c4/9cf317d9/ac141042"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=15552000; includeSubDomains"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "refusal": {},
+                              "annotations": {
+                                "type": "array",
+                                "items": {}
+                              },
+                              "reasoning_content": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "logprobs": {},
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "matched_stop": {
+                            "type": "integer"
+                          }
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            },
+                            "audio_tokens": {
+                              "type": "integer"
+                            },
+                            "accepted_prediction_tokens": {
+                              "type": "integer"
+                            },
+                            "rejected_prediction_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "system_fingerprint": {
+                      "type": "string"
+                    },
+                    "service_tier": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "example": {
+                  "id": "1482991ecfdc4004a993f1513db69855-aws_uw2",
+                  "object": "chat.completion",
+                  "created": 1797895918,
+                  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "role": "assistant",
+                        "content": "A large language model is trained mainly to predict the next token from patterns in text, so it generates fluent responses by completion rather than explicit planning. A reasoning model is trained or prompted to spend additional computation on intermediate steps—such as search, self-checking, or chain-of-thought—before answering, which can improve multi-step problem solving but does not make it inherently truthful.",
+                        "refusal": null,
+                        "annotations": [],
+                        "reasoning_content": "We need answer two sentences difference. Need concise. Explain LLM predicts next tokens pattern completion; reasoning model trained/architected to spend compute on intermediate steps/search/verification before answer, improving multi-step tasks. Two sentences."
+                      },
+                      "logprobs": null,
+                      "finish_reason": "stop",
+                      "matched_stop": 1
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 59,
+                    "completion_tokens": 125,
+                    "total_tokens": 184,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0,
+                      "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 47,
+                      "audio_tokens": 0,
+                      "accepted_prediction_tokens": 0,
+                      "rejected_prediction_tokens": 0
+                    }
+                  },
+                  "system_fingerprint": "default",
+                  "service_tier": "default"
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -47,7 +341,7 @@
                 }
               },
               "example": {
-                "model": "meta-models/Muse-Spark-Open-816B-A42B",
+                "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
                 "messages": [
                   {
                     "role": "system",
@@ -63,7 +357,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "metaModelsMuseSparkOpen816BA42B",
+        "x-fern-sdk-method-name": "deepseekAiDeepSeekV41Flash1214",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

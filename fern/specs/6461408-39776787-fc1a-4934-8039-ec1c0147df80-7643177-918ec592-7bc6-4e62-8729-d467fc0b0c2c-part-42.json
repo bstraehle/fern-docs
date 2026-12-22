@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "MiniMaxAI/MiniMax-M3",
+        "summary": "MiniMaxAI/MiniMax-M2",
         "responses": {},
         "requestBody": {
           "content": {
@@ -56,14 +56,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "MiniMaxAI/MiniMax-M3",
+                "model": "MiniMaxAI/MiniMax-M2",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "miniMaxAIMiniMaxM3",
+        "x-fern-sdk-method-name": "miniMaxAIMiniMaxM2",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

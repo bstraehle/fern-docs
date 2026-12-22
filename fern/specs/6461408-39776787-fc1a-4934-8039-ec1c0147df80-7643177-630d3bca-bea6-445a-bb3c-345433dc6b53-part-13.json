@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "Qwen/Qwen3.8-Flash",
+        "summary": "Qwen/Qwen2.5-7B-Instruct-Turbo",
         "responses": {},
         "requestBody": {
           "content": {
@@ -41,33 +41,25 @@
                       }
                     }
                   },
-                  "stream": {
-                    "type": "boolean"
-                  },
                   "max_tokens": {
                     "type": "integer"
                   }
                 }
               },
               "example": {
-                "model": "Qwen/Qwen3.8-Flash",
+                "model": "Qwen/Qwen2.5-7B-Instruct-Turbo",
                 "messages": [
-                  {
-                    "role": "system",
-                    "content": "You are a helpful, honest, and harmless assistant."
-                  },
                   {
                     "role": "user",
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "stream": true,
                 "max_tokens": 4096
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "qwenQwen38Flash",
+        "x-fern-sdk-method-name": "qwenQwen257BInstructTurbo",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

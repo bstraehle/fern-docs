@@ -25,7 +25,7 @@
   "paths": {
     "/model/{model_identifier}/invoke": {
       "post": {
-        "summary": "meta.llama3-1-70b-instruct-v1:0",
+        "summary": "model/< id>/invoke",
         "responses": {},
         "requestBody": {
           "content": {
@@ -33,20 +33,84 @@
               "schema": {
                 "type": "object",
                 "properties": {
-                  "prompt": {
+                  "anthropic_version": {
                     "type": "string"
+                  },
+                  "system": {
+                    "type": "string"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "type": {
+                                "type": "string"
+                              },
+                              "text": {
+                                "type": "string"
+                              },
+                              "cache_control": {
+                                "type": "object",
+                                "properties": {
+                                  "type": {
+                                    "type": "string"
+                                  },
+                                  "ttl": {
+                                    "type": "string"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
                   }
                 }
               },
               "example": {
-                "prompt": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                "anthropic_version": "bedrock-2023-05-31",
+                "system": "[Long detailed system prompt with instructions and examples] You are a helpful assistant.",
+                "max_tokens": 4096,
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "[Static context or examples that don't change]",
+                        "cache_control": {
+                          "type": "ephemeral",
+                          "ttl": "1h"
+                        }
+                      },
+                      {
+                        "type": "text",
+                        "text": "[Dynamic user query that changes each time] If I dry one shirt in the sun, it takes 1 hour. How long do 3 shirts take?"
+                      }
+                    ]
+                  }
+                ]
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "metaLlama3170bInstructV10",
+        "x-fern-sdk-method-name": "modelIdInvoke",
         "x-fern-sdk-group-name": [
-          "Meta"
+          "Endpoints",
+          "bedrock-runtime (data plane)"
         ]
       }
     }

@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "meta-llama/llama-3.2-3b-instruct",
+        "summary": "x-ai/grok-4.7",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "meta-llama/llama-3.2-3b-instruct",
+                "model": "x-ai/grok-4.7",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "metaLlamaLlama323bInstruct",
+        "x-fern-sdk-method-name": "xAiGrok47",
         "x-fern-sdk-group-name": [
-          "Llama"
+          "Grok"
         ]
       }
     }

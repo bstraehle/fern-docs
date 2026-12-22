@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "stepfun/step-5-preview",
+        "summary": "qwen/qwen-2.5-72b-instruct",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "stepfun/step-5-preview",
+                "model": "qwen/qwen-2.5-72b-instruct",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "stepfunStep5Preview",
+        "x-fern-sdk-method-name": "qwenQwen2572bInstruct",
         "x-fern-sdk-group-name": [
-          "StepFun"
+          "Qwen"
         ]
       }
     }

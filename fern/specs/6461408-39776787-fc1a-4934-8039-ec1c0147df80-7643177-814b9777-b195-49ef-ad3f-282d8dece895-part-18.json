@@ -16,8 +16,272 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "qwen3p8-2p4t-a95b",
-        "responses": {},
+        "summary": "nemotron-lightning-3p5-30b-a3b",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Tue, 15 Dec 2026 20:01:36 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 3698
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "Fireworks-Cached-Prompt-Tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 0
+              },
+              "Fireworks-Conversation-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "{\"conversation_style\": \"nemotron-h\", \"reasoning_effort\": true, \"reasoning_history\": \"interleaved\", \"thinking_mode\": null, \"thinking_budget_tokens\": null, \"tool_choice\": \"auto\", \"parallel_tool_calls\": true, \"response_format\": null, \"grammar\": false, \"safe_tokenization\": true}"
+              },
+              "Fireworks-Prompt-Tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 34
+              },
+              "Fireworks-Sampling-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "{\"max_tokens\": 4096, \"temperature\": 1.0, \"top_k\": 0, \"top_p\": 0.95, \"min_p\": 0.0, \"typical_p\": 1.0, \"frequency_penalty\": 0.0, \"presence_penalty\": 0.0, \"repetition_penalty\": 1.0, \"mirostat_target\": null, \"mirostat_lr\": 0.1, \"cycle_multiplier\": 0.0, \"cycle_base\": 0.0, \"cycle_allowed_length\": 0, \"cycle_sequence_breakers\": []}"
+              },
+              "Fireworks-Server-Processing-Time": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "4.566"
+              },
+              "Fireworks-Server-Time-To-First-Token": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "0.138"
+              },
+              "Fireworks-Speculation-Prompt-Matched-Tokens": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 0
+              },
+              "Permissions-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "camera=(), microphone=(), geolocation=()"
+              },
+              "Referrer-Policy": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no-referrer"
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "istio-envoy"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=63072000"
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Origin"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "X-Frame-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DENY"
+              },
+              "X-Ratelimit-Limit-Tokens-Generated": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 360000
+              },
+              "X-Ratelimit-Limit-Tokens-Prompt": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 36000000
+              },
+              "X-Ratelimit-Limit-Tokens-Uncached-Prompt": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 9000000
+              },
+              "X-Ratelimit-Over-Limit": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "no"
+              },
+              "X-Request-Id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "chatcmpl-78570daf44ef48b8b99f37f5d768c403"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "content": {
+                                "type": "string"
+                              },
+                              "reasoning_content": {
+                                "type": "string"
+                              },
+                              "tools": {}
+                            }
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "output_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "chatcmpl-78570daf44ef48b8b99f37f5d768c403",
+                  "object": "chat.completion",
+                  "created": 1797364892,
+                  "model": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "message": {
+                        "role": "assistant",
+                        "content": "Large language models are trained primarily as general-purpose text predictors, generating responses based on statistical patterns without built-in mechanisms for logical verification. Reasoning models, by contrast, are specifically designed or trained to perform structured, multi-step logical processes, often using chain-of-thought prompting or reinforcement learning to produce verifiable outputs.",
+                        "reasoning_content": "Here's a thinking process:\n\n1.  **Analyze User Request:**\n   - User asks: \"In two sentences, what is the difference between a large language model and a reasoning model?\"\n   - Constraint: Exactly two sentences (or at most two, but typically exactly two).\n   - Topic: Difference between LLM (Large Language Model) and reasoning model.\n\n2.  **Identify Key Concepts:**\n   - Large Language Model (LLM): Trained on massive text data, predicts next tokens, excels at pattern completion, generation, translation, etc. Doesn't inherently \"reason\" or understand truth; it simulates based on statistical patterns.\n   - Reasoning Model: Specifically trained or designed to perform logical steps, chain-of-thought, problem-solving, often uses reinforcement learning, verification, or structured architectures to produce deliberate, multi-step reasoning. May be built on top of an LLM or be a specialized variant.\n\n   - Core distinction: LLMs are general-purpose pattern matchers/generators; reasoning models are designed/explicitly trained to execute logical/step-by-step problem-solving with verifiable outputs.\n\n3.  **Draft - Attempt 1:**\n   Large language models are trained primarily to predict and generate text based on statistical patterns from vast datasets, without built-in mechanisms for logical verification. Reasoning models, by contrast, are specifically designed or trained to perform multi-step logical processes, often using chain-of-thought prompting or reinforcement learning to produce verifiable, structured outputs.\n\n   Check sentence count: 2 sentences. Good.\n   Check accuracy: Hits the main difference.\n   Check constraint: Exactly two sentences. Yes.\n\n4.  **Draft - Attempt 2 (to be more concise/precise):**\n   A large language model functions as a general-purpose text predictor trained on broad patterns, without inherent ability to verify logic or perform deliberate multi-step reasoning. A reasoning model is specifically optimized or trained to execute structured, verifiable chains of thought, often through reinforcement learning or explicit logical frameworks.\n\n   Also 2 sentences. Good.\n\n5.  **Final Polish:**\n   I'll make sure it's clear, concise, and strictly two sentences. I'll avoid counting abbreviations as separate sentences. I'll output exactly two sentences.\n\n   Final version:\n   Large language models are trained primarily as general-purpose text predictors, generating responses based on statistical patterns without built-in mechanisms for logical verification. Reasoning models, by contrast, are specifically designed or trained to perform structured, multi-step logical processes, often using chain-of-thought prompting or reinforcement learning to produce verifiable outputs.\n\n   Check: 2 sentences. Perfect.✅",
+                        "tools": null
+                      },
+                      "finish_reason": "stop"
+                    }
+                  ],
+                  "usage": {
+                    "prompt_tokens": 34,
+                    "total_tokens": 640,
+                    "completion_tokens": 606,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 540
+                    },
+                    "output_tokens_details": {
+                      "reasoning_tokens": 540
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -56,14 +320,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "accounts/fireworks/models/qwen3p8-2p4t-a95b",
+                "model": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "qwen3p82p4tA95b",
+        "x-fern-sdk-method-name": "nemotronLightning3p530bA3b",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

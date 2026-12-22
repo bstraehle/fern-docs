@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "qwen/qwen-2.5-72b-instruct",
+        "summary": "nvidia/nemotron-3.5-super-vl",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "qwen/qwen-2.5-72b-instruct",
+                "model": "nvidia/nemotron-3.5-super-vl",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "qwenQwen2572bInstruct",
+        "x-fern-sdk-method-name": "nvidiaNemotron35SuperVl",
         "x-fern-sdk-group-name": [
-          "Qwen"
+          "NVIDIA"
         ]
       }
     }

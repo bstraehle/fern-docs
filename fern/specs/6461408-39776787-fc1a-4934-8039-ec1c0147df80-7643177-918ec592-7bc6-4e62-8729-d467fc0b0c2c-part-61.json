@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "openai/gpt-oss-120b",
+        "summary": "openai/gpt-oss-20b",
         "responses": {},
         "requestBody": {
           "content": {
@@ -56,14 +56,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "openai/gpt-oss-120b",
+                "model": "openai/gpt-oss-20b",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "openaiGptOss120b",
+        "x-fern-sdk-method-name": "openaiGptOss20b",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

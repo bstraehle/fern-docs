@@ -1,0 +1,66 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "📌 StepFun API",
+    "version": "1.0.0",
+    "description": "### About StepFun\n\n\"Leading models and tools to accelerate the deployment of your next AI app.\"\n\nStepFun builds its own Step models and serves them through an OpenAI-compatible API. On the workspace overview it is listed under **Model makers**.\n\n### Prerequisites\n\n- Postman Account\n    \n- StepFun Account: [https://platform.stepfun.ai/](https://platform.stepfun.ai/)\n    \n\n### Usage\n\n1. Create a fork\n    \n2. Update collection variables\n    \n3. Send requests\n\nStart with the 🚀 Get Started folder.\n\nAdd your key to your **Postman Vault** as `stepfun_api_key` (Vault icon in the footer, then **Add secret**, using that exact name). Requests read it as `{{vault:stepfun_api_key}}`, so your key never leaves your device.\n\n### Documentation\n\n- API: [https://platform.stepfun.ai/docs/en/api-reference/chat/chat-completion-create](https://platform.stepfun.ai/docs/en/api-reference/chat/chat-completion-create)\n    \n- Models: [https://platform.stepfun.ai/docs/en/guides/developer/openai](https://platform.stepfun.ai/docs/en/guides/developer/openai)"
+  },
+  "servers": [
+    {
+      "url": "https://api.stepfun.ai/v1"
+    }
+  ],
+  "paths": {
+    "/chat/completions": {
+      "post": {
+        "summary": "step-5-preview",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string"
+                  },
+                  "max_tokens": {
+                    "type": "integer"
+                  },
+                  "messages": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "content": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "example": {
+                "model": "step-5-preview",
+                "max_tokens": 4096,
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "step5Preview",
+        "x-fern-sdk-group-name": [
+          "Chat"
+        ]
+      }
+    }
+  }
+}

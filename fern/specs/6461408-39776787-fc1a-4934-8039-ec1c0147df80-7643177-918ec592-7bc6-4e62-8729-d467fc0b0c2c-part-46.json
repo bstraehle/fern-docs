@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "moonshotai/Kimi-K2-Instruct",
+        "summary": "mistralai/Mixtral-8x7B-Instruct-v0.1",
         "responses": {},
         "requestBody": {
           "content": {
@@ -56,14 +56,14 @@
                     "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
-                "model": "moonshotai/Kimi-K2-Instruct",
+                "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
                 "max_tokens": 4096,
                 "stream": false
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "moonshotaiKimiK2Instruct",
+        "x-fern-sdk-method-name": "mistralaiMixtral8x7BInstructV01",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

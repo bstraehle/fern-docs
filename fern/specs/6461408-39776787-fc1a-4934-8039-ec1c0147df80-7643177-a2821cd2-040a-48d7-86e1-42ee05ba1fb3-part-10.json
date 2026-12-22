@@ -13,8 +13,291 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "mistral-embed",
-        "responses": {},
+        "summary": "mistral-5-nano",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Mon, 21 Dec 2026 23:30:48 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2106
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "mistral-correlation-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "01a29af1-7d5c-767d-b7e8-00f980029229"
+              },
+              "x-kong-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "01a29af1-7d5c-767d-b7e8-00f980029229"
+              },
+              "x-max-retry-attempts-reached": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "false"
+              },
+              "x-ratelimit-limit-tokens-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 410000
+              },
+              "x-ratelimit-remaining-tokens-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 409668
+              },
+              "x-ratelimit-tokens-query-cost": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 332
+              },
+              "x-ratelimit-limit-req-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 83
+              },
+              "x-ratelimit-remaining-req-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 82
+              },
+              "x-envoy-upstream-service-time": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1118
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "access-control-allow-origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "x-kong-upstream-latency": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1119
+              },
+              "x-kong-proxy-latency": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 9
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "cf-cache-status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=15552000; includeSubDomains; preload"
+              },
+              "CF-RAY": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a6daad34d85c5eec-PDX"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "service_tier": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "tool_calls": {},
+                              "content": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "type": {
+                                      "type": "string"
+                                    },
+                                    "thinking": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "properties": {
+                                          "type": {
+                                            "type": "string"
+                                          },
+                                          "text": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "22ca0499e68a48b58259ef55c68e04a3",
+                  "created": 1797895847,
+                  "model": "mistral-5-nano",
+                  "usage": {
+                    "prompt_tokens": 33,
+                    "total_tokens": 332,
+                    "completion_tokens": 299,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 225
+                    },
+                    "service_tier": "standard"
+                  },
+                  "object": "chat.completion",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "finish_reason": "stop",
+                      "message": {
+                        "role": "assistant",
+                        "tool_calls": null,
+                        "content": [
+                          {
+                            "type": "thinking",
+                            "thinking": [
+                              {
+                                "type": "text",
+                                "text": "I need respond exactly two sentences difference LLM and reasoning model. Should be concise, accurate, nuance overlap. Should think what user expects. Large language model predicts/generates text based on training, broad range tasks, may produce plausible but wrong answers. Reasoning model trained/fine-tuned with techniques like RL to deliberate step-by-step, use tools/search, improve multi-step problem solving, though not all reasoning models expose chain-of-thought and not all LLMs can't reason. Two sentences. Could say: \"A large language model (LLM) is a broad class of models trained to understand and generate language, while a reasoning model is an LLM specifically optimized to break down problems and improve answers through multi-step inference or deliberation. In practice, the distinction is one of degree and training rather than a hard boundary: ordinary LLMs can reason to some extent, and reasoning models may still make mistakes or reveal little of their internal process.\" Exactly two sentences. Perhaps avoid \"broad class\" because reasoning model also LLM. Good. Could mention training objective vs use. Should have no extra. Ensure two sentences. Respond."
+                              }
+                            ]
+                          },
+                          {
+                            "type": "text",
+                            "text": "A large language model (LLM) broadly learns to understand and generate language, while a reasoning model is an LLM specifically optimized to tackle complex problems through multi-step deliberation, often using reinforcement learning or similar training. The distinction is not absolute: ordinary LLMs can reason to some extent, and reasoning models can still make mistakes without exposing their internal thought process."
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -37,22 +320,26 @@
                         }
                       }
                     }
+                  },
+                  "max_tokens": {
+                    "type": "integer"
                   }
                 }
               },
               "example": {
-                "model": "mistral-embed",
+                "model": "mistral-5-nano",
                 "messages": [
                   {
                     "role": "user",
-                    "content": "Who is the most renowned French painter?"
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
-                ]
+                ],
+                "max_tokens": 4096
               }
             }
           }
         },
-        "x-fern-sdk-method-name": "mistralEmbed",
+        "x-fern-sdk-method-name": "mistral5Nano",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

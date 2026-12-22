@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "tencent/hy4-preview",
+        "summary": "reflection/beam-1.0-501b-a23b",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "tencent/hy4-preview",
+                "model": "reflection/beam-1.0-501b-a23b",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "tencentHy4Preview",
+        "x-fern-sdk-method-name": "reflectionBeam10501bA23b",
         "x-fern-sdk-group-name": [
-          "Tencent"
+          "Reflection"
         ]
       }
     }

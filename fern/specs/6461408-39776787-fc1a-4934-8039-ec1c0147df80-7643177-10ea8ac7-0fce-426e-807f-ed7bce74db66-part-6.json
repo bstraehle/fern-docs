@@ -13,7 +13,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "muse-spark-1.3",
+        "summary": "muse-spark-1.2-contributor",
         "responses": {},
         "requestBody": {
           "content": {
@@ -44,7 +44,7 @@
                 }
               },
               "example": {
-                "model": "muse-spark-1.3",
+                "model": "muse-spark-1.2-contributor",
                 "messages": [
                   {
                     "role": "user",
@@ -56,7 +56,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "museSpark13",
+        "x-fern-sdk-method-name": "museSpark12Contributor",
         "x-fern-sdk-group-name": [
           "Chat"
         ]
@@ -64,7 +64,7 @@
     },
     "/messages": {
       "post": {
-        "summary": "muse-spark-1.3-contributor",
+        "summary": "muse-spark-1.3",
         "responses": {},
         "requestBody": {
           "content": {
@@ -95,7 +95,7 @@
                 }
               },
               "example": {
-                "model": "muse-spark-1.3-contributor",
+                "model": "muse-spark-1.3",
                 "max_tokens": 4096,
                 "messages": [
                   {
@@ -107,7 +107,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "museSpark13Contributor",
+        "x-fern-sdk-method-name": "museSpark13",
         "x-fern-sdk-group-name": [
           "Messages"
         ]
@@ -115,7 +115,7 @@
     },
     "/responses": {
       "post": {
-        "summary": "muse-spark-1.2-contributor",
+        "summary": "muse-spark-1.1",
         "responses": {},
         "requestBody": {
           "content": {
@@ -146,7 +146,7 @@
                 }
               },
               "example": {
-                "model": "muse-spark-1.2-contributor",
+                "model": "muse-spark-1.1",
                 "input": "In two sentences, what is the difference between a large language model and a reasoning model?",
                 "stream": false,
                 "max_output_tokens": 4096,
@@ -157,7 +157,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "museSpark12Contributor",
+        "x-fern-sdk-method-name": "museSpark11",
         "x-fern-sdk-group-name": [
           "Responses"
         ]

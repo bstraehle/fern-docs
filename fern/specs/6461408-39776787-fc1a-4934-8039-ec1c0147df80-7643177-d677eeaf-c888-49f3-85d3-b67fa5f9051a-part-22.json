@@ -19,7 +19,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "qwen-vl-ocr",
+        "summary": "qwen-max",
         "responses": {},
         "requestBody": {
           "content": {
@@ -39,23 +39,7 @@
                           "type": "string"
                         },
                         "content": {
-                          "type": "array",
-                          "items": {
-                            "type": "object",
-                            "properties": {
-                              "type": {
-                                "type": "string"
-                              },
-                              "image_url": {
-                                "type": "object",
-                                "properties": {
-                                  "url": {
-                                    "type": "string"
-                                  }
-                                }
-                              }
-                            }
-                          }
+                          "type": "string"
                         }
                       }
                     }
@@ -66,22 +50,11 @@
                 }
               },
               "example": {
-                "model": "qwen-vl-ocr",
+                "model": "qwen-max",
                 "messages": [
                   {
                     "role": "user",
-                    "content": [
-                      {
-                        "type": "image_url",
-                        "image_url": {
-                          "url": "https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20241022/emyrja/dog_and_girl.jpeg"
-                        }
-                      },
-                      {
-                        "type": "text",
-                        "text": "Describe this image in one sentence."
-                      }
-                    ]
+                    "content": "In two sentences, what is the difference between a large language model and a reasoning model?"
                   }
                 ],
                 "max_tokens": 4096
@@ -89,7 +62,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "qwenVlOcr",
+        "x-fern-sdk-method-name": "qwenMax",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

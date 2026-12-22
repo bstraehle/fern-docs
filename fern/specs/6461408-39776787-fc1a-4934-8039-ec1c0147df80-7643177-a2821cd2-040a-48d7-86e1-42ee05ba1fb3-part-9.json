@@ -13,8 +13,291 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "ministral-14b-2512",
-        "responses": {},
+        "summary": "mistral-5-flash",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "headers": {
+              "Date": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "Mon, 21 Dec 2026 23:30:15 GMT"
+              },
+              "Content-Type": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "application/json"
+              },
+              "Content-Length": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 2057
+              },
+              "Connection": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "close"
+              },
+              "mistral-correlation-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "01a29af0-fb70-7b75-84de-d8db6565543e"
+              },
+              "x-kong-request-id": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "01a29af0-fb70-7b75-84de-d8db6565543e"
+              },
+              "x-max-retry-attempts-reached": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "false"
+              },
+              "x-ratelimit-limit-tokens-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 350000
+              },
+              "x-ratelimit-remaining-tokens-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 349667
+              },
+              "x-ratelimit-tokens-query-cost": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 333
+              },
+              "x-ratelimit-limit-req-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 41
+              },
+              "x-ratelimit-remaining-req-minute": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 40
+              },
+              "x-envoy-upstream-service-time": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1728
+              },
+              "Server": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "cloudflare"
+              },
+              "access-control-allow-origin": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "*"
+              },
+              "x-kong-upstream-latency": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 1729
+              },
+              "x-kong-proxy-latency": {
+                "schema": {
+                  "type": "integer"
+                },
+                "example": 11
+              },
+              "cf-cache-status": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "DYNAMIC"
+              },
+              "Strict-Transport-Security": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "max-age=15552000; includeSubDomains; preload"
+              },
+              "X-Content-Type-Options": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "nosniff"
+              },
+              "CF-RAY": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "a6daac64fd59b395-PDX"
+              },
+              "alt-svc": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "h3=\":443\"; ma=86400"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "created": {
+                      "type": "integer"
+                    },
+                    "model": {
+                      "type": "string"
+                    },
+                    "usage": {
+                      "type": "object",
+                      "properties": {
+                        "prompt_tokens": {
+                          "type": "integer"
+                        },
+                        "total_tokens": {
+                          "type": "integer"
+                        },
+                        "completion_tokens": {
+                          "type": "integer"
+                        },
+                        "prompt_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "cached_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "completion_tokens_details": {
+                          "type": "object",
+                          "properties": {
+                            "reasoning_tokens": {
+                              "type": "integer"
+                            }
+                          }
+                        },
+                        "service_tier": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "object": {
+                      "type": "string"
+                    },
+                    "choices": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "index": {
+                            "type": "integer"
+                          },
+                          "finish_reason": {
+                            "type": "string"
+                          },
+                          "message": {
+                            "type": "object",
+                            "properties": {
+                              "role": {
+                                "type": "string"
+                              },
+                              "tool_calls": {},
+                              "content": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "type": {
+                                      "type": "string"
+                                    },
+                                    "thinking": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "properties": {
+                                          "type": {
+                                            "type": "string"
+                                          },
+                                          "text": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "id": "1df289a532ea41f781a4bf828a637f51",
+                  "created": 1797895814,
+                  "model": "mistral-5-flash",
+                  "usage": {
+                    "prompt_tokens": 33,
+                    "total_tokens": 333,
+                    "completion_tokens": 300,
+                    "prompt_tokens_details": {
+                      "cached_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                      "reasoning_tokens": 222
+                    },
+                    "service_tier": "standard"
+                  },
+                  "object": "chat.completion",
+                  "choices": [
+                    {
+                      "index": 0,
+                      "finish_reason": "stop",
+                      "message": {
+                        "role": "assistant",
+                        "tool_calls": null,
+                        "content": [
+                          {
+                            "type": "thinking",
+                            "thinking": [
+                              {
+                                "type": "text",
+                                "text": "I need respond exactly two sentences. Should explain difference LLM vs reasoning model. Should be careful reasoning models are also LLMs often. Sentence 1: A large language model is trained to predict text and generate responses, while a reasoning model is typically also an LLM but is trained and prompted to break problems into intermediate steps and check its work before answering. Sentence 2: This extra test-time computation can improve performance on math, logic, coding and multistep tasks, though it often makes responses slower and more expensive and doesn't guarantee correct reasoning. Exactly two sentences. Should have no extra. Ensure concise. Could say \"A large language model (LLM) generates text by predicting likely tokens based on its training, whereas a reasoning model is usually an LLM optimized to spend extra computation on intermediate steps, exploration, and self-checking before giving a final answer.\" \"Reasoning models therefore tend to perform better on complex math, logic, and coding tasks, but are often slower, more costly, and still capable of making errors.\" Good. Two sentences. Perhaps avoid overstatement \"tend\". Fine."
+                              }
+                            ]
+                          },
+                          {
+                            "type": "text",
+                            "text": "A large language model (LLM) generates text by predicting likely tokens from its training, whereas a reasoning model is usually an LLM optimized to spend extra computation on intermediate steps, exploration, and self-checking before answering. Reasoning models often perform better on complex math, logic, and coding tasks, but they can be slower, more expensive, and still prone to errors."
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
         "requestBody": {
           "content": {
             "application/json": {
@@ -44,7 +327,7 @@
                 }
               },
               "example": {
-                "model": "ministral-14b-2512",
+                "model": "mistral-5-flash",
                 "messages": [
                   {
                     "role": "user",
@@ -56,7 +339,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "ministral14b2512",
+        "x-fern-sdk-method-name": "mistral5Flash",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "moonshotai/Kimi-K3",
+        "summary": "mistralai/Mixtral-8x22B-Instruct-v0.1",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,11 +47,11 @@
                 }
               },
               "example": {
-                "model": "moonshotai/Kimi-K3",
+                "model": "mistralai/Mixtral-8x22B-Instruct-v0.1",
                 "messages": [
                   {
                     "role": "system",
-                    "content": "You are an expert travel guide"
+                    "content": "You are an expert travel guide."
                   },
                   {
                     "role": "user",
@@ -63,7 +63,7 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "moonshotaiKimiK3",
+        "x-fern-sdk-method-name": "mistralaiMixtral8x22BInstructV01",
         "x-fern-sdk-group-name": [
           "Chat"
         ]

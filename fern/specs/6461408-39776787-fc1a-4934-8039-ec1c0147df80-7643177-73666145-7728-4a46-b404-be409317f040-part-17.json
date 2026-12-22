@@ -51,7 +51,7 @@
     },
     "/chat/completions": {
       "post": {
-        "summary": "openai/gpt-4o",
+        "summary": "google/gemini-4-hydrogen",
         "responses": {},
         "requestBody": {
           "content": {
@@ -82,7 +82,7 @@
                 }
               },
               "example": {
-                "model": "openai/gpt-4o",
+                "model": "google/gemini-4-hydrogen",
                 "messages": [
                   {
                     "role": "user",
@@ -94,9 +94,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "openaiGpt4o",
+        "x-fern-sdk-method-name": "googleGemini4Hydrogen",
         "x-fern-sdk-group-name": [
-          "GPT"
+          "Gemini"
         ]
       }
     }

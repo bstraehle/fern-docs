@@ -14,6 +14,43 @@
     }
   ],
   "paths": {
+    "/audio/transcriptions": {
+      "post": {
+        "summary": "cohere-transcribe-2.0-nano",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "model": {
+                    "type": "string",
+                    "example": "cohere-transcribe-2.0-nano"
+                  },
+                  "language": {
+                    "type": "string",
+                    "example": "en"
+                  },
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "example": {
+                "model": "cohere-transcribe-2.0-nano",
+                "language": "en"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "cohereTranscribe20Nano",
+        "x-fern-sdk-group-name": [
+          "Audio"
+        ]
+      }
+    },
     "/chat": {
       "post": {
         "summary": "command-a",

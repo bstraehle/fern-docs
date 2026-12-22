@@ -16,7 +16,7 @@
   "paths": {
     "/chat/completions": {
       "post": {
-        "summary": "minimax/minimax-m3.1-flash",
+        "summary": "meta/muse-spark-open",
         "responses": {},
         "requestBody": {
           "content": {
@@ -47,7 +47,7 @@
                 }
               },
               "example": {
-                "model": "minimax/minimax-m3.1-flash",
+                "model": "meta/muse-spark-open",
                 "messages": [
                   {
                     "role": "user",
@@ -59,9 +59,9 @@
             }
           }
         },
-        "x-fern-sdk-method-name": "minimaxMinimaxM31Flash",
+        "x-fern-sdk-method-name": "metaMuseSparkOpen",
         "x-fern-sdk-group-name": [
-          "MiniMax"
+          "Meta"
         ]
       }
     }
